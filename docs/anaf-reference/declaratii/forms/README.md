@@ -4,14 +4,14 @@ service: declaratii
 language: en
 sources:
   - url: http://static.anaf.ro/static/10/Anaf/update5/versiuni.xml
-    title: "DUKIntegrator update feed — the authoritative enumeration of electronically filable forms (173 on retrieval) with current validator/PDF jar versions — re-fetched 2026-11-16 (feed dated 13.11.2026): still 173 forms; seven version bumps folded into the tables (D100, D101, D112, D216, D710, A4200, C168)"
-    retrieved: 2026-11-16
+    title: "DUKIntegrator update feed — the authoritative enumeration of electronically filable forms (173 on retrieval) with current validator/PDF jar versions — re-fetched 2026-11-16 (feed dated 13.11.2026): still 173 forms; seven version bumps folded into the tables (D100, D101, D112, D216, D710, A4200, C168); re-checked 2026-12-01 (same feed, still 173 forms): three bumps ANAF published 06-Aug-2026 (daylight-saving date-time validation) were still missing and are now folded in (A4201, A4202, A4203)"
+    retrieved: 2026-12-01
   - url: https://static.anaf.ro/static/10/Anaf/Declaratii_R/descarcare_declaratii.htm
     title: "ANAF declaration-download catalog (per-form soft pages; titles for the niche families)"
     retrieved: 2026-07-17
 compiled: 2026-07-17
 compiled_by: claude-fable-5
-last_verified: 2026-11-16
+last_verified: 2026-12-01
 status: draft
 ---
 
@@ -84,9 +84,9 @@ electronică") — verify on the form's own page before relying on it.
 | Form | Purpose | Validator (J/P) | Notes |
 |---|---|---|---|
 | A4200 | XML validator app — Z reports and fiscal receipts | `J1.0.5` / `P1.0.4` |  |
-| A4201 | XML validator app — currency-exchange activity | `J1.0.1` / `X1.0.0` |  |
-| A4202 | XML validator app — taxi activity | `J1.0.0` / `X1.0.0` |  |
-| A4203 | XML validator app — other activity types | `J1.0.7` / `X1.0.0` |  |
+| A4201 | XML validator app — currency-exchange activity | `J1.0.2` / `X1.0.0` |  |
+| A4202 | XML validator app — taxi activity | `J1.0.1` / `X1.0.0` |  |
+| A4203 | XML validator app — other activity types | `J1.0.9` / `X1.0.0` |  |
 | B230 | Bulk submission slip (borderou) of D230 forms by NGOs | `J3.0.0` / `P3.0.0` |  |
 | C168 | Registration of lease contracts | `J3.0.1` / `P3.0.1` |  |
 | C310 | Request to approve transfers from the VAT account | `J1.0.0` / `P1.0.0` |  |

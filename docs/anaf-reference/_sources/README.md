@@ -4,7 +4,7 @@ Authoritative originals behind the compiled reference. **Do not edit.** When ANA
 publishes a new revision, add the new file (don't overwrite) and bump the citing doc's
 frontmatter.
 
-**Last drift check: 2026-11-16** — every file in the tables below that has a
+**Last drift check: 2026-12-01** — every file in the tables below that has a
 source URL (the PDFs, the Schematron, the rate-limit note, the 11 swagger
 pages, the `servicii-web/` files) was re-downloaded and is byte-identical to
 ANAF's current copy; the ClientSPV repo head is still the pinned commit; and
