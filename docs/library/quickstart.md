@@ -27,7 +27,11 @@ The first two require ANAF's OAuth2 flow, wrapped by the
 qualified certificate, then headless token refresh for about a year.
 
 All clients are async context managers and own their `httpx2.AsyncClient` unless
-you inject one.
+you inject one. anafpy is built on [httpx2](https://pypi.org/project/httpx2/),
+the maintained continuation of httpx, not on classic `httpx`: an injected
+client must be an `httpx2.AsyncClient` (a classic `httpx.AsyncClient` is
+rejected with `AnafConfigError`), and transport errors are `httpx2` exceptions
+translated into the `AnafError` hierarchy.
 
 ## First calls
 

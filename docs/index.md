@@ -22,7 +22,8 @@ declarations, UIT deletions, confirmations, and vehicle changes from structured
 fields, no XML handling needed — and a filed UIT renders to a driver card and an
 A4 detail document (`anafpy[cards]`).
 
-Requires **Python 3.12+**. Built on **httpx2** and **Pydantic v2**. Licensed
+Requires **Python 3.12+**. Built on **httpx2** (the maintained continuation of
+httpx; classic `httpx` is not used) and **Pydantic v2**. Licensed
 [Apache-2.0](https://github.com/robert-malai/anafpy/blob/main/LICENSE) —
 independent / unofficial, not affiliated with ANAF, provided **as-is**.
 

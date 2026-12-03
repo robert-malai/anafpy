@@ -43,7 +43,8 @@ days) — the durable record stays on your side.
 > Status: **beta** (`0.x`), on PyPI as
 > [`anafpy`](https://pypi.org/project/anafpy/); the design rationale lives in
 > [`DESIGN.md`](DESIGN.md). Requires **Python 3.12+**; built on **httpx2**
-> and **Pydantic v2**.
+> (the maintained continuation of httpx, not classic `httpx`) and
+> **Pydantic v2**.
 
 **Documentation: [anafpy.readthedocs.io](https://anafpy.readthedocs.io)** — the
 end-user setup walkthrough, the library guides, and the API reference.
