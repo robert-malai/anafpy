@@ -157,7 +157,7 @@ exclude = ["**/.DS_Store"]
 # The pin names a CPython version, not a python-build-standalone build — a
 # rebuilt tag may pick up a newer pbs build of the same X.Y.Z.
 [tool.anafpy]
-bundle-python = "3.13.14"
+bundle-python = "3.13.18"
 
 [tool.ruff]
 line-length = 88
