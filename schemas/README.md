@@ -7,8 +7,9 @@ file is the provenance record and the re-vendoring playbook — when ANAF or OAS
 revises a source, the steps below reproduce every generated artifact.
 
 Codegen needs the `codegen` dependency group (`uv sync --group codegen`).
-`xsdata[cli]` is pinned `<25`: the `xsdata-pydantic` plugin targets the 24.x
-line, and newer core emits invalid fields.
+`xsdata` core and the `xsdata-pydantic` plugin move together: the plugin's 26.12
+line requires xsdata 26.11+, so the floors in `pyproject.toml` are raised as a
+pair.
 
 ## `ubl-2.1/` — OASIS UBL 2.1 XSDs
 
@@ -29,8 +30,7 @@ uv run python scripts/generate_ubl.py
 
 UBL 2.1 is a finished OASIS standard — this source should never change. If it ever
 must be re-vendored, drop the same subset from the ZIP into `ubl-2.1/` and rerun
-the script (it post-fixes a known xsdata-pydantic 24.x codegen bug; see its
-docstring).
+the script.
 
 ## `efactura/schematron/1.0.9/` — EN 16931 + CIUS-RO validation Schematron
 

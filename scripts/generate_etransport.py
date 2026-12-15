@@ -170,6 +170,10 @@ def main() -> int:
         "--relative-imports",
         str(XSD),
     ]
+    # xsdata ends by importing the package it wrote, which loads anafpy's own
+    # e-Transport modules — and they name the enum members the renamer below has
+    # not produced yet. The files are already written by then, so the exit code is
+    # not trusted; the import smoke test at the end is the check.
     subprocess.run(cmd, cwd=ROOT / "src", check=False)
 
     if not OUT_DIR.exists():

@@ -501,10 +501,10 @@ Hybrid, per design — do not collapse it:
 the `scripts/generate_*.py` scripts from vendored XSDs in `schemas/` —
 [schemas/README.md](schemas/README.md) is the provenance record and
 re-vendoring playbook (incl. the step-by-step for a CIUS-RO revision). They are
-committed as source but excluded from ruff/mypy/pyright (see `pyproject.toml`).
-To change them, edit the script / re-vendor and regenerate. `xsdata[cli]` is
-pinned `<25` — the `xsdata-pydantic` plugin targets the 24.x line and newer
-core emits invalid fields. The e-Transport script post-processes nomenclature
+committed as source, checked by `mypy --strict` like the rest of `src/`, but
+excluded from ruff and pyright (see `pyproject.toml`). To change them, edit the
+script / re-vendor and regenerate. `xsdata` and `xsdata-pydantic` move together
+(the plugin's 26.12 line requires xsdata 26.11+). The e-Transport script post-processes nomenclature
 enums into descriptive member names from the XSD's own annotations
 (`CodJudetType.CLUJ`, `CodTipOperatiuneType.TTN`, ...). The BNR script patches
 one namespace **on a temp copy** — BNR publishes the XML Schema namespace with

@@ -819,6 +819,20 @@ layer, §4/§5), reads the existing token store, and refreshes headlessly.
   **not** duplicated into the packaged README for PyPI's sake (PyPI has no
   notes field, and the shipped README would then drift from the repo's): a
   `Changelog` project URL points every version's project page at the releases.
+- **xsdata 26 and the generated models under mypy** (2026-12-15). The codegen
+  was held at `xsdata<25` because the `xsdata-pydantic` 24.5 plugin trailed
+  newer xsdata core and emitted invalid field definitions (one, a duplicated
+  `default=None` in XAdES, was repaired by `generate_ubl.py`). Plugin 26.12
+  requires and is tested against xsdata 26.11+, so both floors moved together,
+  the repair went away (it matched nothing), and the three packages were
+  regenerated: `xsdata_pydantic.models.BaseModel` bases, `IntEnum`/`StrEnum`
+  nomenclatures with unchanged values, no behavioural change in the suite or
+  the live TEST round-trips. Because the plugin now ships `py.typed` and types
+  `field()`, the generated packages came **into** `mypy --strict` (one
+  module-scoped `no-redef` for XAdES's twice-named `AnyType`). They stay out of
+  ruff (XSD metadata lines past 88 columns) and pyright, whose override rule
+  rejects the nested `Meta` and narrowed fields XSD inheritance produces by
+  design.
 - **Testing (layered)**: respx mock suite as the credential-free CI gate + an
   opt-in live suite (`ANAFPY_LIVE=1`) that re-confirms wire shapes — never a CI
   gate (registry data drifts; ANAF punishes hammering the public host). Mock
