@@ -164,7 +164,9 @@ bundle-python = "3.13.18"
 line-length = 88
 target-version = "py312"
 src = ["src", "tests"]
-# Generated model packages are formatted by their regeneration scripts, not linted.
+# Generated model packages are formatted by their regeneration scripts, not linted
+# (their XSD-derived metadata and doc lines run past 88 columns). mypy does check
+# them, strict, like the rest of src/.
 # design/ IS linted: since gallery.py drives the shipped renderer rather than
 # carrying its own copy of the layout, it is ordinary code and held to the same
 # bar. It stays out of mypy's `files`, being a script rather than a package.
@@ -186,16 +188,15 @@ select = ["E", "F", "I", "UP", "B", "SIM", "C4", "PTH", "RUF"]
 python_version = "3.12"
 strict = true
 files = ["src", "tests"]
-# Generated UBL/e-Transport model packages are excluded from strict typing.
-exclude = ['(^|/)(ubl|schema)/']
 # pyHanko ships py.typed but leaves many pdf_utils constructors unannotated; the
 # declaration signer (pdfsign) and its tests call them. Exempt calls INTO pyHanko
 # from the strict no-untyped-call rule without loosening our own code.
 untyped_calls_exclude = ["pyhanko"]
 
 [tool.pyright]
-# Mirrors the ruff/mypy stance for Pylance users: the generated model packages are
-# not analysable (xsdata-pydantic's `field()` is not a Pydantic field specifier).
+# The generated model packages stay out of Pylance's view: pyright's override rule
+# rejects what XSD inheritance generates by design (a nested `Meta` per subclass,
+# restriction types narrowing a parent's field). Code that uses them is checked.
 exclude = [
     "**/__pycache__",
     ".venv",
@@ -205,12 +206,18 @@ exclude = [
 ]
 
 [[tool.mypy.overrides]]
-module = ["xsdata_pydantic.*", "respx.*", "asn1crypto.*"]
+module = ["respx.*", "asn1crypto.*"]
 ignore_missing_imports = true
+
+# xsdata names both XAdES's `AnyType` complexType and its `Any` element class
+# `AnyType`, the second subclassing the first; the generated module shadows by design.
+[[tool.mypy.overrides]]
+module = ["anafpy.efactura.ubl.common.ubl_xad_esv132_2_1"]
+disable_error_code = ["no-redef"]
 
 [tool.coverage.run]
 source = ["anafpy"]
-# Generated model packages are excluded from coverage like from the other gates;
+# Generated model packages are excluded from coverage (and from ruff and pyright);
 # _codelists.py stays in (gate-clean and exercised by the authoring rules).
 omit = [
     "*/anafpy/efactura/ubl/*",
