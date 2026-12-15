@@ -25,7 +25,8 @@ dependencies = [
     "httpx2>=2.9",
     # >=2.9 for PEP 695 generic BaseModels (anafpy.public.models.RegistryLookup).
     "pydantic>=2.9",
-    "xsdata-pydantic>=24.5",
+    # >=26.12: the first plugin line that targets current xsdata core (26.11+).
+    "xsdata-pydantic>=26.12",
     # >=9.2 for wait_exponential_jitter(multiplier=...), which replaced `initial`.
     "tenacity>=9.2",
     # Unverified `exp` reads to schedule token refresh (verification is ANAF's job).
@@ -118,9 +119,9 @@ lint = ["ruff>=0.5", "mypy>=1.10"]
 # mkdocs-material + mkdocstrings: the documentation site (Read the Docs).
 docs = ["markitdown>=0.0.1", "mkdocs-material>=9.5", "mkdocstrings[python]>=0.27"]
 # Code generation of UBL / e-Transport models from vendored XSDs (dev-only).
-# xsdata is pinned to the 24.x line that the xsdata-pydantic plugin targets; newer
-# xsdata core drifts from the plugin and emits invalid Pydantic field definitions.
-codegen = ["xsdata-pydantic>=24.5", "xsdata[cli]>=24.5,<25"]
+# xsdata core and the xsdata-pydantic plugin move together: the plugin's 26.12
+# line requires (and is tested against) xsdata 26.11+.
+codegen = ["xsdata-pydantic>=26.12", "xsdata[cli]>=26.11"]
 dev = [
     { include-group = "test" },
     { include-group = "lint" },
