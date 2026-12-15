@@ -1,5 +1,8 @@
-from pydantic import BaseModel, ConfigDict
+from __future__ import annotations
+
+from pydantic import ConfigDict
 from xsdata_pydantic.fields import field
+from xsdata_pydantic.models import BaseModel
 
 from ..common.ubl_common_aggregate_components_2_1 import (
     AccountingCustomerParty,
@@ -61,15 +64,14 @@ __NAMESPACE__ = "urn:oasis:names:specification:ubl:schema:xsd:CreditNote-2"
 
 
 class CreditNoteType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Credit
-    Note.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Credit Note.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>A document used to
-    specify credits due to the Debtor from the
-    Creditor.</ns1:Definition> <ns1:ObjectClass>Credit
-    Note</ns1:ObjectClass> </ns1:Component>
-    "
+    specify credits due to the Debtor from the Creditor.</ns1:Definition>
+    <ns1:ObjectClass>Credit Note</ns1:ObjectClass> </ns1:Component>.
 
     :ivar ublextensions: A container for all extensions present in the
         document.
@@ -773,7 +775,6 @@ class CreditNoteType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     copy_indicator: CopyIndicator | None = field(
@@ -797,7 +798,6 @@ class CreditNoteType(BaseModel):
             "name": "IssueDate",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     issue_time: IssueTime | None = field(
@@ -997,7 +997,6 @@ class CreditNoteType(BaseModel):
             "name": "AccountingSupplierParty",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     accounting_customer_party: AccountingCustomerParty = field(
@@ -1005,7 +1004,6 @@ class CreditNoteType(BaseModel):
             "name": "AccountingCustomerParty",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     payee_party: PayeeParty | None = field(
@@ -1125,7 +1123,6 @@ class CreditNoteType(BaseModel):
             "name": "LegalMonetaryTotal",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     credit_note_line: list[CreditNoteLine] = field(
@@ -1141,8 +1138,8 @@ class CreditNoteType(BaseModel):
 
 class CreditNote(CreditNoteType):
     """
-    This element MUST be conveyed as the root element in any instance document
-    based on this Schema expression.
+    This element MUST be conveyed as the root element in any instance
+    document based on this Schema expression.
     """
 
     class Meta:

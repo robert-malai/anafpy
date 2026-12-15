@@ -1,7 +1,10 @@
+from __future__ import annotations
+
 from decimal import Decimal
 
-from pydantic import BaseModel, ConfigDict
+from pydantic import ConfigDict
 from xsdata_pydantic.fields import field
+from xsdata_pydantic.models import BaseModel
 
 __NAMESPACE__ = (
     "urn:un:unece:uncefact:data:specification:CoreComponentTypeSchemaModule:2"
@@ -9,19 +12,23 @@ __NAMESPACE__ = (
 
 
 class AmountType(BaseModel):
-    """<ns1:UniqueID
+    """
+    <ns1:UniqueID
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">UNDT000001</ns1:UniqueID>
     <ns1:CategoryCode
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">CCT</ns1:CategoryCode>
     <ns1:DictionaryEntryName
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">Amount.
 
-    Type</ns1:DictionaryEntryName>
-    <ns1:VersionID xmlns:ns1="urn:un:unece:uncefact:documentation:2">1.0</ns1:VersionID>
-    <ns1:Definition xmlns:ns1="urn:un:unece:uncefact:documentation:2">A number of monetary units specified in a currency where the unit of the currency is explicit or implied.</ns1:Definition>
-    <ns1:RepresentationTermName xmlns:ns1="urn:un:unece:uncefact:documentation:2">Amount</ns1:RepresentationTermName>
-    <ns1:PrimitiveType xmlns:ns1="urn:un:unece:uncefact:documentation:2">decimal</ns1:PrimitiveType>
-    "
+    Type</ns1:DictionaryEntryName> <ns1:VersionID
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">1.0</ns1:VersionID>
+    <ns1:Definition xmlns:ns1="urn:un:unece:uncefact:documentation:2">A
+    number of monetary units specified in a currency where the unit of the
+    currency is explicit or implied.</ns1:Definition>
+    <ns1:RepresentationTermName
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">Amount</ns1:RepresentationTermName>
+    <ns1:PrimitiveType
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">decimal</ns1:PrimitiveType>.
 
     :ivar value:
     :ivar currency_id: <ns1:UniqueID
@@ -63,11 +70,7 @@ class AmountType(BaseModel):
     """
 
     model_config = ConfigDict(defer_build=True)
-    value: Decimal = field(
-        metadata={
-            "required": True,
-        }
-    )
+    value: Decimal = field()
     currency_id: str | None = field(
         default=None,
         metadata={
@@ -85,19 +88,22 @@ class AmountType(BaseModel):
 
 
 class BinaryObjectType(BaseModel):
-    """<ns1:UniqueID
+    """
+    <ns1:UniqueID
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">UNDT000002</ns1:UniqueID>
     <ns1:CategoryCode
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">CCT</ns1:CategoryCode>
     <ns1:DictionaryEntryName
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">Binary Object.
 
-    Type</ns1:DictionaryEntryName>
-    <ns1:VersionID xmlns:ns1="urn:un:unece:uncefact:documentation:2">1.0</ns1:VersionID>
-    <ns1:Definition xmlns:ns1="urn:un:unece:uncefact:documentation:2">A set of finite-length sequences of binary octets.</ns1:Definition>
-    <ns1:RepresentationTermName xmlns:ns1="urn:un:unece:uncefact:documentation:2">Binary Object</ns1:RepresentationTermName>
-    <ns1:PrimitiveType xmlns:ns1="urn:un:unece:uncefact:documentation:2">binary</ns1:PrimitiveType>
-    "
+    Type</ns1:DictionaryEntryName> <ns1:VersionID
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">1.0</ns1:VersionID>
+    <ns1:Definition xmlns:ns1="urn:un:unece:uncefact:documentation:2">A set
+    of finite-length sequences of binary octets.</ns1:Definition>
+    <ns1:RepresentationTermName
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">Binary
+    Object</ns1:RepresentationTermName> <ns1:PrimitiveType
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">binary</ns1:PrimitiveType>.
 
     :ivar value:
     :ivar format: <ns1:UniqueID
@@ -206,7 +212,6 @@ class BinaryObjectType(BaseModel):
     model_config = ConfigDict(defer_build=True)
     value: bytes = field(
         metadata={
-            "required": True,
             "format": "base64",
         }
     )
@@ -252,20 +257,28 @@ class BinaryObjectType(BaseModel):
 
 
 class CodeType(BaseModel):
-    """<ns1:UniqueID
+    """
+    <ns1:UniqueID
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">UNDT000007</ns1:UniqueID>
     <ns1:CategoryCode
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">CCT</ns1:CategoryCode>
     <ns1:DictionaryEntryName
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">Code.
 
-    Type</ns1:DictionaryEntryName>
-    <ns1:VersionID xmlns:ns1="urn:un:unece:uncefact:documentation:2">1.0</ns1:VersionID>
-    <ns1:Definition xmlns:ns1="urn:un:unece:uncefact:documentation:2">A character string (letters, figures, or symbols) that for brevity and/or languange independence may be used to represent or replace a definitive value or text of an attribute together with relevant supplementary information.</ns1:Definition>
-    <ns1:RepresentationTermName xmlns:ns1="urn:un:unece:uncefact:documentation:2">Code</ns1:RepresentationTermName>
-    <ns1:PrimitiveType xmlns:ns1="urn:un:unece:uncefact:documentation:2">string</ns1:PrimitiveType>
-    <ns1:UsageRule xmlns:ns1="urn:un:unece:uncefact:documentation:2">Should not be used if the character string identifies an instance of an object class or an object in the real world, in which case the Identifier. Type should be used.</ns1:UsageRule>
-    "
+    Type</ns1:DictionaryEntryName> <ns1:VersionID
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">1.0</ns1:VersionID>
+    <ns1:Definition xmlns:ns1="urn:un:unece:uncefact:documentation:2">A
+    character string (letters, figures, or symbols) that for brevity and/or
+    languange independence may be used to represent or replace a definitive
+    value or text of an attribute together with relevant supplementary
+    information.</ns1:Definition> <ns1:RepresentationTermName
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">Code</ns1:RepresentationTermName>
+    <ns1:PrimitiveType
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">string</ns1:PrimitiveType>
+    <ns1:UsageRule xmlns:ns1="urn:un:unece:uncefact:documentation:2">Should
+    not be used if the character string identifies an instance of an object
+    class or an object in the real world, in which case the Identifier.
+    Type should be used.</ns1:UsageRule>.
 
     :ivar value:
     :ivar list_id: <ns1:UniqueID
@@ -429,12 +442,7 @@ class CodeType(BaseModel):
     """
 
     model_config = ConfigDict(defer_build=True)
-    value: str = field(
-        default="",
-        metadata={
-            "required": True,
-        },
-    )
+    value: str = field()
     list_id: str | None = field(
         default=None,
         metadata={
@@ -500,20 +508,24 @@ class CodeType(BaseModel):
 
 
 class DateTimeType(BaseModel):
-    """<ns1:UniqueID
+    """
+    <ns1:UniqueID
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">UNDT000008</ns1:UniqueID>
     <ns1:CategoryCode
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">CCT</ns1:CategoryCode>
-    <ns1:DictionaryEntryName xmlns:ns1="urn:un:unece:uncefact:documentation:2">Date
-    Time.
+    <ns1:DictionaryEntryName
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">Date Time.
 
-    Type</ns1:DictionaryEntryName>
-    <ns1:VersionID xmlns:ns1="urn:un:unece:uncefact:documentation:2">1.0</ns1:VersionID>
-    <ns1:Definition xmlns:ns1="urn:un:unece:uncefact:documentation:2">A particular point in the progression of time together with the relevant supplementary information.</ns1:Definition>
-    <ns1:RepresentationTermName xmlns:ns1="urn:un:unece:uncefact:documentation:2">Date Time</ns1:RepresentationTermName>
-    <ns1:PrimitiveType xmlns:ns1="urn:un:unece:uncefact:documentation:2">string</ns1:PrimitiveType>
-    <ns1:UsageRule xmlns:ns1="urn:un:unece:uncefact:documentation:2">Can be used for a date and/or time.</ns1:UsageRule>
-    "
+    Type</ns1:DictionaryEntryName> <ns1:VersionID
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">1.0</ns1:VersionID>
+    <ns1:Definition xmlns:ns1="urn:un:unece:uncefact:documentation:2">A
+    particular point in the progression of time together with the relevant
+    supplementary information.</ns1:Definition> <ns1:RepresentationTermName
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">Date
+    Time</ns1:RepresentationTermName> <ns1:PrimitiveType
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">string</ns1:PrimitiveType>
+    <ns1:UsageRule xmlns:ns1="urn:un:unece:uncefact:documentation:2">Can be
+    used for a date and/or time.</ns1:UsageRule>.
 
     :ivar value:
     :ivar format: <ns1:UniqueID
@@ -535,12 +547,7 @@ class DateTimeType(BaseModel):
     """
 
     model_config = ConfigDict(defer_build=True)
-    value: str = field(
-        default="",
-        metadata={
-            "required": True,
-        },
-    )
+    value: str = field()
     format: str | None = field(
         default=None,
         metadata={
@@ -550,19 +557,24 @@ class DateTimeType(BaseModel):
 
 
 class IdentifierType(BaseModel):
-    """<ns1:UniqueID
+    """
+    <ns1:UniqueID
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">UNDT000011</ns1:UniqueID>
     <ns1:CategoryCode
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">CCT</ns1:CategoryCode>
     <ns1:DictionaryEntryName
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">Identifier.
 
-    Type</ns1:DictionaryEntryName>
-    <ns1:VersionID xmlns:ns1="urn:un:unece:uncefact:documentation:2">1.0</ns1:VersionID>
-    <ns1:Definition xmlns:ns1="urn:un:unece:uncefact:documentation:2">A character string to identify and distinguish uniquely, one instance of an object in an identification scheme from all other objects in the same scheme together with relevant supplementary information.</ns1:Definition>
-    <ns1:RepresentationTermName xmlns:ns1="urn:un:unece:uncefact:documentation:2">Identifier</ns1:RepresentationTermName>
-    <ns1:PrimitiveType xmlns:ns1="urn:un:unece:uncefact:documentation:2">string</ns1:PrimitiveType>
-    "
+    Type</ns1:DictionaryEntryName> <ns1:VersionID
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">1.0</ns1:VersionID>
+    <ns1:Definition xmlns:ns1="urn:un:unece:uncefact:documentation:2">A
+    character string to identify and distinguish uniquely, one instance of
+    an object in an identification scheme from all other objects in the
+    same scheme together with relevant supplementary
+    information.</ns1:Definition> <ns1:RepresentationTermName
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">Identifier</ns1:RepresentationTermName>
+    <ns1:PrimitiveType
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">string</ns1:PrimitiveType>.
 
     :ivar value:
     :ivar scheme_id: <ns1:UniqueID
@@ -695,12 +707,7 @@ class IdentifierType(BaseModel):
     """
 
     model_config = ConfigDict(defer_build=True)
-    value: str = field(
-        default="",
-        metadata={
-            "required": True,
-        },
-    )
+    value: str = field()
     scheme_id: str | None = field(
         default=None,
         metadata={
@@ -753,19 +760,23 @@ class IdentifierType(BaseModel):
 
 
 class IndicatorType(BaseModel):
-    """<ns1:UniqueID
+    """
+    <ns1:UniqueID
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">UNDT000012</ns1:UniqueID>
     <ns1:CategoryCode
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">CCT</ns1:CategoryCode>
     <ns1:DictionaryEntryName
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">Indicator.
 
-    Type</ns1:DictionaryEntryName>
-    <ns1:VersionID xmlns:ns1="urn:un:unece:uncefact:documentation:2">1.0</ns1:VersionID>
-    <ns1:Definition xmlns:ns1="urn:un:unece:uncefact:documentation:2">A list of two mutually exclusive Boolean values that express the only possible states of a Property.</ns1:Definition>
-    <ns1:RepresentationTermName xmlns:ns1="urn:un:unece:uncefact:documentation:2">Indicator</ns1:RepresentationTermName>
-    <ns1:PrimitiveType xmlns:ns1="urn:un:unece:uncefact:documentation:2">string</ns1:PrimitiveType>
-    "
+    Type</ns1:DictionaryEntryName> <ns1:VersionID
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">1.0</ns1:VersionID>
+    <ns1:Definition xmlns:ns1="urn:un:unece:uncefact:documentation:2">A
+    list of two mutually exclusive Boolean values that express the only
+    possible states of a Property.</ns1:Definition>
+    <ns1:RepresentationTermName
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">Indicator</ns1:RepresentationTermName>
+    <ns1:PrimitiveType
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">string</ns1:PrimitiveType>.
 
     :ivar value:
     :ivar format: <ns1:UniqueID
@@ -788,12 +799,7 @@ class IndicatorType(BaseModel):
     """
 
     model_config = ConfigDict(defer_build=True)
-    value: str = field(
-        default="",
-        metadata={
-            "required": True,
-        },
-    )
+    value: str = field()
     format: str | None = field(
         default=None,
         metadata={
@@ -803,19 +809,22 @@ class IndicatorType(BaseModel):
 
 
 class MeasureType(BaseModel):
-    """<ns1:UniqueID
+    """
+    <ns1:UniqueID
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">UNDT000013</ns1:UniqueID>
     <ns1:CategoryCode
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">CCT</ns1:CategoryCode>
     <ns1:DictionaryEntryName
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">Measure.
 
-    Type</ns1:DictionaryEntryName>
-    <ns1:VersionID xmlns:ns1="urn:un:unece:uncefact:documentation:2">1.0</ns1:VersionID>
-    <ns1:Definition xmlns:ns1="urn:un:unece:uncefact:documentation:2">A numeric value determined by measuring an object along with the specified unit of measure.</ns1:Definition>
-    <ns1:RepresentationTermName xmlns:ns1="urn:un:unece:uncefact:documentation:2">Measure</ns1:RepresentationTermName>
-    <ns1:PrimitiveType xmlns:ns1="urn:un:unece:uncefact:documentation:2">decimal</ns1:PrimitiveType>
-    "
+    Type</ns1:DictionaryEntryName> <ns1:VersionID
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">1.0</ns1:VersionID>
+    <ns1:Definition xmlns:ns1="urn:un:unece:uncefact:documentation:2">A
+    numeric value determined by measuring an object along with the
+    specified unit of measure.</ns1:Definition> <ns1:RepresentationTermName
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">Measure</ns1:RepresentationTermName>
+    <ns1:PrimitiveType
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">decimal</ns1:PrimitiveType>.
 
     :ivar value:
     :ivar unit_code: <ns1:UniqueID
@@ -857,11 +866,7 @@ class MeasureType(BaseModel):
     """
 
     model_config = ConfigDict(defer_build=True)
-    value: Decimal = field(
-        metadata={
-            "required": True,
-        }
-    )
+    value: Decimal = field()
     unit_code: str | None = field(
         default=None,
         metadata={
@@ -879,19 +884,24 @@ class MeasureType(BaseModel):
 
 
 class NumericType(BaseModel):
-    """<ns1:UniqueID
+    """
+    <ns1:UniqueID
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">UNDT000014</ns1:UniqueID>
     <ns1:CategoryCode
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">CCT</ns1:CategoryCode>
     <ns1:DictionaryEntryName
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">Numeric.
 
-    Type</ns1:DictionaryEntryName>
-    <ns1:VersionID xmlns:ns1="urn:un:unece:uncefact:documentation:2">1.0</ns1:VersionID>
-    <ns1:Definition xmlns:ns1="urn:un:unece:uncefact:documentation:2">Numeric information that is assigned or is determined by calculation, counting, or sequencing. It does not require a unit of quantity or unit of measure.</ns1:Definition>
-    <ns1:RepresentationTermName xmlns:ns1="urn:un:unece:uncefact:documentation:2">Numeric</ns1:RepresentationTermName>
-    <ns1:PrimitiveType xmlns:ns1="urn:un:unece:uncefact:documentation:2">string</ns1:PrimitiveType>
-    "
+    Type</ns1:DictionaryEntryName> <ns1:VersionID
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">1.0</ns1:VersionID>
+    <ns1:Definition
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">Numeric information
+    that is assigned or is determined by calculation, counting, or
+    sequencing. It does not require a unit of quantity or unit of
+    measure.</ns1:Definition> <ns1:RepresentationTermName
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">Numeric</ns1:RepresentationTermName>
+    <ns1:PrimitiveType
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">string</ns1:PrimitiveType>.
 
     :ivar value:
     :ivar format: <ns1:UniqueID
@@ -914,11 +924,7 @@ class NumericType(BaseModel):
     """
 
     model_config = ConfigDict(defer_build=True)
-    value: Decimal = field(
-        metadata={
-            "required": True,
-        }
-    )
+    value: Decimal = field()
     format: str | None = field(
         default=None,
         metadata={
@@ -928,19 +934,22 @@ class NumericType(BaseModel):
 
 
 class QuantityType(BaseModel):
-    """<ns1:UniqueID
+    """
+    <ns1:UniqueID
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">UNDT000018</ns1:UniqueID>
     <ns1:CategoryCode
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">CCT</ns1:CategoryCode>
     <ns1:DictionaryEntryName
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">Quantity.
 
-    Type</ns1:DictionaryEntryName>
-    <ns1:VersionID xmlns:ns1="urn:un:unece:uncefact:documentation:2">1.0</ns1:VersionID>
-    <ns1:Definition xmlns:ns1="urn:un:unece:uncefact:documentation:2">A counted number of non-monetary units possibly including fractions.</ns1:Definition>
-    <ns1:RepresentationTermName xmlns:ns1="urn:un:unece:uncefact:documentation:2">Quantity</ns1:RepresentationTermName>
-    <ns1:PrimitiveType xmlns:ns1="urn:un:unece:uncefact:documentation:2">decimal</ns1:PrimitiveType>
-    "
+    Type</ns1:DictionaryEntryName> <ns1:VersionID
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">1.0</ns1:VersionID>
+    <ns1:Definition xmlns:ns1="urn:un:unece:uncefact:documentation:2">A
+    counted number of non-monetary units possibly including
+    fractions.</ns1:Definition> <ns1:RepresentationTermName
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">Quantity</ns1:RepresentationTermName>
+    <ns1:PrimitiveType
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">decimal</ns1:PrimitiveType>.
 
     :ivar value:
     :ivar unit_code: <ns1:UniqueID
@@ -1017,11 +1026,7 @@ class QuantityType(BaseModel):
     """
 
     model_config = ConfigDict(defer_build=True)
-    value: Decimal = field(
-        metadata={
-            "required": True,
-        }
-    )
+    value: Decimal = field()
     unit_code: str | None = field(
         default=None,
         metadata={
@@ -1053,19 +1058,23 @@ class QuantityType(BaseModel):
 
 
 class TextType(BaseModel):
-    """<ns1:UniqueID
+    """
+    <ns1:UniqueID
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">UNDT000019</ns1:UniqueID>
     <ns1:CategoryCode
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">CCT</ns1:CategoryCode>
     <ns1:DictionaryEntryName
     xmlns:ns1="urn:un:unece:uncefact:documentation:2">Text.
 
-    Type</ns1:DictionaryEntryName>
-    <ns1:VersionID xmlns:ns1="urn:un:unece:uncefact:documentation:2">1.0</ns1:VersionID>
-    <ns1:Definition xmlns:ns1="urn:un:unece:uncefact:documentation:2">A character string (i.e. a finite set of characters) generally in the form of words of a language.</ns1:Definition>
-    <ns1:RepresentationTermName xmlns:ns1="urn:un:unece:uncefact:documentation:2">Text</ns1:RepresentationTermName>
-    <ns1:PrimitiveType xmlns:ns1="urn:un:unece:uncefact:documentation:2">string</ns1:PrimitiveType>
-    "
+    Type</ns1:DictionaryEntryName> <ns1:VersionID
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">1.0</ns1:VersionID>
+    <ns1:Definition xmlns:ns1="urn:un:unece:uncefact:documentation:2">A
+    character string (i.e. a finite set of characters) generally in the
+    form of words of a language.</ns1:Definition>
+    <ns1:RepresentationTermName
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">Text</ns1:RepresentationTermName>
+    <ns1:PrimitiveType
+    xmlns:ns1="urn:un:unece:uncefact:documentation:2">string</ns1:PrimitiveType>.
 
     :ivar value:
     :ivar language_id: <ns1:UniqueID
@@ -1105,12 +1114,7 @@ class TextType(BaseModel):
     """
 
     model_config = ConfigDict(defer_build=True)
-    value: str = field(
-        default="",
-        metadata={
-            "required": True,
-        },
-    )
+    value: str = field()
     language_id: str | None = field(
         default=None,
         metadata={

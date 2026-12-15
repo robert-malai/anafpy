@@ -1,6 +1,9 @@
-from pydantic import BaseModel, ConfigDict
+from __future__ import annotations
+
+from pydantic import ConfigDict
 from xsdata.models.datatype import XmlDate
 from xsdata_pydantic.fields import field
+from xsdata_pydantic.models import BaseModel
 
 __NAMESPACE__ = "https://www.bnr.ro/xsd"
 
@@ -10,7 +13,7 @@ class LtCube(BaseModel):
         name = "LT_Cube"
 
     model_config = ConfigDict(defer_build=True)
-    rate: list["LtCube.Rate"] = field(
+    rate: list[LtCube.Rate] = field(
         default_factory=list,
         metadata={
             "name": "Rate",
@@ -22,24 +25,20 @@ class LtCube(BaseModel):
     date: XmlDate = field(
         metadata={
             "type": "Attribute",
-            "required": True,
         }
     )
 
     class Rate(BaseModel):
         model_config = ConfigDict(defer_build=True)
         value: str = field(
-            default="",
             metadata={
-                "required": True,
                 "min_exclusive": "0",
                 "pattern": r"\d+.\d{4}",
-            },
+            }
         )
         currency: str = field(
             metadata={
                 "type": "Attribute",
-                "required": True,
                 "pattern": r"[A-Z]{3}",
             }
         )
@@ -62,7 +61,6 @@ class LtHeader(BaseModel):
             "name": "Publisher",
             "type": "Element",
             "namespace": "https://www.bnr.ro/xsd",
-            "required": True,
             "min_length": 1,
             "pattern": r"[\S]{1}.{0,99}",
         }
@@ -72,7 +70,6 @@ class LtHeader(BaseModel):
             "name": "PublishingDate",
             "type": "Element",
             "namespace": "https://www.bnr.ro/xsd",
-            "required": True,
         }
     )
     message_type: str = field(
@@ -80,7 +77,6 @@ class LtHeader(BaseModel):
             "name": "MessageType",
             "type": "Element",
             "namespace": "https://www.bnr.ro/xsd",
-            "required": True,
             "pattern": r"[A-Z]{2}",
         }
     )
@@ -99,14 +95,12 @@ class DataSet(BaseModel):
         metadata={
             "name": "Header",
             "type": "Element",
-            "required": True,
         }
     )
-    body: "DataSet.Body" = field(
+    body: DataSet.Body = field(
         metadata={
             "name": "Body",
             "type": "Element",
-            "required": True,
         }
     )
 
@@ -116,7 +110,6 @@ class DataSet(BaseModel):
             metadata={
                 "name": "Subject",
                 "type": "Element",
-                "required": True,
                 "min_length": 1,
                 "pattern": r"[\S]{1}.{0,99}",
             }
@@ -134,7 +127,6 @@ class DataSet(BaseModel):
             metadata={
                 "name": "OrigCurrency",
                 "type": "Element",
-                "required": True,
                 "pattern": r"[A-Z]{3}",
             }
         )

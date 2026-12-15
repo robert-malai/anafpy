@@ -1,7 +1,8 @@
-from typing import Optional
+from __future__ import annotations
 
-from pydantic import BaseModel, ConfigDict
+from pydantic import ConfigDict
 from xsdata_pydantic.fields import field
+from xsdata_pydantic.models import BaseModel
 
 from .ubl_common_basic_components_2_1 import (
     AcceptedVariantsDescription,
@@ -833,15 +834,15 @@ __NAMESPACE__ = (
 
 
 class ActivityPropertyType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Activity
-    Property.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Activity Property.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a name/value pair for a property of an inventory planning
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    name/value pair for a property of an inventory planning
     activity.</ns1:Definition> <ns1:ObjectClass>Activity
-    Property</ns1:ObjectClass> </ns1:Component>
-    "
+    Property</ns1:ObjectClass> </ns1:Component>.
 
     :ivar name: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -873,7 +874,6 @@ class ActivityPropertyType(BaseModel):
             "name": "Name",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     value: Value = field(
@@ -881,20 +881,19 @@ class ActivityPropertyType(BaseModel):
             "name": "Value",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
 
 
 class AddressLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Address
-    Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Address Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    an unstructured address line.</ns1:Definition>
-    <ns1:ObjectClass>Address Line</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define an
+    unstructured address line.</ns1:Definition> <ns1:ObjectClass>Address
+    Line</ns1:ObjectClass> </ns1:Component>.
 
     :ivar line: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -915,21 +914,19 @@ class AddressLineType(BaseModel):
             "name": "Line",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
 
 
 class AirTransportType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Air
-    Transport.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Air Transport.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    identify a specific aircraft used for
-    transportation.</ns1:Definition> <ns1:ObjectClass>Air
-    Transport</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to identify a
+    specific aircraft used for transportation.</ns1:Definition>
+    <ns1:ObjectClass>Air Transport</ns1:ObjectClass> </ns1:Component>.
 
     :ivar aircraft_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -950,21 +947,20 @@ class AirTransportType(BaseModel):
             "name": "AircraftID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
 
 
 class AuctionTermsType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Auction
-    Terms.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Auction Terms.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe the terms to be fulfilled by tenderers if an auction is to
-    be executed before the awarding of a tender.</ns1:Definition>
-    <ns1:ObjectClass>Auction Terms</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    the terms to be fulfilled by tenderers if an auction is to be executed
+    before the awarding of a tender.</ns1:Definition>
+    <ns1:ObjectClass>Auction Terms</ns1:ObjectClass> </ns1:Component>.
 
     :ivar auction_constraint_indicator: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -1117,15 +1113,15 @@ class AuctionTermsType(BaseModel):
 
 
 class AwardingCriterionResponseType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Awarding
-    Criterion Response.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Awarding Criterion Response.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>Defines the
-    response for an awarding criterion from the tendering
-    party.</ns1:Definition> <ns1:ObjectClass>Awarding Criterion
-    Response</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>Defines the response
+    for an awarding criterion from the tendering party.</ns1:Definition>
+    <ns1:ObjectClass>Awarding Criterion Response</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -1268,7 +1264,7 @@ class AwardingCriterionResponseType(BaseModel):
         },
     )
     subordinate_awarding_criterion_response: list[
-        "SubordinateAwardingCriterionResponse"
+        SubordinateAwardingCriterionResponse
     ] = field(
         default_factory=list,
         metadata={
@@ -1280,18 +1276,17 @@ class AwardingCriterionResponseType(BaseModel):
 
 
 class AwardingCriterionType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Awarding
-    Criterion.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Awarding Criterion.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a criterion from the contracting party that will be taken into
-    account when awarding a contract. An awarding criterion can be
-    objective, when it can be evaluated following a formula, or
-    subjective, when human analysis is required.</ns1:Definition>
-    <ns1:ObjectClass>Awarding Criterion</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    criterion from the contracting party that will be taken into account
+    when awarding a contract. An awarding criterion can be objective, when
+    it can be evaluated following a formula, or subjective, when human
+    analysis is required.</ns1:Definition> <ns1:ObjectClass>Awarding
+    Criterion</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -1549,7 +1544,7 @@ class AwardingCriterionType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    subordinate_awarding_criterion: list["SubordinateAwardingCriterion"] = field(
+    subordinate_awarding_criterion: list[SubordinateAwardingCriterion] = field(
         default_factory=list,
         metadata={
             "name": "SubordinateAwardingCriterion",
@@ -1560,14 +1555,14 @@ class AwardingCriterionType(BaseModel):
 
 
 class CardAccountType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Card
-    Account.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Card Account.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a credit card, debit card, or charge card account.</ns1:Definition>
-    <ns1:ObjectClass>Card Account</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    credit card, debit card, or charge card account.</ns1:Definition>
+    <ns1:ObjectClass>Card Account</ns1:ObjectClass> </ns1:Component>.
 
     :ivar primary_account_number_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -1710,7 +1705,6 @@ class CardAccountType(BaseModel):
             "name": "PrimaryAccountNumberID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     network_id: NetworkId = field(
@@ -1718,7 +1712,6 @@ class CardAccountType(BaseModel):
             "name": "NetworkID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     card_type_code: CardTypeCode | None = field(
@@ -1796,15 +1789,14 @@ class CardAccountType(BaseModel):
 
 
 class CatalogueReferenceType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Catalogue
-    Reference.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Catalogue Reference.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a reference to a catalogue.</ns1:Definition>
-    <ns1:ObjectClass>Catalogue Reference</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    reference to a catalogue.</ns1:Definition> <ns1:ObjectClass>Catalogue
+    Reference</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -1934,7 +1926,6 @@ class CatalogueReferenceType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     uuid: Uuid | None = field(
@@ -2012,15 +2003,15 @@ class CatalogueReferenceType(BaseModel):
 
 
 class ClassificationCategoryType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Classification Category.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a category within a classification scheme.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    category within a classification scheme.</ns1:Definition>
     <ns1:ObjectClass>Classification Category</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar name: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -2106,7 +2097,7 @@ class ClassificationCategoryType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    categorizes_classification_category: list["CategorizesClassificationCategory"] = (
+    categorizes_classification_category: list[CategorizesClassificationCategory] = (
         field(
             default_factory=list,
             metadata={
@@ -2119,15 +2110,16 @@ class ClassificationCategoryType(BaseModel):
 
 
 class ClauseType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Clause.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Clause.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a clause (a distinct article or provision) in a contract, treaty,
-    will, or other formal or legal written document requiring
-    compliance.</ns1:Definition>
-    <ns1:ObjectClass>Clause</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    clause (a distinct article or provision) in a contract, treaty, will,
+    or other formal or legal written document requiring
+    compliance.</ns1:Definition> <ns1:ObjectClass>Clause</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -2172,15 +2164,15 @@ class ClauseType(BaseModel):
 
 
 class CommodityClassificationType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Commodity
-    Classification.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Commodity Classification.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe the classification of a commodity.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    the classification of a commodity.</ns1:Definition>
     <ns1:ObjectClass>Commodity Classification</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar nature_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -2277,14 +2269,14 @@ class CommodityClassificationType(BaseModel):
 
 
 class CommunicationType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Communication.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a means of communication.</ns1:Definition>
-    <ns1:ObjectClass>Communication</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    means of communication.</ns1:Definition>
+    <ns1:ObjectClass>Communication</ns1:ObjectClass> </ns1:Component>.
 
     :ivar channel_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -2354,13 +2346,14 @@ class CommunicationType(BaseModel):
 
 
 class ConditionType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Condition.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Condition.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a measurable condition of an object.</ns1:Definition>
-    <ns1:ObjectClass>Condition</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    measurable condition of an object.</ns1:Definition>
+    <ns1:ObjectClass>Condition</ns1:ObjectClass> </ns1:Component>.
 
     :ivar attribute_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -2429,7 +2422,6 @@ class ConditionType(BaseModel):
             "name": "AttributeID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     measure: Measure | None = field(
@@ -2467,15 +2459,15 @@ class ConditionType(BaseModel):
 
 
 class ConsumptionAverageType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Consumption Average.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    an average consumption as a monetary amount.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define an
+    average consumption as a monetary amount.</ns1:Definition>
     <ns1:ObjectClass>Consumption Average</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar average_amount: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -2525,15 +2517,15 @@ class ConsumptionAverageType(BaseModel):
 
 
 class ConsumptionCorrectionType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Consumption Correction.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>The Statement of
     correction, for examples heating correction.</ns1:Definition>
     <ns1:ObjectClass>Consumption Correction</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar correction_type: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -2791,15 +2783,15 @@ class ConsumptionCorrectionType(BaseModel):
 
 
 class ContractExecutionRequirementType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Contract
-    Execution Requirement.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Contract Execution Requirement.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a requirement for execution of a contract.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    requirement for execution of a contract.</ns1:Definition>
     <ns1:ObjectClass>Contract Execution Requirement</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar name: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -2868,15 +2860,15 @@ class ContractExecutionRequirementType(BaseModel):
 
 
 class ContractingActivityType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Contracting Activity.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>The nature of the
     type of business of the organization.</ns1:Definition>
     <ns1:ObjectClass>Contracting Activity</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar activity_type_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -2923,15 +2915,15 @@ class ContractingActivityType(BaseModel):
 
 
 class ContractingPartyTypeType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Contracting Party Type.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>The type of
     contracting party that is independent of its role.</ns1:Definition>
     <ns1:ObjectClass>Contracting Party Type</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar party_type_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -2977,13 +2969,14 @@ class ContractingPartyTypeType(BaseModel):
 
 
 class CountryType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Country.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Country.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a country.</ns1:Definition>
-    <ns1:ObjectClass>Country</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    country.</ns1:Definition> <ns1:ObjectClass>Country</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar identification_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -3031,14 +3024,14 @@ class CountryType(BaseModel):
 
 
 class CreditAccountType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Credit
-    Account.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Credit Account.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    identify a credit account for sales on account.</ns1:Definition>
-    <ns1:ObjectClass>Credit Account</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to identify a
+    credit account for sales on account.</ns1:Definition>
+    <ns1:ObjectClass>Credit Account</ns1:ObjectClass> </ns1:Component>.
 
     :ivar account_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -3060,20 +3053,19 @@ class CreditAccountType(BaseModel):
             "name": "AccountID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
 
 
 class DeliveryUnitType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Delivery
-    Unit.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Delivery Unit.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a delivery unit.</ns1:Definition> <ns1:ObjectClass>Delivery
-    Unit</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    delivery unit.</ns1:Definition> <ns1:ObjectClass>Delivery
+    Unit</ns1:ObjectClass> </ns1:Component>.
 
     :ivar batch_quantity: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -3126,7 +3118,6 @@ class DeliveryUnitType(BaseModel):
             "name": "BatchQuantity",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     consumer_unit_quantity: ConsumerUnitQuantity | None = field(
@@ -3148,14 +3139,15 @@ class DeliveryUnitType(BaseModel):
 
 
 class DimensionType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Dimension.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Dimension.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a measurable dimension (length, mass, weight, volume, or area) of an
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    measurable dimension (length, mass, weight, volume, or area) of an
     item.</ns1:Definition> <ns1:ObjectClass>Dimension</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar attribute_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -3224,7 +3216,6 @@ class DimensionType(BaseModel):
             "name": "AttributeID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     measure: Measure | None = field(
@@ -3262,15 +3253,15 @@ class DimensionType(BaseModel):
 
 
 class EconomicOperatorRoleType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Economic
-    Operator Role.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Economic Operator Role.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe the tenderer contracting role.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    the tenderer contracting role.</ns1:Definition>
     <ns1:ObjectClass>Economic Operator Role</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar role_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -3316,14 +3307,14 @@ class EconomicOperatorRoleType(BaseModel):
 
 
 class EventCommentType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Event
-    Comment.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Event Comment.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    comments about a retail event.</ns1:Definition>
-    <ns1:ObjectClass>Event Comment</ns1:ObjectClass> </ns1:Component>
-    "
+    comments about a retail event.</ns1:Definition> <ns1:ObjectClass>Event
+    Comment</ns1:ObjectClass> </ns1:Component>.
 
     :ivar comment: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -3366,7 +3357,6 @@ class EventCommentType(BaseModel):
             "name": "Comment",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     issue_date: IssueDate | None = field(
@@ -3388,15 +3378,15 @@ class EventCommentType(BaseModel):
 
 
 class EventTacticEnumerationType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Event
-    Tactic Enumeration.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Event Tactic Enumeration.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a set of codes that describes a retail tactic.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    set of codes that describes a retail tactic.</ns1:Definition>
     <ns1:ObjectClass>Event Tactic Enumeration</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar consumer_incentive_tactic_type_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -3489,14 +3479,14 @@ class EventTacticEnumerationType(BaseModel):
 
 
 class EvidenceSuppliedType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Evidence
-    Supplied.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Evidence Supplied.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>A reference to
     evidence.</ns1:Definition> <ns1:ObjectClass>Evidence
-    Supplied</ns1:ObjectClass> </ns1:Component>
-    "
+    Supplied</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -3517,21 +3507,20 @@ class EvidenceSuppliedType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
 
 
 class ExternalReferenceType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>External
-    Reference.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>External Reference.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe an external object, such as a document stored at a remote
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    an external object, such as a document stored at a remote
     location.</ns1:Definition> <ns1:ObjectClass>External
-    Reference</ns1:ObjectClass> </ns1:Component>
-    "
+    Reference</ns1:ObjectClass> </ns1:Component>.
 
     :ivar uri: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -3751,18 +3740,17 @@ class ExternalReferenceType(BaseModel):
 
 
 class ForecastExceptionCriterionLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Forecast
-    Exception Criterion Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Forecast Exception Criterion Line.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>Establishes the
-    criterion for one of the three types of exceptions. This class
-    provides criteria for the kind of forecast exception, the
-    identification of the purpose of the forecast, the source of data
-    and the time basis criterion for the exception.</ns1:Definition>
-    <ns1:ObjectClass>Forecast Exception Criterion Line</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    criterion for one of the three types of exceptions. This class provides
+    criteria for the kind of forecast exception, the identification of the
+    purpose of the forecast, the source of data and the time basis
+    criterion for the exception.</ns1:Definition> <ns1:ObjectClass>Forecast
+    Exception Criterion Line</ns1:ObjectClass> </ns1:Component>.
 
     :ivar forecast_purpose_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -3837,7 +3825,6 @@ class ForecastExceptionCriterionLineType(BaseModel):
             "name": "ForecastPurposeCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     forecast_type_code: ForecastTypeCode = field(
@@ -3845,7 +3832,6 @@ class ForecastExceptionCriterionLineType(BaseModel):
             "name": "ForecastTypeCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     comparison_data_source_code: ComparisonDataSourceCode | None = field(
@@ -3861,7 +3847,6 @@ class ForecastExceptionCriterionLineType(BaseModel):
             "name": "DataSourceCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     time_delta_days_quantity: TimeDeltaDaysQuantity | None = field(
@@ -3875,19 +3860,18 @@ class ForecastExceptionCriterionLineType(BaseModel):
 
 
 class ForecastExceptionType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Forecast
-    Exception.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Forecast Exception.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>As explained in
     Exception Criteria Line: Three types of exception criteria can be
     defined, Operational, Metric or Forecast Exceptions. This class
     provides criteria for forecast exception type: the identification of
     the purpose of the forecast, the source of data and the time basis
-    criteria for the exception.</ns1:Definition>
-    <ns1:ObjectClass>Forecast Exception</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    criteria for the exception.</ns1:Definition> <ns1:ObjectClass>Forecast
+    Exception</ns1:ObjectClass> </ns1:Component>.
 
     :ivar forecast_purpose_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -3992,7 +3976,6 @@ class ForecastExceptionType(BaseModel):
             "name": "ForecastPurposeCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     forecast_type_code: ForecastTypeCode = field(
@@ -4000,7 +3983,6 @@ class ForecastExceptionType(BaseModel):
             "name": "ForecastTypeCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     issue_date: IssueDate = field(
@@ -4008,7 +3990,6 @@ class ForecastExceptionType(BaseModel):
             "name": "IssueDate",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     issue_time: IssueTime | None = field(
@@ -4024,7 +4005,6 @@ class ForecastExceptionType(BaseModel):
             "name": "DataSourceCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     comparison_data_code: ComparisonDataCode | None = field(
@@ -4054,16 +4034,15 @@ class ForecastExceptionType(BaseModel):
 
 
 class ItemComparisonType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Item
-    Comparison.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Item Comparison.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>A class to provide
     information about price and quantity of an item for use in price
-    comparisons based on price, quantity, or
-    measurements.</ns1:Definition> <ns1:ObjectClass>Item
-    Comparison</ns1:ObjectClass> </ns1:Component>
-    "
+    comparisons based on price, quantity, or measurements.</ns1:Definition>
+    <ns1:ObjectClass>Item Comparison</ns1:ObjectClass> </ns1:Component>.
 
     :ivar price_amount: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -4110,15 +4089,15 @@ class ItemComparisonType(BaseModel):
 
 
 class ItemPropertyGroupType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Item
-    Property Group.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Item Property Group.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a property group or classification.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    property group or classification.</ns1:Definition>
     <ns1:ObjectClass>Item Property Group</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -4165,7 +4144,6 @@ class ItemPropertyGroupType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     name: Name | None = field(
@@ -4187,15 +4165,15 @@ class ItemPropertyGroupType(BaseModel):
 
 
 class ItemPropertyRangeType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Item
-    Property Range.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Item Property Range.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a range of values for an item property.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    range of values for an item property.</ns1:Definition>
     <ns1:ObjectClass>Item Property Range</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar minimum_value: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -4243,13 +4221,14 @@ class ItemPropertyRangeType(BaseModel):
 
 
 class LanguageType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Language.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Language.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a language.</ns1:Definition>
-    <ns1:ObjectClass>Language</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    language.</ns1:Definition> <ns1:ObjectClass>Language</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -4314,15 +4293,15 @@ class LanguageType(BaseModel):
 
 
 class LocationCoordinateType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Location
-    Coordinate.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Location Coordinate.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class for
-    defining a set of geographical coordinates (apparently
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class for defining
+    a set of geographical coordinates (apparently
     misnamed).</ns1:Definition> <ns1:ObjectClass>Location
-    Coordinate</ns1:ObjectClass> </ns1:Component>
-    "
+    Coordinate</ns1:ObjectClass> </ns1:Component>.
 
     :ivar coordinate_system_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -4495,14 +4474,14 @@ class LocationCoordinateType(BaseModel):
 
 
 class MeterPropertyType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Meter
-    Property.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Meter Property.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>The name of this
     meter property.</ns1:Definition> <ns1:ObjectClass>Meter
-    Property</ns1:ObjectClass> </ns1:Component>
-    "
+    Property</ns1:ObjectClass> </ns1:Component>.
 
     :ivar name: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -4609,14 +4588,14 @@ class MeterPropertyType(BaseModel):
 
 
 class MeterReadingType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Meter
-    Reading.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Meter Reading.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a meter reading.</ns1:Definition> <ns1:ObjectClass>Meter
-    Reading</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    meter reading.</ns1:Definition> <ns1:ObjectClass>Meter
+    Reading</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -4820,7 +4799,6 @@ class MeterReadingType(BaseModel):
             "name": "PreviousMeterReadingDate",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     previous_meter_quantity: PreviousMeterQuantity = field(
@@ -4828,7 +4806,6 @@ class MeterReadingType(BaseModel):
             "name": "PreviousMeterQuantity",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     latest_meter_reading_date: LatestMeterReadingDate = field(
@@ -4836,7 +4813,6 @@ class MeterReadingType(BaseModel):
             "name": "LatestMeterReadingDate",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     latest_meter_quantity: LatestMeterQuantity = field(
@@ -4844,7 +4820,6 @@ class MeterReadingType(BaseModel):
             "name": "LatestMeterQuantity",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     previous_meter_reading_method: PreviousMeterReadingMethod | None = field(
@@ -4892,20 +4867,19 @@ class MeterReadingType(BaseModel):
             "name": "DeliveredQuantity",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
 
 
 class MonetaryTotalType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Monetary
-    Total.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Monetary Total.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a monetary total.</ns1:Definition> <ns1:ObjectClass>Monetary
-    Total</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    monetary total.</ns1:Definition> <ns1:ObjectClass>Monetary
+    Total</ns1:ObjectClass> </ns1:Component>.
 
     :ivar line_extension_amount: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -5078,7 +5052,6 @@ class MonetaryTotalType(BaseModel):
             "name": "PayableAmount",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     payable_alternative_amount: PayableAlternativeAmount | None = field(
@@ -5092,14 +5065,14 @@ class MonetaryTotalType(BaseModel):
 
 
 class PartyIdentificationType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Party
-    Identification.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Party Identification.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    an identifier for a party.</ns1:Definition> <ns1:ObjectClass>Party
-    Identification</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define an
+    identifier for a party.</ns1:Definition> <ns1:ObjectClass>Party
+    Identification</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -5120,20 +5093,19 @@ class PartyIdentificationType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
 
 
 class PartyNameType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Party
-    Name.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Party Name.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class for
-    defining the name of a party.</ns1:Definition>
-    <ns1:ObjectClass>Party Name</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class for defining
+    the name of a party.</ns1:Definition> <ns1:ObjectClass>Party
+    Name</ns1:ObjectClass> </ns1:Component>.
 
     :ivar name: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -5154,19 +5126,19 @@ class PartyNameType(BaseModel):
             "name": "Name",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
 
 
 class PaymentType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Payment.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Payment.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a payment.</ns1:Definition>
-    <ns1:ObjectClass>Payment</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    payment.</ns1:Definition> <ns1:ObjectClass>Payment</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -5292,13 +5264,14 @@ class PaymentType(BaseModel):
 
 
 class PeriodType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Period.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Period.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a period of time.</ns1:Definition>
-    <ns1:ObjectClass>Period</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    period of time.</ns1:Definition>
+    <ns1:ObjectClass>Period</ns1:ObjectClass> </ns1:Component>.
 
     :ivar start_date: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -5439,15 +5412,14 @@ class PeriodType(BaseModel):
 
 
 class PhysicalAttributeType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Physical
-    Attribute.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Physical Attribute.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a physical attribute.</ns1:Definition>
-    <ns1:ObjectClass>Physical Attribute</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    physical attribute.</ns1:Definition> <ns1:ObjectClass>Physical
+    Attribute</ns1:ObjectClass> </ns1:Component>.
 
     :ivar attribute_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -5503,7 +5475,6 @@ class PhysicalAttributeType(BaseModel):
             "name": "AttributeID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     position_code: PositionCode | None = field(
@@ -5533,15 +5504,15 @@ class PhysicalAttributeType(BaseModel):
 
 
 class ProcessJustificationType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Process
-    Justification.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Process Justification.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a justification for the choice of tendering
-    process.</ns1:Definition> <ns1:ObjectClass>Process
-    Justification</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    justification for the choice of tendering process.</ns1:Definition>
+    <ns1:ObjectClass>Process Justification</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar previous_cancellation_reason_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -5633,15 +5604,15 @@ class ProcessJustificationType(BaseModel):
 
 
 class RailTransportType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Rail
-    Transport.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Rail Transport.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>A class defining
     details about a train wagon used as a means of
     transport.</ns1:Definition> <ns1:ObjectClass>Rail
-    Transport</ns1:ObjectClass> </ns1:Component>
-    "
+    Transport</ns1:ObjectClass> </ns1:Component>.
 
     :ivar train_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -5676,7 +5647,6 @@ class RailTransportType(BaseModel):
             "name": "TrainID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     rail_car_id: RailCarId | None = field(
@@ -5690,15 +5660,15 @@ class RailTransportType(BaseModel):
 
 
 class RegulationType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Regulation.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a regulation.</ns1:Definition>
-    <ns1:ObjectClass>Regulation</ns1:ObjectClass> <ns1:Examples>Points
-    to regulation at atomic level</ns1:Examples> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    regulation.</ns1:Definition>
+    <ns1:ObjectClass>Regulation</ns1:ObjectClass> <ns1:Examples>Points to
+    regulation at atomic level</ns1:Examples> </ns1:Component>.
 
     :ivar name: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -5743,7 +5713,6 @@ class RegulationType(BaseModel):
             "name": "Name",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     legal_reference: LegalReference | None = field(
@@ -5765,16 +5734,15 @@ class RegulationType(BaseModel):
 
 
 class RelatedItemType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Related
-    Item.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Related Item.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe the relationship to an item different from the item
-    associated with the item line in which RelatedItem is
-    used.</ns1:Definition> <ns1:ObjectClass>Related
-    Item</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    the relationship to an item different from the item associated with the
+    item line in which RelatedItem is used.</ns1:Definition>
+    <ns1:ObjectClass>Related Item</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -5843,14 +5811,14 @@ class RelatedItemType(BaseModel):
 
 
 class RoadTransportType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Road
-    Transport.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Road Transport.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>A class for
     identifying a vehicle used for road transport.</ns1:Definition>
-    <ns1:ObjectClass>Road Transport</ns1:ObjectClass> </ns1:Component>
-    "
+    <ns1:ObjectClass>Road Transport</ns1:ObjectClass> </ns1:Component>.
 
     :ivar license_plate_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -5873,21 +5841,19 @@ class RoadTransportType(BaseModel):
             "name": "LicensePlateID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
 
 
 class SecondaryHazardType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Secondary
-    Hazard.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Secondary Hazard.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a secondary hazard associated with a hazardous
-    item.</ns1:Definition> <ns1:ObjectClass>Secondary
-    Hazard</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    secondary hazard associated with a hazardous item.</ns1:Definition>
+    <ns1:ObjectClass>Secondary Hazard</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -6004,15 +5970,15 @@ class SecondaryHazardType(BaseModel):
 
 
 class ServiceFrequencyType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Service
-    Frequency.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Service Frequency.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>A class to specify
     which day of the week a transport service is
     operational.</ns1:Definition> <ns1:ObjectClass>Service
-    Frequency</ns1:ObjectClass> </ns1:Component>
-    "
+    Frequency</ns1:ObjectClass> </ns1:Component>.
 
     :ivar week_day_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -6035,21 +6001,19 @@ class ServiceFrequencyType(BaseModel):
             "name": "WeekDayCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
 
 
 class SubcontractTermsType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Subcontract Terms.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe subcontract terms for a tendering process.</ns1:Definition>
-    <ns1:ObjectClass>Subcontract Terms</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    subcontract terms for a tendering process.</ns1:Definition>
+    <ns1:ObjectClass>Subcontract Terms</ns1:ObjectClass> </ns1:Component>.
 
     :ivar rate: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -6196,14 +6160,14 @@ class SubcontractTermsType(BaseModel):
 
 
 class TemperatureType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Temperature.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a measurement of temperature.</ns1:Definition>
-    <ns1:ObjectClass>Temperature</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    measurement of temperature.</ns1:Definition>
+    <ns1:ObjectClass>Temperature</ns1:ObjectClass> </ns1:Component>.
 
     :ivar attribute_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -6247,7 +6211,6 @@ class TemperatureType(BaseModel):
             "name": "AttributeID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     measure: Measure = field(
@@ -6255,7 +6218,6 @@ class TemperatureType(BaseModel):
             "name": "Measure",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     description: list[Description] = field(
@@ -6269,17 +6231,17 @@ class TemperatureType(BaseModel):
 
 
 class TransportEquipmentSealType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Transport
-    Equipment Seal.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Transport Equipment Seal.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a device (a transport equipment seal) for securing the
-    doors of a shipping container.</ns1:Definition>
-    <ns1:ObjectClass>Transport Equipment Seal</ns1:ObjectClass>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    device (a transport equipment seal) for securing the doors of a
+    shipping container.</ns1:Definition> <ns1:ObjectClass>Transport
+    Equipment Seal</ns1:ObjectClass>
     <ns1:AlternativeBusinessTerms>Container
-    Seal</ns1:AlternativeBusinessTerms> </ns1:Component>
-    "
+    Seal</ns1:AlternativeBusinessTerms> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -6348,7 +6310,6 @@ class TransportEquipmentSealType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     seal_issuer_type_code: SealIssuerTypeCode | None = field(
@@ -6386,15 +6347,15 @@ class TransportEquipmentSealType(BaseModel):
 
 
 class UnstructuredPriceType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Unstructured Price.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A simplified
-    version of the Price class intended for applications such as
-    telephone billing.</ns1:Definition> <ns1:ObjectClass>Unstructured
-    Price</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A simplified version
+    of the Price class intended for applications such as telephone
+    billing.</ns1:Definition> <ns1:ObjectClass>Unstructured
+    Price</ns1:ObjectClass> </ns1:Component>.
 
     :ivar price_amount: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -6440,14 +6401,14 @@ class UnstructuredPriceType(BaseModel):
 
 
 class WebSiteAccessType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Web Site
-    Access.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Web Site Access.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe access to a web site.</ns1:Definition> <ns1:ObjectClass>Web
-    Site Access</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    access to a web site.</ns1:Definition> <ns1:ObjectClass>Web Site
+    Access</ns1:ObjectClass> </ns1:Component>.
 
     :ivar uri: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -6500,7 +6461,6 @@ class WebSiteAccessType(BaseModel):
             "name": "Password",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     login: Login = field(
@@ -6508,7 +6468,6 @@ class WebSiteAccessType(BaseModel):
             "name": "Login",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
 
@@ -7891,13 +7850,14 @@ class WebSiteAccess(WebSiteAccessType):
 
 
 class AddressType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Address.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Address.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
     common information related to an address.</ns1:Definition>
-    <ns1:ObjectClass>Address</ns1:ObjectClass> </ns1:Component>
-    "
+    <ns1:ObjectClass>Address</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -8487,16 +8447,15 @@ class AddressType(BaseModel):
 
 
 class AttachmentType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Attachment.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe an attached document. An attachment can refer to an
-    external document or be included with the document being
-    exchanged.</ns1:Definition>
-    <ns1:ObjectClass>Attachment</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    an attached document. An attachment can refer to an external document
+    or be included with the document being exchanged.</ns1:Definition>
+    <ns1:ObjectClass>Attachment</ns1:ObjectClass> </ns1:Component>.
 
     :ivar embedded_document_binary_object: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -8547,14 +8506,14 @@ class AttachmentType(BaseModel):
 
 
 class CapabilityType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Capability.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a specific capability of an organization.</ns1:Definition>
-    <ns1:ObjectClass>Capability</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    specific capability of an organization.</ns1:Definition>
+    <ns1:ObjectClass>Capability</ns1:ObjectClass> </ns1:Component>.
 
     :ivar capability_type_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -8682,15 +8641,15 @@ class CapabilityType(BaseModel):
 
 
 class ClassificationSchemeType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Classification Scheme.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a classification scheme, such as a taxonomy for classifying goods or
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    classification scheme, such as a taxonomy for classifying goods or
     services.</ns1:Definition> <ns1:ObjectClass>Classification
-    Scheme</ns1:ObjectClass> </ns1:Component>
-    "
+    Scheme</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -8869,7 +8828,6 @@ class ClassificationSchemeType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     uuid: Uuid | None = field(
@@ -8980,16 +8938,16 @@ class ClassificationSchemeType(BaseModel):
 
 
 class ConsumptionHistoryType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Consumption History.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe the measurement of a type of consumption during a
-    particular period, used for the subscriber to get an overview of his
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    the measurement of a type of consumption during a particular period,
+    used for the subscriber to get an overview of his
     consumption</ns1:Definition> <ns1:ObjectClass>Consumption
-    History</ns1:ObjectClass> </ns1:Component>
-    "
+    History</ns1:ObjectClass> </ns1:Component>.
 
     :ivar meter_number: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -9091,7 +9049,6 @@ class ConsumptionHistoryType(BaseModel):
             "name": "Quantity",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     amount: Amount | None = field(
@@ -9131,21 +9088,20 @@ class ConsumptionHistoryType(BaseModel):
             "name": "Period",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
 
 
 class ConsumptionReportReferenceType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Consumption Report Reference.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a reference to an earlier consumption report (e.g., last year's
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    reference to an earlier consumption report (e.g., last year's
     consumption).</ns1:Definition> <ns1:ObjectClass>Consumption Report
-    Reference</ns1:ObjectClass> </ns1:Component>
-    "
+    Reference</ns1:ObjectClass> </ns1:Component>.
 
     :ivar consumption_report_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -9219,7 +9175,6 @@ class ConsumptionReportReferenceType(BaseModel):
             "name": "ConsumptionReportID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     consumption_type: UblCommonBasicComponents21ConsumptionType | None = field(
@@ -9243,7 +9198,6 @@ class ConsumptionReportReferenceType(BaseModel):
             "name": "TotalConsumedQuantity",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     period: Period = field(
@@ -9251,20 +9205,19 @@ class ConsumptionReportReferenceType(BaseModel):
             "name": "Period",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
 
 
 class ContactType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Contact.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Contact.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a contactable person or department in an
-    organization.</ns1:Definition>
-    <ns1:ObjectClass>Contact</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    contactable person or department in an organization.</ns1:Definition>
+    <ns1:ObjectClass>Contact</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -9413,16 +9366,16 @@ class ContactType(BaseModel):
 
 
 class DeclarationType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Declaration.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a declaration by an economic operator of certain
-    characteristics or capabilities in fulfilment of requirements
-    specified in a call for tenders.</ns1:Definition>
-    <ns1:ObjectClass>Declaration</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    declaration by an economic operator of certain characteristics or
+    capabilities in fulfilment of requirements specified in a call for
+    tenders.</ns1:Definition>
+    <ns1:ObjectClass>Declaration</ns1:ObjectClass> </ns1:Component>.
 
     :ivar name: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -9508,15 +9461,15 @@ class DeclarationType(BaseModel):
 
 
 class EventTacticType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Event
-    Tactic.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Event Tactic.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>A class defining a
     specific type of action or situation arranged by the Buyer or the
     Seller to promote the product or products.</ns1:Definition>
-    <ns1:ObjectClass>Event Tactic</ns1:ObjectClass> </ns1:Component>
-    "
+    <ns1:ObjectClass>Event Tactic</ns1:ObjectClass> </ns1:Component>.
 
     :ivar comment: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -9591,7 +9544,6 @@ class EventTacticType(BaseModel):
             "name": "EventTacticEnumeration",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     period: Period | None = field(
@@ -9605,16 +9557,16 @@ class EventTacticType(BaseModel):
 
 
 class FinancialGuaranteeType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Financial
-    Guarantee.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Financial Guarantee.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe the bond guarantee of a tenderer or bid submitter's actual
-    entry into a contract in the event that it is the successful
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    the bond guarantee of a tenderer or bid submitter's actual entry into a
+    contract in the event that it is the successful
     bidder.</ns1:Definition> <ns1:ObjectClass>Financial
-    Guarantee</ns1:ObjectClass> </ns1:Component>
-    "
+    Guarantee</ns1:ObjectClass> </ns1:Component>.
 
     :ivar guarantee_type_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -9684,7 +9636,6 @@ class FinancialGuaranteeType(BaseModel):
             "name": "GuaranteeTypeCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     description: list[Description] = field(
@@ -9722,15 +9673,14 @@ class FinancialGuaranteeType(BaseModel):
 
 
 class HazardousGoodsTransitType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Hazardous
-    Goods Transit.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Hazardous Goods Transit.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe hazardous goods in transit.</ns1:Definition>
-    <ns1:ObjectClass>Hazardous Goods Transit</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    hazardous goods in transit.</ns1:Definition> <ns1:ObjectClass>Hazardous
+    Goods Transit</ns1:ObjectClass> </ns1:Component>.
 
     :ivar transport_emergency_card_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -9895,14 +9845,14 @@ class HazardousGoodsTransitType(BaseModel):
 
 
 class ItemPropertyType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Item
-    Property.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Item Property.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a specific property of an item.</ns1:Definition>
-    <ns1:ObjectClass>Item Property</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    specific property of an item.</ns1:Definition> <ns1:ObjectClass>Item
+    Property</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -10077,7 +10027,6 @@ class ItemPropertyType(BaseModel):
             "name": "Name",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     name_code: NameCode | None = field(
@@ -10171,13 +10120,14 @@ class ItemPropertyType(BaseModel):
 
 
 class MeterType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Meter.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Meter.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a meter and its readings.</ns1:Definition>
-    <ns1:ObjectClass>Meter</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    meter and its readings.</ns1:Definition>
+    <ns1:ObjectClass>Meter</ns1:ObjectClass> </ns1:Component>.
 
     :ivar meter_number: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -10329,14 +10279,14 @@ class MeterType(BaseModel):
 
 
 class PriceListType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Price
-    List.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Price List.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a price list.</ns1:Definition> <ns1:ObjectClass>Price
-    List</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    price list.</ns1:Definition> <ns1:ObjectClass>Price
+    List</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -10416,7 +10366,7 @@ class PriceListType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    previous_price_list: Optional["PreviousPriceList"] = field(
+    previous_price_list: PreviousPriceList | None = field(
         default=None,
         metadata={
             "name": "PreviousPriceList",
@@ -10427,14 +10377,15 @@ class PriceListType(BaseModel):
 
 
 class RenewalType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Renewal.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Renewal.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe the renewal of a commercial arrangement, such as a contract
-    or licence fee.</ns1:Definition>
-    <ns1:ObjectClass>Renewal</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    the renewal of a commercial arrangement, such as a contract or licence
+    fee.</ns1:Definition> <ns1:ObjectClass>Renewal</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar amount: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -10481,16 +10432,16 @@ class RenewalType(BaseModel):
 
 
 class RetailPlannedImpactType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Retail
-    Planned Impact.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Retail Planned Impact.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a planned effect of a retail event (e.g., a promotion or a
-    change in inventory policy) upon supply or demand.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    planned effect of a retail event (e.g., a promotion or a change in
+    inventory policy) upon supply or demand.</ns1:Definition>
     <ns1:ObjectClass>Retail Planned Impact</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar amount: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -10547,7 +10498,6 @@ class RetailPlannedImpactType(BaseModel):
             "name": "Amount",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     forecast_purpose_code: ForecastPurposeCode = field(
@@ -10555,7 +10505,6 @@ class RetailPlannedImpactType(BaseModel):
             "name": "ForecastPurposeCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     forecast_type_code: ForecastTypeCode = field(
@@ -10563,7 +10512,6 @@ class RetailPlannedImpactType(BaseModel):
             "name": "ForecastTypeCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     period: Period | None = field(
@@ -10577,13 +10525,14 @@ class RetailPlannedImpactType(BaseModel):
 
 
 class StatusType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Status.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Status.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe the condition or position of an object.</ns1:Definition>
-    <ns1:ObjectClass>Status</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    the condition or position of an object.</ns1:Definition>
+    <ns1:ObjectClass>Status</ns1:ObjectClass> </ns1:Component>.
 
     :ivar condition_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -10822,15 +10771,16 @@ class StatusType(BaseModel):
 
 
 class StowageType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Stowage.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Stowage.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a location on board a means of transport where specified
-    goods or transport equipment have been stowed or are to be
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    location on board a means of transport where specified goods or
+    transport equipment have been stowed or are to be
     stowed.</ns1:Definition> <ns1:ObjectClass>Stowage</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar location_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -11343,14 +11293,14 @@ class UtilityMeter(MeterType):
 
 
 class BudgetAccountType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Budget
-    Account.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Budget Account.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a budget account.</ns1:Definition> <ns1:ObjectClass>Budget
-    Account</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    budget account.</ns1:Definition> <ns1:ObjectClass>Budget
+    Account</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -11421,15 +11371,14 @@ class BudgetAccountType(BaseModel):
 
 
 class ConsumptionPointType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Consumption Point.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    the point of consumption for a utility, such as a
-    meter.</ns1:Definition> <ns1:ObjectClass>Consumption
-    Point</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define the
+    point of consumption for a utility, such as a meter.</ns1:Definition>
+    <ns1:ObjectClass>Consumption Point</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -11550,7 +11499,6 @@ class ConsumptionPointType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     description: list[Description] = field(
@@ -11620,15 +11568,14 @@ class ConsumptionPointType(BaseModel):
 
 
 class ContractExtensionType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Contract
-    Extension.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Contract Extension.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe possible extensions to a contract.</ns1:Definition>
-    <ns1:ObjectClass>Contract Extension</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    possible extensions to a contract.</ns1:Definition>
+    <ns1:ObjectClass>Contract Extension</ns1:ObjectClass> </ns1:Component>.
 
     :ivar options_description: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -11740,15 +11687,15 @@ class ContractExtensionType(BaseModel):
 
 
 class CorporateRegistrationSchemeType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Corporate
-    Registration Scheme.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Corporate Registration Scheme.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a scheme for corporate registration.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    scheme for corporate registration.</ns1:Definition>
     <ns1:ObjectClass>Corporate Registration Scheme</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -11841,15 +11788,14 @@ class CorporateRegistrationSchemeType(BaseModel):
 
 
 class DocumentReferenceType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Document
-    Reference.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Document Reference.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a reference to a document.</ns1:Definition>
-    <ns1:ObjectClass>Document Reference</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    reference to a document.</ns1:Definition> <ns1:ObjectClass>Document
+    Reference</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -12071,7 +12017,6 @@ class DocumentReferenceType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     copy_indicator: CopyIndicator | None = field(
@@ -12186,7 +12131,7 @@ class DocumentReferenceType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    issuer_party: Optional["IssuerParty"] = field(
+    issuer_party: IssuerParty | None = field(
         default=None,
         metadata={
             "name": "IssuerParty",
@@ -12194,7 +12139,7 @@ class DocumentReferenceType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    result_of_verification: Optional["ResultOfVerification"] = field(
+    result_of_verification: ResultOfVerification | None = field(
         default=None,
         metadata={
             "name": "ResultOfVerification",
@@ -12205,15 +12150,14 @@ class DocumentReferenceType(BaseModel):
 
 
 class FinancialInstitutionType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Financial
-    Institution.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Financial Institution.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a financial institution.</ns1:Definition>
-    <ns1:ObjectClass>Financial Institution</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    financial institution.</ns1:Definition> <ns1:ObjectClass>Financial
+    Institution</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -12280,13 +12224,14 @@ class FinancialInstitutionType(BaseModel):
 
 
 class LocationType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Location.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Location.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a location.</ns1:Definition>
-    <ns1:ObjectClass>Location</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    location.</ns1:Definition> <ns1:ObjectClass>Location</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -12522,7 +12467,7 @@ class LocationType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    subsidiary_location: list["SubsidiaryLocation"] = field(
+    subsidiary_location: list[SubsidiaryLocation] = field(
         default_factory=list,
         metadata={
             "name": "SubsidiaryLocation",
@@ -12541,16 +12486,15 @@ class LocationType(BaseModel):
 
 
 class LotIdentificationType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Lot
-    Identification.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Lot Identification.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class for
-    defining a lot identifier (the identifier of a set of item instances
-    that would be used in case of a recall of that
-    item).</ns1:Definition> <ns1:ObjectClass>Lot
-    Identification</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class for defining
+    a lot identifier (the identifier of a set of item instances that would
+    be used in case of a recall of that item).</ns1:Definition>
+    <ns1:ObjectClass>Lot Identification</ns1:ObjectClass> </ns1:Component>.
 
     :ivar lot_number_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -12618,14 +12562,14 @@ class LotIdentificationType(BaseModel):
 
 
 class ResponseType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Response.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Response.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe an application-level response to a
-    document.</ns1:Definition>
-    <ns1:ObjectClass>Response</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    an application-level response to a document.</ns1:Definition>
+    <ns1:ObjectClass>Response</ns1:ObjectClass> </ns1:Component>.
 
     :ivar reference_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -12749,15 +12693,14 @@ class ResponseType(BaseModel):
 
 
 class TaxSchemeType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Tax
-    Scheme.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Tax Scheme.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a taxation scheme (e.g., VAT, State tax, County
-    tax).</ns1:Definition> <ns1:ObjectClass>Tax Scheme</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    taxation scheme (e.g., VAT, State tax, County tax).</ns1:Definition>
+    <ns1:ObjectClass>Tax Scheme</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -12872,14 +12815,14 @@ class TaxSchemeType(BaseModel):
 
 
 class TradingTermsType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Trading
-    Terms.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Trading Terms.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>A class for
     describing the terms of a trade agreement.</ns1:Definition>
-    <ns1:ObjectClass>Trading Terms</ns1:ObjectClass> </ns1:Component>
-    "
+    <ns1:ObjectClass>Trading Terms</ns1:ObjectClass> </ns1:Component>.
 
     :ivar information: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -13807,13 +13750,14 @@ class WorkOrderDocumentReference(DocumentReferenceType):
 
 
 class BranchType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Branch.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Branch.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a branch or a division of an organization.</ns1:Definition>
-    <ns1:ObjectClass>Branch</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    branch or a division of an organization.</ns1:Definition>
+    <ns1:ObjectClass>Branch</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -13902,14 +13846,14 @@ class BranchType(BaseModel):
 
 
 class BudgetAccountLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Budget
-    Account Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Budget Account Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a budget account line.</ns1:Definition> <ns1:ObjectClass>Budget
-    Account Line</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    budget account line.</ns1:Definition> <ns1:ObjectClass>Budget Account
+    Line</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -13976,16 +13920,15 @@ class BudgetAccountLineType(BaseModel):
 
 
 class ConsumptionReportType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Consumption Report.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe utility consumption, including details of the environment
-    in which consumption takes place.</ns1:Definition>
-    <ns1:ObjectClass>Consumption Report</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    utility consumption, including details of the environment in which
+    consumption takes place.</ns1:Definition> <ns1:ObjectClass>Consumption
+    Report</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -14233,7 +14176,6 @@ class ConsumptionReportType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     consumption_type: UblCommonBasicComponents21ConsumptionType | None = field(
@@ -14375,13 +14317,14 @@ class ConsumptionReportType(BaseModel):
 
 
 class ContractType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Contract.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Contract.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a contract.</ns1:Definition>
-    <ns1:ObjectClass>Contract</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    contract.</ns1:Definition> <ns1:ObjectClass>Contract</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -14671,7 +14614,7 @@ class ContractType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    contractual_delivery: Optional["ContractualDelivery"] = field(
+    contractual_delivery: ContractualDelivery | None = field(
         default=None,
         metadata={
             "name": "ContractualDelivery",
@@ -14682,15 +14625,15 @@ class ContractType(BaseModel):
 
 
 class EmissionCalculationMethodType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Emission
-    Calculation Method.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Emission Calculation Method.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    how an environmental emission is calculated.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define how
+    an environmental emission is calculated.</ns1:Definition>
     <ns1:ObjectClass>Emission Calculation Method</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar calculation_method_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -14786,14 +14729,14 @@ class EmissionCalculationMethodType(BaseModel):
 
 
 class EnergyTaxReportType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Energy Tax
-    Report.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Energy Tax Report.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe energy taxes.</ns1:Definition> <ns1:ObjectClass>Energy Tax
-    Report</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    energy taxes.</ns1:Definition> <ns1:ObjectClass>Energy Tax
+    Report</ns1:ObjectClass> </ns1:Component>.
 
     :ivar tax_energy_amount: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -14876,20 +14819,20 @@ class EnergyTaxReportType(BaseModel):
             "name": "TaxScheme",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
 
 
 class EventType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Event.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Event.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a significant occurrence relating to an object, process, or
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    significant occurrence relating to an object, process, or
     person.</ns1:Definition> <ns1:ObjectClass>Event</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar identification_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -15073,14 +15016,14 @@ class EventType(BaseModel):
 
 
 class ItemInstanceType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Item
-    Instance.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Item Instance.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a specific, trackable instance of an item.</ns1:Definition>
-    <ns1:ObjectClass>Item Instance</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    specific, trackable instance of an item.</ns1:Definition>
+    <ns1:ObjectClass>Item Instance</ns1:ObjectClass> </ns1:Component>.
 
     :ivar product_trace_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -15251,14 +15194,14 @@ class ItemInstanceType(BaseModel):
 
 
 class LineReferenceType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Line
-    Reference.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Line Reference.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a reference to a line in a document.</ns1:Definition>
-    <ns1:ObjectClass>Line Reference</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    reference to a line in a document.</ns1:Definition>
+    <ns1:ObjectClass>Line Reference</ns1:ObjectClass> </ns1:Component>.
 
     :ivar line_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -15316,7 +15259,6 @@ class LineReferenceType(BaseModel):
             "name": "LineID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     uuid: Uuid | None = field(
@@ -15346,15 +15288,15 @@ class LineReferenceType(BaseModel):
 
 
 class MaritimeTransportType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Maritime
-    Transport.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Maritime Transport.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a vessel used for transport by water (including sea, river,
-    and canal).</ns1:Definition> <ns1:ObjectClass>Maritime
-    Transport</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    vessel used for transport by water (including sea, river, and
+    canal).</ns1:Definition> <ns1:ObjectClass>Maritime
+    Transport</ns1:ObjectClass> </ns1:Component>.
 
     :ivar vessel_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -15536,14 +15478,14 @@ class MaritimeTransportType(BaseModel):
 
 
 class OrderReferenceType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Order
-    Reference.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Order Reference.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a reference to an Order.</ns1:Definition> <ns1:ObjectClass>Order
-    Reference</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    reference to an Order.</ns1:Definition> <ns1:ObjectClass>Order
+    Reference</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -15661,7 +15603,6 @@ class OrderReferenceType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     sales_order_id: SalesOrderId | None = field(
@@ -15731,14 +15672,14 @@ class OrderReferenceType(BaseModel):
 
 
 class PartyTaxSchemeType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Party Tax
-    Scheme.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Party Tax Scheme.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a taxation scheme applying to a party.</ns1:Definition>
-    <ns1:ObjectClass>Party Tax Scheme</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    taxation scheme applying to a party.</ns1:Definition>
+    <ns1:ObjectClass>Party Tax Scheme</ns1:ObjectClass> </ns1:Component>.
 
     :ivar registration_name: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -15884,21 +15825,20 @@ class PartyTaxSchemeType(BaseModel):
             "name": "TaxScheme",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
 
 
 class TaxCategoryType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Tax
-    Category.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Tax Category.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe one of the tax categories within a taxation scheme (e.g.,
-    High Rate VAT, Low Rate VAT).</ns1:Definition> <ns1:ObjectClass>Tax
-    Category</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    one of the tax categories within a taxation scheme (e.g., High Rate
+    VAT, Low Rate VAT).</ns1:Definition> <ns1:ObjectClass>Tax
+    Category</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -16102,21 +16042,19 @@ class TaxCategoryType(BaseModel):
             "name": "TaxScheme",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
 
 
 class TenderRequirementType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Tender
-    Requirement.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Tender Requirement.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>A template for a
     required document in a tendering process.</ns1:Definition>
-    <ns1:ObjectClass>Tender Requirement</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    <ns1:ObjectClass>Tender Requirement</ns1:ObjectClass> </ns1:Component>.
 
     :ivar name: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -16163,7 +16101,6 @@ class TenderRequirementType(BaseModel):
             "name": "Name",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     description: list[Description] = field(
@@ -16185,16 +16122,16 @@ class TenderRequirementType(BaseModel):
 
 
 class TransactionConditionsType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Transaction Conditions.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe purchasing, sales, or payment conditions.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    purchasing, sales, or payment conditions.</ns1:Definition>
     <ns1:ObjectClass>Transaction Conditions</ns1:ObjectClass>
     <ns1:AlternativeBusinessTerms>Payment Conditions, Sales
-    Conditions</ns1:AlternativeBusinessTerms> </ns1:Component>
-    "
+    Conditions</ns1:AlternativeBusinessTerms> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -16282,16 +16219,16 @@ class TransactionConditionsType(BaseModel):
 
 
 class WorkPhaseReferenceType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Work Phase
-    Reference.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Work Phase Reference.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class that
-    refers to a phase of work. Used for instance to specify what part of
-    the contract the billing is referring to.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class that refers
+    to a phase of work. Used for instance to specify what part of the
+    contract the billing is referring to.</ns1:Definition>
     <ns1:ObjectClass>Work Phase Reference</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -16733,15 +16670,15 @@ class WorkPhaseReference(WorkPhaseReferenceType):
 
 
 class DependentPriceReferenceType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Dependent
-    Price Reference.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Dependent Price Reference.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    the price of an item as a percentage of the price of a different
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define the
+    price of an item as a percentage of the price of a different
     item.</ns1:Definition> <ns1:ObjectClass>Dependent Price
-    Reference</ns1:ObjectClass> </ns1:Component>
-    "
+    Reference</ns1:ObjectClass> </ns1:Component>.
 
     :ivar percent: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -16813,14 +16750,15 @@ class DependentPriceReferenceType(BaseModel):
 
 
 class DutyType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Duty.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Duty.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>The charging rate
     used for both call charging and time dependent
     charging</ns1:Definition> <ns1:ObjectClass>Duty</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar amount: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -16876,7 +16814,6 @@ class DutyType(BaseModel):
             "name": "Amount",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     duty: UblCommonBasicComponents21Duty | None = field(
@@ -16906,15 +16843,15 @@ class DutyType(BaseModel):
 
 
 class EnergyWaterSupplyType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Energy
-    Water Supply.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Energy Water Supply.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe the supply (and therefore consumption) of an amount of
-    energy or water.</ns1:Definition> <ns1:ObjectClass>Energy Water
-    Supply</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    the supply (and therefore consumption) of an amount of energy or
+    water.</ns1:Definition> <ns1:ObjectClass>Energy Water
+    Supply</ns1:ObjectClass> </ns1:Component>.
 
     :ivar consumption_report: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -17007,15 +16944,15 @@ class EnergyWaterSupplyType(BaseModel):
 
 
 class EnvironmentalEmissionType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Environmental Emission.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe an environmental emission.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    an environmental emission.</ns1:Definition>
     <ns1:ObjectClass>Environmental Emission</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar environmental_emission_type_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -17073,7 +17010,6 @@ class EnvironmentalEmissionType(BaseModel):
             "name": "EnvironmentalEmissionTypeCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     value_measure: ValueMeasure = field(
@@ -17081,7 +17017,6 @@ class EnvironmentalEmissionType(BaseModel):
             "name": "ValueMeasure",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     description: list[Description] = field(
@@ -17103,14 +17038,14 @@ class EnvironmentalEmissionType(BaseModel):
 
 
 class ExchangeRateType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Exchange
-    Rate.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Exchange Rate.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    an exchange rate.</ns1:Definition> <ns1:ObjectClass>Exchange
-    Rate</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define an
+    exchange rate.</ns1:Definition> <ns1:ObjectClass>Exchange
+    Rate</ns1:ObjectClass> </ns1:Component>.
 
     :ivar source_currency_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -17237,7 +17172,6 @@ class ExchangeRateType(BaseModel):
             "name": "SourceCurrencyCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     source_currency_base_rate: SourceCurrencyBaseRate | None = field(
@@ -17253,7 +17187,6 @@ class ExchangeRateType(BaseModel):
             "name": "TargetCurrencyCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     target_currency_base_rate: TargetCurrencyBaseRate | None = field(
@@ -17307,15 +17240,14 @@ class ExchangeRateType(BaseModel):
 
 
 class FinancialAccountType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Financial
-    Account.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Financial Account.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a financial account.</ns1:Definition>
-    <ns1:ObjectClass>Financial Account</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    financial account.</ns1:Definition> <ns1:ObjectClass>Financial
+    Account</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -17510,15 +17442,15 @@ class FinancialAccountType(BaseModel):
 
 
 class FrameworkAgreementType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Framework
-    Agreement.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Framework Agreement.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a tendering framework agreement.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    tendering framework agreement.</ns1:Definition>
     <ns1:ObjectClass>Framework Agreement</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar expected_operator_quantity: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -17656,14 +17588,14 @@ class FrameworkAgreementType(BaseModel):
 
 
 class LineResponseType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Line
-    Response.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Line Response.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe responses to a line in a document.</ns1:Definition>
-    <ns1:ObjectClass>Line Response</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    responses to a line in a document.</ns1:Definition>
+    <ns1:ObjectClass>Line Response</ns1:ObjectClass> </ns1:Component>.
 
     :ivar line_reference: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -17697,7 +17629,6 @@ class LineResponseType(BaseModel):
             "name": "LineReference",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     response: list[Response] = field(
@@ -17712,15 +17643,14 @@ class LineResponseType(BaseModel):
 
 
 class OrderLineReferenceType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Order Line
-    Reference.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Order Line Reference.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a reference to an order line.</ns1:Definition>
-    <ns1:ObjectClass>Order Line Reference</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    reference to an order line.</ns1:Definition> <ns1:ObjectClass>Order
+    Line Reference</ns1:ObjectClass> </ns1:Component>.
 
     :ivar line_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -17794,7 +17724,6 @@ class OrderLineReferenceType(BaseModel):
             "name": "LineID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     sales_order_line_id: SalesOrderLineId | None = field(
@@ -17832,15 +17761,14 @@ class OrderLineReferenceType(BaseModel):
 
 
 class ProjectReferenceType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Project
-    Reference.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Project Reference.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a reference to a procurement project.</ns1:Definition>
-    <ns1:ObjectClass>Project Reference</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    reference to a procurement project.</ns1:Definition>
+    <ns1:ObjectClass>Project Reference</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -17896,7 +17824,6 @@ class ProjectReferenceType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     uuid: Uuid | None = field(
@@ -17926,15 +17853,14 @@ class ProjectReferenceType(BaseModel):
 
 
 class RequestedTenderTotalType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Requested
-    Tender Total.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Requested Tender Total.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>A class defining
-    budgeted monetary amounts.</ns1:Definition>
-    <ns1:ObjectClass>Requested Tender Total</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    budgeted monetary amounts.</ns1:Definition> <ns1:ObjectClass>Requested
+    Tender Total</ns1:ObjectClass> </ns1:Component>.
 
     :ivar estimated_overall_contract_amount: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -18108,15 +18034,15 @@ class RequestedTenderTotalType(BaseModel):
 
 
 class TaxSubtotalType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Tax
-    Subtotal.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Tax Subtotal.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    the subtotal for a particular tax category within a particular
-    taxation scheme, such as standard rate within VAT.</ns1:Definition>
-    <ns1:ObjectClass>Tax Subtotal</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define the
+    subtotal for a particular tax category within a particular taxation
+    scheme, such as standard rate within VAT.</ns1:Definition>
+    <ns1:ObjectClass>Tax Subtotal</ns1:ObjectClass> </ns1:Component>.
 
     :ivar taxable_amount: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -18257,7 +18183,6 @@ class TaxSubtotalType(BaseModel):
             "name": "TaxAmount",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     calculation_sequence_numeric: CalculationSequenceNumeric | None = field(
@@ -18321,20 +18246,19 @@ class TaxSubtotalType(BaseModel):
             "name": "TaxCategory",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
 
 
 class UtilityItemType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Utility
-    Item.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Utility Item.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe the consumption of a utility product.</ns1:Definition>
-    <ns1:ObjectClass>Utility Item</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    the consumption of a utility product.</ns1:Definition>
+    <ns1:ObjectClass>Utility Item</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -18521,7 +18445,6 @@ class UtilityItemType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     subscriber_id: SubscriberId | None = field(
@@ -18837,14 +18760,14 @@ class UtilityItem(UtilityItemType):
 
 
 class PaymentTermsType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Payment
-    Terms.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Payment Terms.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a set of payment terms.</ns1:Definition>
-    <ns1:ObjectClass>Payment Terms</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    set of payment terms.</ns1:Definition> <ns1:ObjectClass>Payment
+    Terms</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -19236,13 +19159,14 @@ class PaymentTermsType(BaseModel):
 
 
 class PersonType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Person.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Person.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a person.</ns1:Definition>
-    <ns1:ObjectClass>Person</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    person.</ns1:Definition> <ns1:ObjectClass>Person</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -19590,14 +19514,14 @@ class PersonType(BaseModel):
 
 
 class TaxTotalType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Tax Total.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Tax Total.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe the total tax for a particular taxation
-    scheme.</ns1:Definition> <ns1:ObjectClass>Tax
-    Total</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    the total tax for a particular taxation scheme.</ns1:Definition>
+    <ns1:ObjectClass>Tax Total</ns1:ObjectClass> </ns1:Component>.
 
     :ivar tax_amount: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -19671,7 +19595,6 @@ class TaxTotalType(BaseModel):
             "name": "TaxAmount",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     rounding_amount: RoundingAmount | None = field(
@@ -19880,14 +19803,14 @@ class WithholdingTaxTotal(TaxTotalType):
 
 
 class AwardingTermsType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Awarding
-    Terms.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Awarding Terms.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    the terms for awarding a contract.</ns1:Definition>
-    <ns1:ObjectClass>Awarding Terms</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define the
+    terms for awarding a contract.</ns1:Definition>
+    <ns1:ObjectClass>Awarding Terms</ns1:ObjectClass> </ns1:Component>.
 
     :ivar weighting_algorithm_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -20128,15 +20051,15 @@ class AwardingTermsType(BaseModel):
 
 
 class OnAccountPaymentType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>On Account
-    Payment.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>On
+    Account Payment.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>A scheduled
     prepayment (on-account payment) for a estimated utility
     consumption</ns1:Definition> <ns1:ObjectClass>On Account
-    Payment</ns1:ObjectClass> </ns1:Component>
-    "
+    Payment</ns1:ObjectClass> </ns1:Component>.
 
     :ivar estimated_consumed_quantity: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -20185,7 +20108,6 @@ class OnAccountPaymentType(BaseModel):
             "name": "EstimatedConsumedQuantity",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     note: list[Note] = field(
@@ -20208,14 +20130,15 @@ class OnAccountPaymentType(BaseModel):
 
 
 class PartyType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Party.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Party.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe an organization, sub-organization, or individual fulfilling
-    a role in a business process.</ns1:Definition>
-    <ns1:ObjectClass>Party</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    an organization, sub-organization, or individual fulfilling a role in a
+    business process.</ns1:Definition>
+    <ns1:ObjectClass>Party</ns1:ObjectClass> </ns1:Component>.
 
     :ivar mark_care_indicator: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -20554,7 +20477,7 @@ class PartyType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    party_legal_entity: list["PartyLegalEntity"] = field(
+    party_legal_entity: list[PartyLegalEntity] = field(
         default_factory=list,
         metadata={
             "name": "PartyLegalEntity",
@@ -20578,7 +20501,7 @@ class PartyType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    agent_party: Optional["AgentParty"] = field(
+    agent_party: AgentParty | None = field(
         default=None,
         metadata={
             "name": "AgentParty",
@@ -20586,7 +20509,7 @@ class PartyType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    service_provider_party: list["ServiceProviderParty"] = field(
+    service_provider_party: list[ServiceProviderParty] = field(
         default_factory=list,
         metadata={
             "name": "ServiceProviderParty",
@@ -20594,7 +20517,7 @@ class PartyType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    power_of_attorney: list["PowerOfAttorney"] = field(
+    power_of_attorney: list[PowerOfAttorney] = field(
         default_factory=list,
         metadata={
             "name": "PowerOfAttorney",
@@ -20613,15 +20536,15 @@ class PartyType(BaseModel):
 
 
 class PriceExtensionType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Price
-    Extension.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Price Extension.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a price extension, calculated by multiplying the price per
-    unit by the quantity of items.</ns1:Definition>
-    <ns1:ObjectClass>Price Extension</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    price extension, calculated by multiplying the price per unit by the
+    quantity of items.</ns1:Definition> <ns1:ObjectClass>Price
+    Extension</ns1:ObjectClass> </ns1:Component>.
 
     :ivar amount: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -20654,7 +20577,6 @@ class PriceExtensionType(BaseModel):
             "name": "Amount",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     tax_total: list[TaxTotal] = field(
@@ -21343,16 +21265,15 @@ class WitnessParty(PartyType):
 
 
 class AppealTermsType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Appeal
-    Terms.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Appeal Terms.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe the terms and conditions, set by the contracting authority,
-    under which an appeal can be lodged for a tender
-    award.</ns1:Definition> <ns1:ObjectClass>Appeal
-    Terms</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    the terms and conditions, set by the contracting authority, under which
+    an appeal can be lodged for a tender award.</ns1:Definition>
+    <ns1:ObjectClass>Appeal Terms</ns1:ObjectClass> </ns1:Component>.
 
     :ivar description: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -21463,16 +21384,15 @@ class AppealTermsType(BaseModel):
 
 
 class ContractingPartyType1(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Contracting Party.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe an individual, a group, or a body having a procurement role
-    in a tendering process.</ns1:Definition>
-    <ns1:ObjectClass>Contracting Party</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    an individual, a group, or a body having a procurement role in a
+    tendering process.</ns1:Definition> <ns1:ObjectClass>Contracting
+    Party</ns1:ObjectClass> </ns1:Component>.
 
     :ivar buyer_profile_uri: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -21563,20 +21483,19 @@ class ContractingPartyType1(BaseModel):
             "name": "Party",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
 
 
 class CustomerPartyType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Customer
-    Party.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Customer Party.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a customer party.</ns1:Definition>
-    <ns1:ObjectClass>Customer Party</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    customer party.</ns1:Definition> <ns1:ObjectClass>Customer
+    Party</ns1:ObjectClass> </ns1:Component>.
 
     :ivar customer_assigned_account_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -21732,16 +21651,16 @@ class CustomerPartyType(BaseModel):
 
 
 class CustomsDeclarationType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Customs
-    Declaration.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Customs Declaration.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>A class describing
     identifiers or references relating to customs
     procedures.</ns1:Definition> <ns1:ObjectClass>Customs
-    Declaration</ns1:ObjectClass> <ns1:Examples>Movement Reference
-    Number, Local Reference Number</ns1:Examples> </ns1:Component>
-    "
+    Declaration</ns1:ObjectClass> <ns1:Examples>Movement Reference Number,
+    Local Reference Number</ns1:Examples> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -21778,7 +21697,6 @@ class CustomsDeclarationType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     issuer_party: IssuerParty | None = field(
@@ -21792,14 +21710,14 @@ class CustomsDeclarationType(BaseModel):
 
 
 class DespatchType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Despatch.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Despatch.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe the despatching of goods (their pickup for
-    delivery).</ns1:Definition>
-    <ns1:ObjectClass>Despatch</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    the despatching of goods (their pickup for delivery).</ns1:Definition>
+    <ns1:ObjectClass>Despatch</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -22195,15 +22113,15 @@ class DespatchType(BaseModel):
 
 
 class DocumentDistributionType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Document
-    Distribution.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Document Distribution.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe the distribution of a document to an interested
-    party.</ns1:Definition> <ns1:ObjectClass>Document
-    Distribution</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    the distribution of a document to an interested party.</ns1:Definition>
+    <ns1:ObjectClass>Document Distribution</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar print_qualifier: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -22251,7 +22169,6 @@ class DocumentDistributionType(BaseModel):
             "name": "PrintQualifier",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     maximum_copies_numeric: MaximumCopiesNumeric = field(
@@ -22259,7 +22176,6 @@ class DocumentDistributionType(BaseModel):
             "name": "MaximumCopiesNumeric",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     party: Party = field(
@@ -22267,21 +22183,19 @@ class DocumentDistributionType(BaseModel):
             "name": "Party",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
 
 
 class DocumentResponseType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Document
-    Response.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Document Response.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe an application-level response to a
-    document.</ns1:Definition> <ns1:ObjectClass>Document
-    Response</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    an application-level response to a document.</ns1:Definition>
+    <ns1:ObjectClass>Document Response</ns1:ObjectClass> </ns1:Component>.
 
     :ivar response: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -22355,7 +22269,6 @@ class DocumentResponseType(BaseModel):
             "name": "Response",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     document_reference: list[DocumentReference] = field(
@@ -22394,16 +22307,16 @@ class DocumentResponseType(BaseModel):
 
 
 class EconomicOperatorShortListType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Economic
-    Operator Short List.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Economic Operator Short List.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>A class to provide
     information about the preselection of a short list of economic
     operators for consideration as possible candidates in a tendering
     process.</ns1:Definition> <ns1:ObjectClass>Economic Operator Short
-    List</ns1:ObjectClass> </ns1:Component>
-    "
+    List</ns1:ObjectClass> </ns1:Component>.
 
     :ivar limitation_description: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -22517,14 +22430,14 @@ class EconomicOperatorShortListType(BaseModel):
 
 
 class EndorserPartyType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Endorser
-    Party.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Endorser Party.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe the party endorsing a document.</ns1:Definition>
-    <ns1:ObjectClass>Endorser Party</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    the party endorsing a document.</ns1:Definition>
+    <ns1:ObjectClass>Endorser Party</ns1:ObjectClass> </ns1:Component>.
 
     :ivar role_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -22584,7 +22497,6 @@ class EndorserPartyType(BaseModel):
             "name": "RoleCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     sequence_numeric: SequenceNumeric = field(
@@ -22592,7 +22504,6 @@ class EndorserPartyType(BaseModel):
             "name": "SequenceNumeric",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     party: Party = field(
@@ -22600,7 +22511,6 @@ class EndorserPartyType(BaseModel):
             "name": "Party",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     signatory_contact: SignatoryContact = field(
@@ -22608,22 +22518,21 @@ class EndorserPartyType(BaseModel):
             "name": "SignatoryContact",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
 
 
 class EvidenceType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Evidence.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Evidence.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe an item of evidentiary support for representations of
-    capabilities or the ability to meet tendering requirements, which an
-    economic operator must provide for acceptance into a tendering
-    process.</ns1:Definition>
-    <ns1:ObjectClass>Evidence</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    an item of evidentiary support for representations of capabilities or
+    the ability to meet tendering requirements, which an economic operator
+    must provide for acceptance into a tendering process.</ns1:Definition>
+    <ns1:ObjectClass>Evidence</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -22775,14 +22684,14 @@ class EvidenceType(BaseModel):
 
 
 class HazardousItemType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Hazardous
-    Item.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Hazardous Item.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a hazardous item.</ns1:Definition>
-    <ns1:ObjectClass>Hazardous Item</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    hazardous item.</ns1:Definition> <ns1:ObjectClass>Hazardous
+    Item</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -23295,15 +23204,15 @@ class HazardousItemType(BaseModel):
 
 
 class ImmobilizedSecurityType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Immobilized Security.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe an immobilized security to be used as a
-    guarantee.</ns1:Definition> <ns1:ObjectClass>Immobilized
-    Security</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    an immobilized security to be used as a guarantee.</ns1:Definition>
+    <ns1:ObjectClass>Immobilized Security</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar immobilization_certificate_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -23449,15 +23358,15 @@ class ImmobilizedSecurityType(BaseModel):
 
 
 class ItemIdentificationType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Item
-    Identification.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Item Identification.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class for
-    assigning identifying information to an item.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class for assigning
+    identifying information to an item.</ns1:Definition>
     <ns1:ObjectClass>Item Identification</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -23546,7 +23455,6 @@ class ItemIdentificationType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     extended_id: ExtendedId | None = field(
@@ -23592,15 +23500,15 @@ class ItemIdentificationType(BaseModel):
 
 
 class NotificationRequirementType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Notification Requirement.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a notification requirement.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    notification requirement.</ns1:Definition>
     <ns1:ObjectClass>Notification Requirement</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar notification_type_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -23687,7 +23595,6 @@ class NotificationRequirementType(BaseModel):
             "name": "NotificationTypeCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     post_event_notification_duration_measure: (
@@ -23737,14 +23644,14 @@ class NotificationRequirementType(BaseModel):
 
 
 class PaymentMandateType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Payment
-    Mandate.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Payment Mandate.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a payment mandate.</ns1:Definition>
-    <ns1:ObjectClass>Payment Mandate</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    payment mandate.</ns1:Definition> <ns1:ObjectClass>Payment
+    Mandate</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -23956,15 +23863,16 @@ class PaymentMandateType(BaseModel):
 
 
 class PickupType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Pickup.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Pickup.
 
-    Details</ns1:DictionaryEntryName>
-    <ns1:Definition>A class to describe a pickup for delivery.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    pickup for delivery.</ns1:Definition>
     <ns1:ObjectClass>Pickup</ns1:ObjectClass>
     <ns1:AlternativeBusinessTerms>Collection</ns1:AlternativeBusinessTerms>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -24149,15 +24057,14 @@ class PickupType(BaseModel):
 
 
 class PowerOfAttorneyType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Power Of
-    Attorney.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Power Of Attorney.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a power of attorney.</ns1:Definition>
-    <ns1:ObjectClass>Power Of Attorney</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    power of attorney.</ns1:Definition> <ns1:ObjectClass>Power Of
+    Attorney</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -24306,7 +24213,6 @@ class PowerOfAttorneyType(BaseModel):
             "name": "AgentParty",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     witness_party: list[WitnessParty] = field(
@@ -24328,15 +24234,15 @@ class PowerOfAttorneyType(BaseModel):
 
 
 class ResultOfVerificationType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Result Of
-    Verification.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Result Of Verification.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe the result of an attempt to verify a
-    signature.</ns1:Definition> <ns1:ObjectClass>Result Of
-    Verification</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    the result of an attempt to verify a signature.</ns1:Definition>
+    <ns1:ObjectClass>Result Of Verification</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar validator_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -24504,16 +24410,15 @@ class ResultOfVerificationType(BaseModel):
 
 
 class ServiceProviderPartyType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Service
-    Provider Party.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Service Provider Party.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a party contracting to provide services, such as
-    transportation, finance, etc.</ns1:Definition>
-    <ns1:ObjectClass>Service Provider Party</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    party contracting to provide services, such as transportation, finance,
+    etc.</ns1:Definition> <ns1:ObjectClass>Service Provider
+    Party</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -24605,7 +24510,6 @@ class ServiceProviderPartyType(BaseModel):
             "name": "Party",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     seller_contact: SellerContact | None = field(
@@ -24619,15 +24523,14 @@ class ServiceProviderPartyType(BaseModel):
 
 
 class ShareholderPartyType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Shareholder Party.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a shareholder party.</ns1:Definition>
-    <ns1:ObjectClass>Shareholder Party</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    shareholder party.</ns1:Definition> <ns1:ObjectClass>Shareholder
+    Party</ns1:ObjectClass> </ns1:Component>.
 
     :ivar partecipation_percent: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -24674,13 +24577,14 @@ class ShareholderPartyType(BaseModel):
 
 
 class SignatureType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Signature.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Signature.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a signature.</ns1:Definition>
-    <ns1:ObjectClass>Signature</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    signature.</ns1:Definition>
+    <ns1:ObjectClass>Signature</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -24815,7 +24719,6 @@ class SignatureType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     note: list[Note] = field(
@@ -24893,14 +24796,14 @@ class SignatureType(BaseModel):
 
 
 class SupplierPartyType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Supplier
-    Party.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Supplier Party.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a supplier party.</ns1:Definition>
-    <ns1:ObjectClass>Supplier Party</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    supplier party.</ns1:Definition> <ns1:ObjectClass>Supplier
+    Party</ns1:ObjectClass> </ns1:Component>.
 
     :ivar customer_assigned_account_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -25054,14 +24957,14 @@ class SupplierPartyType(BaseModel):
 
 
 class TradeFinancingType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Trade
-    Financing.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Trade Financing.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a trade financing instrument.</ns1:Definition>
-    <ns1:ObjectClass>Trade Financing</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    trade financing instrument.</ns1:Definition> <ns1:ObjectClass>Trade
+    Financing</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -25198,7 +25101,6 @@ class TradeFinancingType(BaseModel):
             "name": "FinancingParty",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     financing_financial_account: FinancingFinancialAccount | None = field(
@@ -25220,16 +25122,17 @@ class TradeFinancingType(BaseModel):
 
 
 class TransportMeansType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Transport
-    Means.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Transport Means.
 
-    Details</ns1:DictionaryEntryName>
-    <ns1:Definition>A class to describe a particular vehicle or vessel used for the conveyance of goods or persons.</ns1:Definition>
-    <ns1:ObjectClass>Transport Means</ns1:ObjectClass>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    particular vehicle or vessel used for the conveyance of goods or
+    persons.</ns1:Definition> <ns1:ObjectClass>Transport
+    Means</ns1:ObjectClass>
     <ns1:AlternativeBusinessTerms>Conveyance</ns1:AlternativeBusinessTerms>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar journey_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -25516,14 +25419,14 @@ class TransportMeansType(BaseModel):
 
 
 class WinningPartyType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Winning
-    Party.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Winning Party.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>A party that is
     identified as the awarded by a tender result.</ns1:Definition>
-    <ns1:ObjectClass>Winning Party</ns1:ObjectClass> </ns1:Component>
-    "
+    <ns1:ObjectClass>Winning Party</ns1:ObjectClass> </ns1:Component>.
 
     :ivar rank: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -25565,7 +25468,6 @@ class WinningPartyType(BaseModel):
             "name": "Party",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
 
@@ -25967,15 +25869,15 @@ class WinningParty(WinningPartyType):
 
 
 class CertificateType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Certificate.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a certificate applied to the item. Certificated can be a requirement
-    to sell goods or services in a jurisdiction.</ns1:Definition>
-    <ns1:ObjectClass>Certificate</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    certificate applied to the item. Certificated can be a requirement to
+    sell goods or services in a jurisdiction.</ns1:Definition>
+    <ns1:ObjectClass>Certificate</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -26071,7 +25973,6 @@ class CertificateType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     certificate_type_code: CertificateTypeCode = field(
@@ -26079,7 +25980,6 @@ class CertificateType(BaseModel):
             "name": "CertificateTypeCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     certificate_type: UblCommonBasicComponents21CertificateType = field(
@@ -26087,7 +25987,6 @@ class CertificateType(BaseModel):
             "name": "CertificateType",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     remarks: list[Remarks] = field(
@@ -26103,7 +26002,6 @@ class CertificateType(BaseModel):
             "name": "IssuerParty",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     document_reference: list[DocumentReference] = field(
@@ -26125,15 +26023,15 @@ class CertificateType(BaseModel):
 
 
 class CompletedTaskType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Completed
-    Task.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Completed Task.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe the completion of a specific task in the tendering
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    the completion of a specific task in the tendering
     process.</ns1:Definition> <ns1:ObjectClass>Completed
-    Task</ns1:ObjectClass> </ns1:Component>
-    "
+    Task</ns1:ObjectClass> </ns1:Component>.
 
     :ivar annual_average_amount: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -26282,14 +26180,14 @@ class CompletedTaskType(BaseModel):
 
 
 class EndorsementType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Endorsement.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe an endorsement of a document.</ns1:Definition>
-    <ns1:ObjectClass>Endorsement</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    an endorsement of a document.</ns1:Definition>
+    <ns1:ObjectClass>Endorsement</ns1:ObjectClass> </ns1:Component>.
 
     :ivar document_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -26359,7 +26257,6 @@ class EndorsementType(BaseModel):
             "name": "DocumentID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     approval_status: ApprovalStatus = field(
@@ -26367,7 +26264,6 @@ class EndorsementType(BaseModel):
             "name": "ApprovalStatus",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     remarks: list[Remarks] = field(
@@ -26383,7 +26279,6 @@ class EndorsementType(BaseModel):
             "name": "EndorserParty",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     signature: list[Signature] = field(
@@ -26397,15 +26292,15 @@ class EndorsementType(BaseModel):
 
 
 class EvaluationCriterionType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Evaluation
-    Criterion.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Evaluation Criterion.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class defining
-    the required criterion for a tenderer to be elligible in a tendering
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class defining the
+    required criterion for a tenderer to be elligible in a tendering
     process. </ns1:Definition> <ns1:ObjectClass>Evaluation
-    Criterion</ns1:ObjectClass> </ns1:Component>
-    "
+    Criterion</ns1:ObjectClass> </ns1:Component>.
 
     :ivar evaluation_criterion_type_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -26577,15 +26472,14 @@ class EvaluationCriterionType(BaseModel):
 
 
 class PartyLegalEntityType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Party
-    Legal Entity.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Party Legal Entity.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a party as a legal entity.</ns1:Definition>
-    <ns1:ObjectClass>Party Legal Entity</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    party as a legal entity.</ns1:Definition> <ns1:ObjectClass>Party Legal
+    Entity</ns1:ObjectClass> </ns1:Component>.
 
     :ivar registration_name: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -26887,14 +26781,14 @@ class PartyLegalEntityType(BaseModel):
 
 
 class PaymentMeansType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Payment
-    Means.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Payment Means.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a means of payment.</ns1:Definition>
-    <ns1:ObjectClass>Payment Means</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    means of payment.</ns1:Definition> <ns1:ObjectClass>Payment
+    Means</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -27071,7 +26965,6 @@ class PaymentMeansType(BaseModel):
             "name": "PaymentMeansCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     payment_due_date: PaymentDueDate | None = field(
@@ -27165,16 +27058,15 @@ class PaymentMeansType(BaseModel):
 
 
 class TendererRequirementType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Tenderer
-    Requirement.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Tenderer Requirement.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe an action or statement required of an economic operator
-    participating in a tendering process.</ns1:Definition>
-    <ns1:ObjectClass>Tenderer Requirement</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    an action or statement required of an economic operator participating
+    in a tendering process.</ns1:Definition> <ns1:ObjectClass>Tenderer
+    Requirement</ns1:ObjectClass> </ns1:Component>.
 
     :ivar name: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -27284,16 +27176,15 @@ class TendererRequirementType(BaseModel):
 
 
 class TenderingProcessType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Tendering
-    Process.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Tendering Process.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe the process of a formal offer and response to execute work
-    or supply goods at a stated price.</ns1:Definition>
-    <ns1:ObjectClass>Tendering Process</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    the process of a formal offer and response to execute work or supply
+    goods at a stated price.</ns1:Definition> <ns1:ObjectClass>Tendering
+    Process</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -27934,15 +27825,15 @@ class TenderingProcess(TenderingProcessType):
 
 
 class AllowanceChargeType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Allowance
-    Charge.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Allowance Charge.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe information about a charge or discount as applied to a
-    price component.</ns1:Definition> <ns1:ObjectClass>Allowance
-    Charge</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    information about a charge or discount as applied to a price
+    component.</ns1:Definition> <ns1:ObjectClass>Allowance
+    Charge</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -28154,7 +28045,6 @@ class AllowanceChargeType(BaseModel):
             "name": "ChargeIndicator",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     allowance_charge_reason_code: AllowanceChargeReasonCode | None = field(
@@ -28202,7 +28092,6 @@ class AllowanceChargeType(BaseModel):
             "name": "Amount",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     base_amount: BaseAmount | None = field(
@@ -28264,17 +28153,18 @@ class AllowanceChargeType(BaseModel):
 
 
 class ItemType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Item.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Item.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe an item of trade. It includes a generic description
-    applicable to all examples of the item together with optional
-    subsidiary descriptions of any number of actual instances of the
-    type.</ns1:Definition> <ns1:ObjectClass>Item</ns1:ObjectClass>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    an item of trade. It includes a generic description applicable to all
+    examples of the item together with optional subsidiary descriptions of
+    any number of actual instances of the type.</ns1:Definition>
+    <ns1:ObjectClass>Item</ns1:ObjectClass>
     <ns1:AlternativeBusinessTerms>article, product, goods
-    item</ns1:AlternativeBusinessTerms> </ns1:Component>
-    "
+    item</ns1:AlternativeBusinessTerms> </ns1:Component>.
 
     :ivar description: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -28922,17 +28812,17 @@ class ItemType(BaseModel):
 
 
 class QualifyingPartyType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Qualifying
-    Party.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Qualifying Party.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe the distinctive features or characteristics qualifying an
-    economic operator to be a party in a tendering process (e.g., number
-    of employees, number of operating units, type of business, technical
-    and financial capabilities, completed projects).</ns1:Definition>
-    <ns1:ObjectClass>Qualifying Party</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    the distinctive features or characteristics qualifying an economic
+    operator to be a party in a tendering process (e.g., number of
+    employees, number of operating units, type of business, technical and
+    financial capabilities, completed projects).</ns1:Definition>
+    <ns1:ObjectClass>Qualifying Party</ns1:ObjectClass> </ns1:Component>.
 
     :ivar participation_percent: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -29230,15 +29120,15 @@ class QualifyingPartyType(BaseModel):
 
 
 class TendererQualificationRequestType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Tenderer
-    Qualification Request.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Tenderer Qualification Request.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>The evaluation
-    that the Contracting Authority party requests to fulfill to the
+    Details</ns1:DictionaryEntryName> <ns1:Definition>The evaluation that
+    the Contracting Authority party requests to fulfill to the
     tenderers.</ns1:Definition> <ns1:ObjectClass>Tenderer Qualification
-    Request</ns1:ObjectClass> </ns1:Component>
-    "
+    Request</ns1:ObjectClass> </ns1:Component>.
 
     :ivar company_legal_form_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -29584,15 +29474,15 @@ class TendererQualificationRequest(TendererQualificationRequestType):
 
 
 class BillingReferenceLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Billing
-    Reference Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Billing Reference Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a reference to a transaction line in a billing
-    document.</ns1:Definition> <ns1:ObjectClass>Billing Reference
-    Line</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    reference to a transaction line in a billing document.</ns1:Definition>
+    <ns1:ObjectClass>Billing Reference Line</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -29637,7 +29527,6 @@ class BillingReferenceLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     amount: Amount | None = field(
@@ -29659,15 +29548,15 @@ class BillingReferenceLineType(BaseModel):
 
 
 class CatalogueItemSpecificationUpdateLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Catalogue
-    Item Specification Update Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Catalogue Item Specification Update Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line describing the transaction that updates the specification of
-    an item in a catalogue.</ns1:Definition> <ns1:ObjectClass>Catalogue
-    Item Specification Update Line</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line describing the transaction that updates the specification of an
+    item in a catalogue.</ns1:Definition> <ns1:ObjectClass>Catalogue Item
+    Specification Update Line</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -29735,7 +29624,6 @@ class CatalogueItemSpecificationUpdateLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     contractor_customer_party: ContractorCustomerParty | None = field(
@@ -29759,21 +29647,20 @@ class CatalogueItemSpecificationUpdateLineType(BaseModel):
             "name": "Item",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
 
 
 class DeliveryTermsType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Delivery
-    Terms.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Delivery Terms.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>A class for
     describing the terms and conditions applying to the delivery of
     goods.</ns1:Definition> <ns1:ObjectClass>Delivery
-    Terms</ns1:ObjectClass> </ns1:Component>
-    "
+    Terms</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -29925,14 +29812,14 @@ class DeliveryTermsType(BaseModel):
 
 
 class DespatchLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Despatch
-    Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Despatch Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line in a Despatch Advice.</ns1:Definition>
-    <ns1:ObjectClass>Despatch Line</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line in a Despatch Advice.</ns1:Definition> <ns1:ObjectClass>Despatch
+    Line</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -30112,7 +29999,6 @@ class DespatchLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     uuid: Uuid | None = field(
@@ -30209,10 +30095,9 @@ class DespatchLineType(BaseModel):
             "name": "Item",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
-    shipment: list["Shipment"] = field(
+    shipment: list[Shipment] = field(
         default_factory=list,
         metadata={
             "name": "Shipment",
@@ -30223,16 +30108,16 @@ class DespatchLineType(BaseModel):
 
 
 class EventLineItemType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Event Line
-    Item.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Event Line Item.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line item describing the expected impacts associated with a retail
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line item describing the expected impacts associated with a retail
     event involving a specific product at a specific
     location.</ns1:Definition> <ns1:ObjectClass>Event Line
-    Item</ns1:ObjectClass> </ns1:Component>
-    "
+    Item</ns1:ObjectClass> </ns1:Component>.
 
     :ivar line_number_numeric: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -30318,23 +30203,22 @@ class EventLineItemType(BaseModel):
             "name": "SupplyItem",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
 
 
 class ExceptionCriteriaLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Exception
-    Criteria Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Exception Criteria Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line in an ExceptionCriteria document that specifies a threshold
-    for forecast variance, product activity, or performance history, the
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line in an ExceptionCriteria document that specifies a threshold for
+    forecast variance, product activity, or performance history, the
     exceeding of which should trigger an exception
     message.</ns1:Definition> <ns1:ObjectClass>Exception Criteria
-    Line</ns1:ObjectClass> </ns1:Component>
-    "
+    Line</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -30509,7 +30393,6 @@ class ExceptionCriteriaLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     note: list[Note] = field(
@@ -30525,7 +30408,6 @@ class ExceptionCriteriaLineType(BaseModel):
             "name": "ThresholdValueComparisonCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     threshold_quantity: ThresholdQuantity = field(
@@ -30533,7 +30415,6 @@ class ExceptionCriteriaLineType(BaseModel):
             "name": "ThresholdQuantity",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     exception_status_code: ExceptionStatusCode | None = field(
@@ -30604,15 +30485,15 @@ class ExceptionCriteriaLineType(BaseModel):
 
 
 class ExceptionNotificationLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Exception
-    Notification Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Exception Notification Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line in an Exception Notification.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line in an Exception Notification.</ns1:Definition>
     <ns1:ObjectClass>Exception Notification Line</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -30816,7 +30697,6 @@ class ExceptionNotificationLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     note: list[Note] = field(
@@ -30864,7 +30744,6 @@ class ExceptionNotificationLineType(BaseModel):
             "name": "ComparedValueMeasure",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     source_value_measure: SourceValueMeasure = field(
@@ -30872,7 +30751,6 @@ class ExceptionNotificationLineType(BaseModel):
             "name": "SourceValueMeasure",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     variance_quantity: VarianceQuantity | None = field(
@@ -30928,21 +30806,20 @@ class ExceptionNotificationLineType(BaseModel):
             "name": "SupplyItem",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
 
 
 class InstructionForReturnsLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Instruction For Returns Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line in an Instruction for Returns.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line in an Instruction for Returns.</ns1:Definition>
     <ns1:ObjectClass>Instruction For Returns Line</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -31012,7 +30889,6 @@ class InstructionForReturnsLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     note: list[Note] = field(
@@ -31028,7 +30904,6 @@ class InstructionForReturnsLineType(BaseModel):
             "name": "Quantity",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     manufacturer_party: ManufacturerParty | None = field(
@@ -31044,21 +30919,20 @@ class InstructionForReturnsLineType(BaseModel):
             "name": "Item",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
 
 
 class InventoryReportLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Inventory
-    Report Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Inventory Report Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line in an Inventory Report.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line in an Inventory Report.</ns1:Definition>
     <ns1:ObjectClass>Inventory Report Line</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -31163,7 +31037,6 @@ class InventoryReportLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     note: list[Note] = field(
@@ -31179,7 +31052,6 @@ class InventoryReportLineType(BaseModel):
             "name": "Quantity",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     inventory_value_amount: InventoryValueAmount | None = field(
@@ -31211,7 +31083,6 @@ class InventoryReportLineType(BaseModel):
             "name": "Item",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     inventory_location: InventoryLocation | None = field(
@@ -31225,15 +31096,15 @@ class InventoryReportLineType(BaseModel):
 
 
 class PerformanceDataLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Performance Data Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line in a Performance History.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line in a Performance History.</ns1:Definition>
     <ns1:ObjectClass>Performance Data Line</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -31314,7 +31185,6 @@ class PerformanceDataLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     note: list[Note] = field(
@@ -31330,7 +31200,6 @@ class PerformanceDataLineType(BaseModel):
             "name": "PerformanceValueQuantity",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     performance_metric_type_code: PerformanceMetricTypeCode = field(
@@ -31338,7 +31207,6 @@ class PerformanceDataLineType(BaseModel):
             "name": "PerformanceMetricTypeCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     period: Period | None = field(
@@ -31360,14 +31228,15 @@ class PerformanceDataLineType(BaseModel):
 
 
 class PriceType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Price.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Price.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a price, expressed in a data structure containing multiple
-    properties (compare with UnstructuredPrice).</ns1:Definition>
-    <ns1:ObjectClass>Price</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    price, expressed in a data structure containing multiple properties
+    (compare with UnstructuredPrice).</ns1:Definition>
+    <ns1:ObjectClass>Price</ns1:ObjectClass> </ns1:Component>.
 
     :ivar price_amount: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -31505,7 +31374,6 @@ class PriceType(BaseModel):
             "name": "PriceAmount",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     base_quantity: BaseQuantity | None = field(
@@ -31583,14 +31451,14 @@ class PriceType(BaseModel):
 
 
 class ReceiptLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Receipt
-    Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Receipt Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line in a Receipt Advice.</ns1:Definition>
-    <ns1:ObjectClass>Receipt Line</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line in a Receipt Advice.</ns1:Definition> <ns1:ObjectClass>Receipt
+    Line</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -31839,7 +31707,6 @@ class ReceiptLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     uuid: Uuid | None = field(
@@ -31986,7 +31853,7 @@ class ReceiptLineType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    shipment: list["Shipment"] = field(
+    shipment: list[Shipment] = field(
         default_factory=list,
         metadata={
             "name": "Shipment",
@@ -31997,15 +31864,15 @@ class ReceiptLineType(BaseModel):
 
 
 class StockAvailabilityReportLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Stock
-    Availability Report Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Stock Availability Report Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line in a Stock Availability Report describing the availability of
-    an item of sale.</ns1:Definition> <ns1:ObjectClass>Stock
-    Availability Report Line</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line in a Stock Availability Report describing the availability of an
+    item of sale.</ns1:Definition> <ns1:ObjectClass>Stock Availability
+    Report Line</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -32099,7 +31966,6 @@ class StockAvailabilityReportLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     note: list[Note] = field(
@@ -32115,7 +31981,6 @@ class StockAvailabilityReportLineType(BaseModel):
             "name": "Quantity",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     value_amount: ValueAmount | None = field(
@@ -32147,7 +32012,6 @@ class StockAvailabilityReportLineType(BaseModel):
             "name": "Item",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
 
@@ -32315,15 +32179,14 @@ class TaxInclusivePrice(PriceType):
 
 
 class BillingReferenceType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Billing
-    Reference.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Billing Reference.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a reference to a billing document.</ns1:Definition>
-    <ns1:ObjectClass>Billing Reference</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    reference to a billing document.</ns1:Definition>
+    <ns1:ObjectClass>Billing Reference</ns1:ObjectClass> </ns1:Component>.
 
     :ivar invoice_document_reference: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -32511,18 +32374,18 @@ class BillingReferenceType(BaseModel):
 
 
 class ConsignmentType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Consignment.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe an identifiable collection of one or more goods items to be
-    transported between the consignor and the consignee. This
-    information may be defined within a transport contract. A
-    consignment may comprise more than one shipment (e.g., when
-    consolidated by a freight forwarder).</ns1:Definition>
-    <ns1:ObjectClass>Consignment</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    an identifiable collection of one or more goods items to be transported
+    between the consignor and the consignee. This information may be
+    defined within a transport contract. A consignment may comprise more
+    than one shipment (e.g., when consolidated by a freight
+    forwarder).</ns1:Definition>
+    <ns1:ObjectClass>Consignment</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -33993,7 +33856,6 @@ class ConsignmentType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     carrier_assigned_id: CarrierAssignedId | None = field(
@@ -34432,7 +34294,7 @@ class ConsignmentType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    consolidated_shipment: list["ConsolidatedShipment"] = field(
+    consolidated_shipment: list[ConsolidatedShipment] = field(
         default_factory=list,
         metadata={
             "name": "ConsolidatedShipment",
@@ -34448,7 +34310,7 @@ class ConsignmentType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    requested_pickup_transport_event: Optional["RequestedPickupTransportEvent"] = field(
+    requested_pickup_transport_event: RequestedPickupTransportEvent | None = field(
         default=None,
         metadata={
             "name": "RequestedPickupTransportEvent",
@@ -34456,17 +34318,15 @@ class ConsignmentType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    requested_delivery_transport_event: Optional["RequestedDeliveryTransportEvent"] = (
-        field(
-            default=None,
-            metadata={
-                "name": "RequestedDeliveryTransportEvent",
-                "type": "Element",
-                "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            },
-        )
+    requested_delivery_transport_event: RequestedDeliveryTransportEvent | None = field(
+        default=None,
+        metadata={
+            "name": "RequestedDeliveryTransportEvent",
+            "type": "Element",
+            "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
+        },
     )
-    planned_pickup_transport_event: Optional["PlannedPickupTransportEvent"] = field(
+    planned_pickup_transport_event: PlannedPickupTransportEvent | None = field(
         default=None,
         metadata={
             "name": "PlannedPickupTransportEvent",
@@ -34474,7 +34334,7 @@ class ConsignmentType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    planned_delivery_transport_event: Optional["PlannedDeliveryTransportEvent"] = field(
+    planned_delivery_transport_event: PlannedDeliveryTransportEvent | None = field(
         default=None,
         metadata={
             "name": "PlannedDeliveryTransportEvent",
@@ -34490,7 +34350,7 @@ class ConsignmentType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    child_consignment: list["ChildConsignment"] = field(
+    child_consignment: list[ChildConsignment] = field(
         default_factory=list,
         metadata={
             "name": "ChildConsignment",
@@ -34658,7 +34518,7 @@ class ConsignmentType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    transport_contract: Optional["TransportContract"] = field(
+    transport_contract: TransportContract | None = field(
         default=None,
         metadata={
             "name": "TransportContract",
@@ -34666,7 +34526,7 @@ class ConsignmentType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    transport_event: list["TransportEvent"] = field(
+    transport_event: list[TransportEvent] = field(
         default_factory=list,
         metadata={
             "name": "TransportEvent",
@@ -34674,9 +34534,9 @@ class ConsignmentType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    original_despatch_transportation_service: Optional[
-        "OriginalDespatchTransportationService"
-    ] = field(
+    original_despatch_transportation_service: (
+        OriginalDespatchTransportationService | None
+    ) = field(
         default=None,
         metadata={
             "name": "OriginalDespatchTransportationService",
@@ -34684,15 +34544,15 @@ class ConsignmentType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    final_delivery_transportation_service: Optional[
-        "FinalDeliveryTransportationService"
-    ] = field(
-        default=None,
-        metadata={
-            "name": "FinalDeliveryTransportationService",
-            "type": "Element",
-            "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-        },
+    final_delivery_transportation_service: FinalDeliveryTransportationService | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "FinalDeliveryTransportationService",
+                "type": "Element",
+                "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
+            },
+        )
     )
     delivery_terms: DeliveryTerms | None = field(
         default=None,
@@ -34702,7 +34562,7 @@ class ConsignmentType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    payment_terms: Optional["PaymentTerms"] = field(
+    payment_terms: PaymentTerms | None = field(
         default=None,
         metadata={
             "name": "PaymentTerms",
@@ -34710,7 +34570,7 @@ class ConsignmentType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    collect_payment_terms: Optional["CollectPaymentTerms"] = field(
+    collect_payment_terms: CollectPaymentTerms | None = field(
         default=None,
         metadata={
             "name": "CollectPaymentTerms",
@@ -34718,7 +34578,7 @@ class ConsignmentType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    disbursement_payment_terms: Optional["DisbursementPaymentTerms"] = field(
+    disbursement_payment_terms: DisbursementPaymentTerms | None = field(
         default=None,
         metadata={
             "name": "DisbursementPaymentTerms",
@@ -34726,7 +34586,7 @@ class ConsignmentType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    prepaid_payment_terms: Optional["PrepaidPaymentTerms"] = field(
+    prepaid_payment_terms: PrepaidPaymentTerms | None = field(
         default=None,
         metadata={
             "name": "PrepaidPaymentTerms",
@@ -34750,7 +34610,7 @@ class ConsignmentType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    main_carriage_shipment_stage: list["MainCarriageShipmentStage"] = field(
+    main_carriage_shipment_stage: list[MainCarriageShipmentStage] = field(
         default_factory=list,
         metadata={
             "name": "MainCarriageShipmentStage",
@@ -34758,7 +34618,7 @@ class ConsignmentType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    pre_carriage_shipment_stage: list["PreCarriageShipmentStage"] = field(
+    pre_carriage_shipment_stage: list[PreCarriageShipmentStage] = field(
         default_factory=list,
         metadata={
             "name": "PreCarriageShipmentStage",
@@ -34766,7 +34626,7 @@ class ConsignmentType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    on_carriage_shipment_stage: list["OnCarriageShipmentStage"] = field(
+    on_carriage_shipment_stage: list[OnCarriageShipmentStage] = field(
         default_factory=list,
         metadata={
             "name": "OnCarriageShipmentStage",
@@ -34774,7 +34634,7 @@ class ConsignmentType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    transport_handling_unit: list["TransportHandlingUnit"] = field(
+    transport_handling_unit: list[TransportHandlingUnit] = field(
         default_factory=list,
         metadata={
             "name": "TransportHandlingUnit",
@@ -34801,13 +34661,14 @@ class ConsignmentType(BaseModel):
 
 
 class DeliveryType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Delivery.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Delivery.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a delivery.</ns1:Definition>
-    <ns1:ObjectClass>Delivery</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    delivery.</ns1:Definition> <ns1:ObjectClass>Delivery</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -35302,7 +35163,7 @@ class DeliveryType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    shipment: Optional["Shipment"] = field(
+    shipment: Shipment | None = field(
         default=None,
         metadata={
             "name": "Shipment",
@@ -35313,15 +35174,15 @@ class DeliveryType(BaseModel):
 
 
 class MiscellaneousEventType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Miscellaneous Event.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a miscellaneous event associated with a retail
-    event.</ns1:Definition> <ns1:ObjectClass>Miscellaneous
-    Event</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    miscellaneous event associated with a retail event.</ns1:Definition>
+    <ns1:ObjectClass>Miscellaneous Event</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar miscellaneous_event_type_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -35360,7 +35221,6 @@ class MiscellaneousEventType(BaseModel):
             "name": "MiscellaneousEventTypeCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     event_line_item: list[EventLineItem] = field(
@@ -35375,15 +35235,15 @@ class MiscellaneousEventType(BaseModel):
 
 
 class PromotionalEventLineItemType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Promotional Event Line Item.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a line item associated with a promotional
-    event.</ns1:Definition> <ns1:ObjectClass>Promotional Event Line
-    Item</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    line item associated with a promotional event.</ns1:Definition>
+    <ns1:ObjectClass>Promotional Event Line Item</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar amount: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -35417,7 +35277,6 @@ class PromotionalEventLineItemType(BaseModel):
             "name": "Amount",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     event_line_item: EventLineItem = field(
@@ -35425,21 +35284,19 @@ class PromotionalEventLineItemType(BaseModel):
             "name": "EventLineItem",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
 
 
 class SalesItemType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Sales
-    Item.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Sales Item.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe information related to an item in a sales
-    context</ns1:Definition> <ns1:ObjectClass>Sales
-    Item</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    information related to an item in a sales context</ns1:Definition>
+    <ns1:ObjectClass>Sales Item</ns1:ObjectClass> </ns1:Component>.
 
     :ivar quantity: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -35510,7 +35367,6 @@ class SalesItemType(BaseModel):
             "name": "Quantity",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     activity_property: list[ActivityProperty] = field(
@@ -35542,22 +35398,20 @@ class SalesItemType(BaseModel):
             "name": "Item",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
 
 
 class TelecommunicationsServiceType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Telecommunications Service.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a telecommunications service (e.g., a telephone call or a
-    video on demand service).</ns1:Definition>
-    <ns1:ObjectClass>Telecommunications Service</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    telecommunications service (e.g., a telephone call or a video on demand
+    service).</ns1:Definition> <ns1:ObjectClass>Telecommunications
+    Service</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -35842,7 +35696,6 @@ class TelecommunicationsServiceType(BaseModel):
             "name": "CallDate",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     call_time: CallTime = field(
@@ -35850,7 +35703,6 @@ class TelecommunicationsServiceType(BaseModel):
             "name": "CallTime",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     service_number_called: ServiceNumberCalled = field(
@@ -35858,7 +35710,6 @@ class TelecommunicationsServiceType(BaseModel):
             "name": "ServiceNumberCalled",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     telecommunications_service_category: TelecommunicationsServiceCategory | None = (
@@ -36006,15 +35857,15 @@ class TelecommunicationsServiceType(BaseModel):
 
 
 class TransportExecutionTermsType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Transport
-    Execution Terms.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Transport Execution Terms.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe terms applying to a transport execution
-    plan.</ns1:Definition> <ns1:ObjectClass>Transport Execution
-    Terms</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    terms applying to a transport execution plan.</ns1:Definition>
+    <ns1:ObjectClass>Transport Execution Terms</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar transport_user_special_terms: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -36367,16 +36218,15 @@ class TransportExecutionTerms(TransportExecutionTermsType):
 
 
 class ActivityDataLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Activity
-    Data Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Activity Data Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    associate a time period and locations (activity data) with an item
-    for inventory planning purposes.</ns1:Definition>
-    <ns1:ObjectClass>Activity Data Line</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to associate
+    a time period and locations (activity data) with an item for inventory
+    planning purposes.</ns1:Definition> <ns1:ObjectClass>Activity Data
+    Line</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -36491,7 +36341,6 @@ class ActivityDataLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     supply_chain_activity_type_code: SupplyChainActivityTypeCode = field(
@@ -36499,7 +36348,6 @@ class ActivityDataLineType(BaseModel):
             "name": "SupplyChainActivityTypeCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     buyer_customer_party: BuyerCustomerParty | None = field(
@@ -36531,7 +36379,6 @@ class ActivityDataLineType(BaseModel):
             "name": "ActivityOriginLocation",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     activity_final_location: ActivityFinalLocation | None = field(
@@ -36554,15 +36401,15 @@ class ActivityDataLineType(BaseModel):
 
 
 class ConsumptionLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Consumption Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a line item for utility consumption. To specify more than
-    one utility item, use separate consumption lines.</ns1:Definition>
-    <ns1:ObjectClass>Consumption Line</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    line item for utility consumption. To specify more than one utility
+    item, use separate consumption lines.</ns1:Definition>
+    <ns1:ObjectClass>Consumption Line</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -36710,7 +36557,6 @@ class ConsumptionLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     parent_document_line_reference_id: ParentDocumentLineReferenceId | None = field(
@@ -36726,7 +36572,6 @@ class ConsumptionLineType(BaseModel):
             "name": "InvoicedQuantity",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     line_extension_amount: LineExtensionAmount = field(
@@ -36734,7 +36579,6 @@ class ConsumptionLineType(BaseModel):
             "name": "LineExtensionAmount",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     period: Period | None = field(
@@ -36774,7 +36618,6 @@ class ConsumptionLineType(BaseModel):
             "name": "UtilityItem",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     price: Price | None = field(
@@ -36796,15 +36639,15 @@ class ConsumptionLineType(BaseModel):
 
 
 class ForecastLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Forecast
-    Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Forecast Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>Detailed
-    information about a particular Forecast Line within a Forecast
+    Details</ns1:DictionaryEntryName> <ns1:Definition>Detailed information
+    about a particular Forecast Line within a Forecast
     Document</ns1:Definition> <ns1:ObjectClass>Forecast
-    Line</ns1:ObjectClass> </ns1:Component>
-    "
+    Line</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -36886,7 +36729,6 @@ class ForecastLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     note: list[Note] = field(
@@ -36910,7 +36752,6 @@ class ForecastLineType(BaseModel):
             "name": "ForecastTypeCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     forecast_period: ForecastPeriod | None = field(
@@ -36932,15 +36773,15 @@ class ForecastLineType(BaseModel):
 
 
 class ForecastRevisionLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Forecast
-    Revision Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Forecast Revision Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line in a Forecast Revision describing a revision to a line in a
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line in a Forecast Revision describing a revision to a line in a
     Forecast.</ns1:Definition> <ns1:ObjectClass>Forecast Revision
-    Line</ns1:ObjectClass> </ns1:Component>
-    "
+    Line</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -37062,7 +36903,6 @@ class ForecastRevisionLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     note: list[Note] = field(
@@ -37086,7 +36926,6 @@ class ForecastRevisionLineType(BaseModel):
             "name": "RevisedForecastLineID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     source_forecast_issue_date: SourceForecastIssueDate = field(
@@ -37094,7 +36933,6 @@ class ForecastRevisionLineType(BaseModel):
             "name": "SourceForecastIssueDate",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     source_forecast_issue_time: SourceForecastIssueTime = field(
@@ -37102,7 +36940,6 @@ class ForecastRevisionLineType(BaseModel):
             "name": "SourceForecastIssueTime",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     adjustment_reason_code: AdjustmentReasonCode | None = field(
@@ -37132,15 +36969,15 @@ class ForecastRevisionLineType(BaseModel):
 
 
 class GoodsItemType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Goods
-    Item.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Goods Item.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a separately identifiable quantity of goods of a single
-    product type.</ns1:Definition> <ns1:ObjectClass>Goods
-    Item</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    separately identifiable quantity of goods of a single product
+    type.</ns1:Definition> <ns1:ObjectClass>Goods Item</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -37913,7 +37750,7 @@ class GoodsItemType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    goods_item_container: list["GoodsItemContainer"] = field(
+    goods_item_container: list[GoodsItemContainer] = field(
         default_factory=list,
         metadata={
             "name": "GoodsItemContainer",
@@ -37929,7 +37766,7 @@ class GoodsItemType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    invoice_line: list["InvoiceLine"] = field(
+    invoice_line: list[InvoiceLine] = field(
         default_factory=list,
         metadata={
             "name": "InvoiceLine",
@@ -37945,7 +37782,7 @@ class GoodsItemType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    contained_goods_item: list["ContainedGoodsItem"] = field(
+    contained_goods_item: list[ContainedGoodsItem] = field(
         default_factory=list,
         metadata={
             "name": "ContainedGoodsItem",
@@ -37993,7 +37830,7 @@ class GoodsItemType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    containing_package: list["ContainingPackage"] = field(
+    containing_package: list[ContainingPackage] = field(
         default_factory=list,
         metadata={
             "name": "ContainingPackage",
@@ -38028,15 +37865,15 @@ class GoodsItemType(BaseModel):
 
 
 class ItemInformationRequestLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Item
-    Information Request Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Item Information Request Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line in an Item Information Request asking a trading partner for
-    item information.</ns1:Definition> <ns1:ObjectClass>Item Information
-    Request Line</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line in an Item Information Request asking a trading partner for item
+    information.</ns1:Definition> <ns1:ObjectClass>Item Information Request
+    Line</ns1:ObjectClass> </ns1:Component>.
 
     :ivar time_frequency_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -38170,16 +38007,15 @@ class ItemInformationRequestLineType(BaseModel):
 
 
 class PromotionalSpecificationType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Promotional Specification.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a promotional event as a set of item locations that share a
-    set of promotional tactics.</ns1:Definition>
-    <ns1:ObjectClass>Promotional Specification</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    promotional event as a set of item locations that share a set of
+    promotional tactics.</ns1:Definition> <ns1:ObjectClass>Promotional
+    Specification</ns1:ObjectClass> </ns1:Component>.
 
     :ivar specification_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -38251,14 +38087,14 @@ class PromotionalSpecificationType(BaseModel):
 
 
 class ReminderLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Reminder
-    Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Reminder Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line in a Reminder document.</ns1:Definition>
-    <ns1:ObjectClass>Reminder Line</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line in a Reminder document.</ns1:Definition> <ns1:ObjectClass>Reminder
+    Line</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -38439,7 +38275,6 @@ class ReminderLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     note: list[Note] = field(
@@ -38549,15 +38384,15 @@ class ReminderLineType(BaseModel):
 
 
 class RemittanceAdviceLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Remittance
-    Advice Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Remittance Advice Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line in a Remittance Advice.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line in a Remittance Advice.</ns1:Definition>
     <ns1:ObjectClass>Remittance Advice Line</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -38803,7 +38638,6 @@ class RemittanceAdviceLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     note: list[Note] = field(
@@ -38945,14 +38779,14 @@ class RemittanceAdviceLineType(BaseModel):
 
 
 class StatementLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Statement
-    Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Statement Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line in a Statement of account.</ns1:Definition>
-    <ns1:ObjectClass>Statement Line</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line in a Statement of account.</ns1:Definition>
+    <ns1:ObjectClass>Statement Line</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -39247,7 +39081,6 @@ class StatementLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     note: list[Note] = field(
@@ -39421,15 +39254,15 @@ class StatementLineType(BaseModel):
 
 
 class TelecommunicationsSupplyLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Telecommunications Supply Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class that
-    outlines the telecommunication supply in details</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class that outlines
+    the telecommunication supply in details</ns1:Definition>
     <ns1:ObjectClass>Telecommunications Supply Line</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -39546,7 +39379,6 @@ class TelecommunicationsSupplyLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     phone_number: PhoneNumber = field(
@@ -39554,7 +39386,6 @@ class TelecommunicationsSupplyLineType(BaseModel):
             "name": "PhoneNumber",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     description: list[Description] = field(
@@ -39735,13 +39566,14 @@ class TelecommunicationsSupplyLine(TelecommunicationsSupplyLineType):
 
 
 class PackageType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Package.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Package.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a package.</ns1:Definition>
-    <ns1:ObjectClass>Package</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    package.</ns1:Definition> <ns1:ObjectClass>Package</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -39990,7 +39822,7 @@ class PackageType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    contained_package: list["ContainedPackage"] = field(
+    contained_package: list[ContainedPackage] = field(
         default_factory=list,
         metadata={
             "name": "ContainedPackage",
@@ -39998,7 +39830,7 @@ class PackageType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    containing_transport_equipment: Optional["ContainingTransportEquipment"] = field(
+    containing_transport_equipment: ContainingTransportEquipment | None = field(
         default=None,
         metadata={
             "name": "ContainingTransportEquipment",
@@ -40057,15 +39889,14 @@ class PackageType(BaseModel):
 
 
 class PromotionalEventType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Promotional Event.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>Agree can be
-    renamed as PromotionalEvents</ns1:Definition>
-    <ns1:ObjectClass>Promotional Event</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>Agree can be renamed
+    as PromotionalEvents</ns1:Definition> <ns1:ObjectClass>Promotional
+    Event</ns1:ObjectClass> </ns1:Component>.
 
     :ivar promotional_event_type_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -40139,7 +39970,6 @@ class PromotionalEventType(BaseModel):
             "name": "PromotionalEventTypeCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     submission_date: SubmissionDate | None = field(
@@ -40178,17 +40008,18 @@ class PromotionalEventType(BaseModel):
 
 
 class ShipmentType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Shipment.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Shipment.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class defining
-    an identifiable collection of one or more goods items to be
-    transported between the seller party and the buyer party. This
-    information may be defined within a commercial contract. A shipment
-    can be transported in different consignments (e.g., split for
-    logistical purposes).</ns1:Definition>
-    <ns1:ObjectClass>Shipment</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class defining an
+    identifiable collection of one or more goods items to be transported
+    between the seller party and the buyer party. This information may be
+    defined within a commercial contract. A shipment can be transported in
+    different consignments (e.g., split for logistical
+    purposes).</ns1:Definition> <ns1:ObjectClass>Shipment</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -40647,7 +40478,6 @@ class ShipmentType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     shipping_priority_level_code: ShippingPriorityLevelCode | None = field(
@@ -40828,7 +40658,7 @@ class ShipmentType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    shipment_stage: list["ShipmentStage"] = field(
+    shipment_stage: list[ShipmentStage] = field(
         default_factory=list,
         metadata={
             "name": "ShipmentStage",
@@ -40844,7 +40674,7 @@ class ShipmentType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    transport_handling_unit: list["TransportHandlingUnit"] = field(
+    transport_handling_unit: list[TransportHandlingUnit] = field(
         default_factory=list,
         metadata={
             "name": "TransportHandlingUnit",
@@ -40903,15 +40733,15 @@ class ShipmentType(BaseModel):
 
 
 class TelecommunicationsSupplyType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Telecommunications Supply.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>A class describing
     the supply of a telecommunication service, e.g., providing telephone
     calls.</ns1:Definition> <ns1:ObjectClass>Telecommunications
-    Supply</ns1:ObjectClass> </ns1:Component>
-    "
+    Supply</ns1:ObjectClass> </ns1:Component>.
 
     :ivar telecommunications_supply_type: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -41021,7 +40851,6 @@ class TelecommunicationsSupplyType(BaseModel):
             "name": "PrivacyCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     description: list[Description] = field(
@@ -41151,15 +40980,15 @@ class TelecommunicationsSupply(TelecommunicationsSupplyType):
 
 
 class CertificateOfOriginApplicationType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Certificate Of Origin Application.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    an application for a Certificate of Origin (CoO).</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define an
+    application for a Certificate of Origin (CoO).</ns1:Definition>
     <ns1:ObjectClass>Certificate Of Origin Application</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar reference_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -41401,7 +41230,6 @@ class CertificateOfOriginApplicationType(BaseModel):
             "name": "ReferenceID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     certificate_type: UblCommonBasicComponents21CertificateType = field(
@@ -41409,7 +41237,6 @@ class CertificateOfOriginApplicationType(BaseModel):
             "name": "CertificateType",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     application_status_code: ApplicationStatusCode | None = field(
@@ -41425,7 +41252,6 @@ class CertificateOfOriginApplicationType(BaseModel):
             "name": "OriginalJobID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     previous_job_id: PreviousJobId | None = field(
@@ -41449,7 +41275,6 @@ class CertificateOfOriginApplicationType(BaseModel):
             "name": "Shipment",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     endorser_party: list[EndorserParty] = field(
@@ -41466,7 +41291,6 @@ class CertificateOfOriginApplicationType(BaseModel):
             "name": "PreparationParty",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     issuer_party: IssuerParty = field(
@@ -41474,7 +41298,6 @@ class CertificateOfOriginApplicationType(BaseModel):
             "name": "IssuerParty",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     exporter_party: ExporterParty | None = field(
@@ -41498,7 +41321,6 @@ class CertificateOfOriginApplicationType(BaseModel):
             "name": "IssuingCountry",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     document_distribution: list[DocumentDistribution] = field(
@@ -41528,14 +41350,14 @@ class CertificateOfOriginApplicationType(BaseModel):
 
 
 class ConsumptionType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Consumption.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe the consumption of a utility.</ns1:Definition>
-    <ns1:ObjectClass>Consumption</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    the consumption of a utility.</ns1:Definition>
+    <ns1:ObjectClass>Consumption</ns1:ObjectClass> </ns1:Component>.
 
     :ivar utility_statement_type_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -41687,21 +41509,20 @@ class ConsumptionType(BaseModel):
             "name": "LegalMonetaryTotal",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
 
 
 class ItemLocationQuantityType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Item
-    Location Quantity.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Item Location Quantity.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>A class for
-    information about pricing structure, lead time, and location
-    associated with an item.</ns1:Definition> <ns1:ObjectClass>Item
-    Location Quantity</ns1:ObjectClass> </ns1:Component>
-    "
+    information about pricing structure, lead time, and location associated
+    with an item.</ns1:Definition> <ns1:ObjectClass>Item Location
+    Quantity</ns1:ObjectClass> </ns1:Component>.
 
     :ivar lead_time_measure: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -41965,14 +41786,14 @@ class ItemLocationQuantityType(BaseModel):
 
 
 class OrderedShipmentType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Ordered
-    Shipment.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Ordered Shipment.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe an ordered shipment.</ns1:Definition>
-    <ns1:ObjectClass>Ordered Shipment</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    an ordered shipment.</ns1:Definition> <ns1:ObjectClass>Ordered
+    Shipment</ns1:ObjectClass> </ns1:Component>.
 
     :ivar shipment: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -42005,7 +41826,6 @@ class OrderedShipmentType(BaseModel):
             "name": "Shipment",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     package: list[Package] = field(
@@ -42019,15 +41839,15 @@ class OrderedShipmentType(BaseModel):
 
 
 class TransportEventType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Transport
-    Event.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Transport Event.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a significant occurrence or happening related to the
-    transportation of goods.</ns1:Definition> <ns1:ObjectClass>Transport
-    Event</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    significant occurrence or happening related to the transportation of
+    goods.</ns1:Definition> <ns1:ObjectClass>Transport
+    Event</ns1:ObjectClass> </ns1:Component>.
 
     :ivar identification_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -42671,15 +42491,14 @@ class WarehousingTransportEvent(TransportEventType):
 
 
 class CatalogueLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Catalogue
-    Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Catalogue Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line in a Catalogue describing a purchasable
-    item.</ns1:Definition> <ns1:ObjectClass>Catalogue
-    Line</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line in a Catalogue describing a purchasable item.</ns1:Definition>
+    <ns1:ObjectClass>Catalogue Line</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -43120,7 +42939,6 @@ class CatalogueLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     action_code: ActionCode | None = field(
@@ -43336,7 +43154,6 @@ class CatalogueLineType(BaseModel):
             "name": "Item",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     keyword_item_property: list[KeywordItemProperty] = field(
@@ -43366,15 +43183,15 @@ class CatalogueLineType(BaseModel):
 
 
 class CataloguePricingUpdateLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Catalogue
-    Pricing Update Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Catalogue Pricing Update Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line describing a pricing update to a catalogue
-    line.</ns1:Definition> <ns1:ObjectClass>Catalogue Pricing Update
-    Line</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line describing a pricing update to a catalogue line.</ns1:Definition>
+    <ns1:ObjectClass>Catalogue Pricing Update Line</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -43444,7 +43261,6 @@ class CataloguePricingUpdateLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     contractor_customer_party: ContractorCustomerParty | None = field(
@@ -43474,15 +43290,15 @@ class CataloguePricingUpdateLineType(BaseModel):
 
 
 class CatalogueRequestLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Catalogue
-    Request Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Catalogue Request Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line describing a request for a catalogue line.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line describing a request for a catalogue line.</ns1:Definition>
     <ns1:ObjectClass>Catalogue Request Line</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -43573,7 +43389,6 @@ class CatalogueRequestLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     contract_subdivision: ContractSubdivision | None = field(
@@ -43613,21 +43428,19 @@ class CatalogueRequestLineType(BaseModel):
             "name": "Item",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
 
 
 class ItemManagementProfileType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Item
-    Management Profile.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Item Management Profile.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a management profile for an item.</ns1:Definition>
-    <ns1:ObjectClass>Item Management Profile</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    management profile for an item.</ns1:Definition> <ns1:ObjectClass>Item
+    Management Profile</ns1:ObjectClass> </ns1:Component>.
 
     :ivar frozen_period_days_numeric: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -43823,7 +43636,6 @@ class ItemManagementProfileType(BaseModel):
             "name": "EffectivePeriod",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     item: Item = field(
@@ -43831,7 +43643,6 @@ class ItemManagementProfileType(BaseModel):
             "name": "Item",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     item_location_quantity: ItemLocationQuantity | None = field(
@@ -43845,16 +43656,16 @@ class ItemManagementProfileType(BaseModel):
 
 
 class PricingReferenceType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Pricing
-    Reference.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Pricing Reference.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>A reference to the
-    basis for pricing. This may be based on a catalogue or a quoted
-    amount from a price list and include some alternative pricing
+    basis for pricing. This may be based on a catalogue or a quoted amount
+    from a price list and include some alternative pricing
     conditions.</ns1:Definition> <ns1:ObjectClass>Pricing
-    Reference</ns1:ObjectClass> </ns1:Component>
-    "
+    Reference</ns1:ObjectClass> </ns1:Component>.
 
     :ivar original_item_location_quantity: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -43911,16 +43722,16 @@ class PricingReferenceType(BaseModel):
 
 
 class RequestForTenderLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Request
-    For Tender Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Request For Tender Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line in a Request for Tender describing an item of goods or a
-    service solicited in the Request for Tender.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line in a Request for Tender describing an item of goods or a service
+    solicited in the Request for Tender.</ns1:Definition>
     <ns1:ObjectClass>Request For Tender Line</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -44246,10 +44057,9 @@ class RequestForTenderLineType(BaseModel):
             "name": "Item",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
-    sub_request_for_tender_line: list["SubRequestForTenderLine"] = field(
+    sub_request_for_tender_line: list[SubRequestForTenderLine] = field(
         default_factory=list,
         metadata={
             "name": "SubRequestForTenderLine",
@@ -44260,15 +44070,14 @@ class RequestForTenderLineType(BaseModel):
 
 
 class ShipmentStageType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Shipment
-    Stage.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Shipment Stage.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe one stage of movement in a transport of
-    goods.</ns1:Definition> <ns1:ObjectClass>Shipment
-    Stage</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    one stage of movement in a transport of goods.</ns1:Definition>
+    <ns1:ObjectClass>Shipment Stage</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -45625,15 +45434,15 @@ class ShipmentStageType(BaseModel):
 
 
 class SupplierConsumptionType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Supplier
-    Consumption.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Supplier Consumption.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>The consumption in
-    case the consumption is for one and only one
-    supplier.</ns1:Definition> <ns1:ObjectClass>Supplier
-    Consumption</ns1:ObjectClass> </ns1:Component>
-    "
+    case the consumption is for one and only one supplier.</ns1:Definition>
+    <ns1:ObjectClass>Supplier Consumption</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar description: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -45747,7 +45556,6 @@ class SupplierConsumptionType(BaseModel):
             "name": "Consumption",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     contract: Contract | None = field(
@@ -45770,14 +45578,14 @@ class SupplierConsumptionType(BaseModel):
 
 
 class TenderLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Tender
-    Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Tender Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line in a Tender.</ns1:Definition> <ns1:ObjectClass>Tender
-    Line</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line in a Tender.</ns1:Definition> <ns1:ObjectClass>Tender
+    Line</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -46204,7 +46012,7 @@ class TenderLineType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    sub_tender_line: list["SubTenderLine"] = field(
+    sub_tender_line: list[SubTenderLine] = field(
         default_factory=list,
         metadata={
             "name": "SubTenderLine",
@@ -46231,17 +46039,17 @@ class TenderLineType(BaseModel):
 
 
 class TransportEquipmentType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Transport
-    Equipment.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Transport Equipment.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a piece of equipment used to transport
-    goods.</ns1:Definition> <ns1:ObjectClass>Transport
-    Equipment</ns1:ObjectClass> <ns1:AlternativeBusinessTerms>Shipping
-    Container, Sea Container, Rail Wagon, Pallet, Trailer, Unit Load
-    Device, ULD</ns1:AlternativeBusinessTerms> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    piece of equipment used to transport goods.</ns1:Definition>
+    <ns1:ObjectClass>Transport Equipment</ns1:ObjectClass>
+    <ns1:AlternativeBusinessTerms>Shipping Container, Sea Container, Rail
+    Wagon, Pallet, Trailer, Unit Load Device,
+    ULD</ns1:AlternativeBusinessTerms> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -47487,7 +47295,7 @@ class TransportEquipmentType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    packaged_transport_handling_unit: list["PackagedTransportHandlingUnit"] = field(
+    packaged_transport_handling_unit: list[PackagedTransportHandlingUnit] = field(
         default_factory=list,
         metadata={
             "name": "PackagedTransportHandlingUnit",
@@ -47511,7 +47319,7 @@ class TransportEquipmentType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    attached_transport_equipment: list["AttachedTransportEquipment"] = field(
+    attached_transport_equipment: list[AttachedTransportEquipment] = field(
         default_factory=list,
         metadata={
             "name": "AttachedTransportEquipment",
@@ -47551,7 +47359,7 @@ class TransportEquipmentType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    contained_in_transport_equipment: list["ContainedInTransportEquipment"] = field(
+    contained_in_transport_equipment: list[ContainedInTransportEquipment] = field(
         default_factory=list,
         metadata={
             "name": "ContainedInTransportEquipment",
@@ -47578,15 +47386,14 @@ class TransportEquipmentType(BaseModel):
 
 
 class TransportScheduleType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Transport
-    Schedule.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Transport Schedule.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>Describes the
-    location and schedule relating to a transport
-    means.</ns1:Definition> <ns1:ObjectClass>Transport
-    Schedule</ns1:ObjectClass> </ns1:Component>
-    "
+    location and schedule relating to a transport means.</ns1:Definition>
+    <ns1:ObjectClass>Transport Schedule</ns1:ObjectClass> </ns1:Component>.
 
     :ivar sequence_numeric: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -47759,7 +47566,6 @@ class TransportScheduleType(BaseModel):
             "name": "SequenceNumeric",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     reference_date: ReferenceDate | None = field(
@@ -47799,7 +47605,6 @@ class TransportScheduleType(BaseModel):
             "name": "StatusLocation",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     actual_arrival_transport_event: ActualArrivalTransportEvent | None = field(
@@ -48053,14 +47858,14 @@ class UnsupportedTransportEquipment(TransportEquipmentType):
 
 
 class CreditNoteLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Credit
-    Note Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Credit Note Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line in a Credit Note or Self Billed Credit Note.</ns1:Definition>
-    <ns1:ObjectClass>Credit Note Line</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line in a Credit Note or Self Billed Credit Note.</ns1:Definition>
+    <ns1:ObjectClass>Credit Note Line</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -48425,7 +48230,6 @@ class CreditNoteLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     uuid: Uuid | None = field(
@@ -48628,7 +48432,7 @@ class CreditNoteLineType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    sub_credit_note_line: list["SubCreditNoteLine"] = field(
+    sub_credit_note_line: list[SubCreditNoteLine] = field(
         default_factory=list,
         metadata={
             "name": "SubCreditNoteLine",
@@ -48647,14 +48451,14 @@ class CreditNoteLineType(BaseModel):
 
 
 class DebitNoteLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Debit Note
-    Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Debit Note Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line in a Debit Note.</ns1:Definition> <ns1:ObjectClass>Debit Note
-    Line</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line in a Debit Note.</ns1:Definition> <ns1:ObjectClass>Debit Note
+    Line</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -48924,7 +48728,6 @@ class DebitNoteLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     uuid: Uuid | None = field(
@@ -48956,7 +48759,6 @@ class DebitNoteLineType(BaseModel):
             "name": "LineExtensionAmount",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     tax_point_date: TaxPointDate | None = field(
@@ -49079,7 +48881,7 @@ class DebitNoteLineType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    sub_debit_note_line: list["SubDebitNoteLine"] = field(
+    sub_debit_note_line: list[SubDebitNoteLine] = field(
         default_factory=list,
         metadata={
             "name": "SubDebitNoteLine",
@@ -49090,15 +48892,15 @@ class DebitNoteLineType(BaseModel):
 
 
 class GoodsItemContainerType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Goods Item
-    Container.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Goods Item Container.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class defining
-    how goods items are split across transport
-    equipment.</ns1:Definition> <ns1:ObjectClass>Goods Item
-    Container</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class defining how
+    goods items are split across transport equipment.</ns1:Definition>
+    <ns1:ObjectClass>Goods Item Container</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -49147,7 +48949,6 @@ class GoodsItemContainerType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     quantity: Quantity | None = field(
@@ -49169,14 +48970,14 @@ class GoodsItemContainerType(BaseModel):
 
 
 class InvoiceLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Invoice
-    Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Invoice Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line in an Invoice.</ns1:Definition> <ns1:ObjectClass>Invoice
-    Line</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line in an Invoice.</ns1:Definition> <ns1:ObjectClass>Invoice
+    Line</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -49538,7 +49339,6 @@ class InvoiceLineType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     uuid: Uuid | None = field(
@@ -49570,7 +49370,6 @@ class InvoiceLineType(BaseModel):
             "name": "LineExtensionAmount",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     tax_point_date: TaxPointDate | None = field(
@@ -49722,7 +49521,6 @@ class InvoiceLineType(BaseModel):
             "name": "Item",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     price: Price | None = field(
@@ -49741,7 +49539,7 @@ class InvoiceLineType(BaseModel):
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    sub_invoice_line: list["SubInvoiceLine"] = field(
+    sub_invoice_line: list[SubInvoiceLine] = field(
         default_factory=list,
         metadata={
             "name": "SubInvoiceLine",
@@ -49760,13 +49558,14 @@ class InvoiceLineType(BaseModel):
 
 
 class LineItemType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Line Item.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Line Item.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a line item.</ns1:Definition> <ns1:ObjectClass>Line
-    Item</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    line item.</ns1:Definition> <ns1:ObjectClass>Line
+    Item</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -50175,7 +49974,6 @@ class LineItemType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     sales_order_id: SalesOrderId | None = field(
@@ -50375,10 +50173,9 @@ class LineItemType(BaseModel):
             "name": "Item",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
-    sub_line_item: list["SubLineItem"] = field(
+    sub_line_item: list[SubLineItem] = field(
         default_factory=list,
         metadata={
             "name": "SubLineItem",
@@ -50429,15 +50226,15 @@ class LineItemType(BaseModel):
 
 
 class ProcurementProjectType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Procurement Project.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a project to procure goods, works, or
-    services.</ns1:Definition> <ns1:ObjectClass>Procurement
-    Project</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    project to procure goods, works, or services.</ns1:Definition>
+    <ns1:ObjectClass>Procurement Project</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -50828,18 +50625,18 @@ class ProcurementProjectType(BaseModel):
 
 
 class SubscriberConsumptionType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Subscriber
-    Consumption.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Subscriber Consumption.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>The consumption
-    for a specific party for given consumption point provided by a
-    numbers of suppliers. An enterprise can have one utility statement
-    for several parties (e.g. a ministry of defence receiving a
-    telephone bill). In this way each subscriber consumption represent a
-    sub utility statement.</ns1:Definition> <ns1:ObjectClass>Subscriber
-    Consumption</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>The consumption for a
+    specific party for given consumption point provided by a numbers of
+    suppliers. An enterprise can have one utility statement for several
+    parties (e.g. a ministry of defence receiving a telephone bill). In
+    this way each subscriber consumption represent a sub utility
+    statement.</ns1:Definition> <ns1:ObjectClass>Subscriber
+    Consumption</ns1:ObjectClass> </ns1:Component>.
 
     :ivar consumption_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -51008,7 +50805,6 @@ class SubscriberConsumptionType(BaseModel):
             "name": "UtilityConsumptionPoint",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     on_account_payment: list[OnAccountPayment] = field(
@@ -51038,17 +50834,17 @@ class SubscriberConsumptionType(BaseModel):
 
 
 class TransportHandlingUnitType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Transport
-    Handling Unit.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Transport Handling Unit.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a uniquely identifiable unit consisting of one or more
-    packages, goods items, or pieces of transport
-    equipment.</ns1:Definition> <ns1:ObjectClass>Transport Handling
-    Unit</ns1:ObjectClass> <ns1:AlternativeBusinessTerms>Logistics Unit,
-    Handling Unit, THU</ns1:AlternativeBusinessTerms> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    uniquely identifiable unit consisting of one or more packages, goods
+    items, or pieces of transport equipment.</ns1:Definition>
+    <ns1:ObjectClass>Transport Handling Unit</ns1:ObjectClass>
+    <ns1:AlternativeBusinessTerms>Logistics Unit, Handling Unit,
+    THU</ns1:AlternativeBusinessTerms> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -51635,15 +51431,15 @@ class TransportHandlingUnitType(BaseModel):
 
 
 class TransportationServiceType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Transportation Service.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a transportation service.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    transportation service.</ns1:Definition>
     <ns1:ObjectClass>Transportation Service</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar transport_service_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -51977,7 +51773,6 @@ class TransportationServiceType(BaseModel):
             "name": "TransportServiceCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     tariff_class_code: TariffClassCode | None = field(
@@ -52361,15 +52156,15 @@ class TransportationService(TransportationServiceType):
 
 
 class OrderLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Order
-    Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Order Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line in an order document (e.g., Order, Order Change, or Order
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line in an order document (e.g., Order, Order Change, or Order
     Response) describing an item being ordered.</ns1:Definition>
-    <ns1:ObjectClass>Order Line</ns1:ObjectClass> </ns1:Component>
-    "
+    <ns1:ObjectClass>Order Line</ns1:ObjectClass> </ns1:Component>.
 
     :ivar substitution_status_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -52532,7 +52327,6 @@ class OrderLineType(BaseModel):
             "name": "LineItem",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     seller_proposed_substitute_line_item: list[SellerProposedSubstituteLineItem] = (
@@ -52596,17 +52390,17 @@ class OrderLineType(BaseModel):
 
 
 class ProcurementProjectLotType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Procurement Project Lot.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe one of the parts of a procurement project that is being
-    subdivided to allow the contracting party to award different lots to
-    different economic operators under different
-    contracts.</ns1:Definition> <ns1:ObjectClass>Procurement Project
-    Lot</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    one of the parts of a procurement project that is being subdivided to
+    allow the contracting party to award different lots to different
+    economic operators under different contracts.</ns1:Definition>
+    <ns1:ObjectClass>Procurement Project Lot</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -52653,10 +52447,9 @@ class ProcurementProjectLotType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
-    tendering_terms: Optional["TenderingTerms"] = field(
+    tendering_terms: TenderingTerms | None = field(
         default=None,
         metadata={
             "name": "TenderingTerms",
@@ -52675,14 +52468,14 @@ class ProcurementProjectLotType(BaseModel):
 
 
 class QuotationLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Quotation
-    Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Quotation Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line in a Quotation.</ns1:Definition> <ns1:ObjectClass>Quotation
-    Line</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line in a Quotation.</ns1:Definition> <ns1:ObjectClass>Quotation
+    Line</ns1:ObjectClass> </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -52886,7 +52679,6 @@ class QuotationLineType(BaseModel):
             "name": "LineItem",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     seller_proposed_substitute_line_item: list[SellerProposedSubstituteLineItem] = (
@@ -52918,15 +52710,15 @@ class QuotationLineType(BaseModel):
 
 
 class RequestForQuotationLineType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Request
-    For Quotation Line.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Request For Quotation Line.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define
-    a line in a Request for Quotation.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to define a
+    line in a Request for Quotation.</ns1:Definition>
     <ns1:ObjectClass>Request For Quotation Line</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -53090,21 +52882,20 @@ class RequestForQuotationLineType(BaseModel):
             "name": "LineItem",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
 
 
 class TransportationSegmentType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Transportation Segment.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe one segment or leg in a transportation
-    service.</ns1:Definition> <ns1:ObjectClass>Transportation
-    Segment</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    one segment or leg in a transportation service.</ns1:Definition>
+    <ns1:ObjectClass>Transportation Segment</ns1:ObjectClass>
+    </ns1:Component>.
 
     :ivar sequence_numeric: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -53199,7 +52990,6 @@ class TransportationSegmentType(BaseModel):
             "name": "SequenceNumeric",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     transport_execution_plan_reference_id: TransportExecutionPlanReferenceId | None = (
@@ -53217,7 +53007,6 @@ class TransportationSegmentType(BaseModel):
             "name": "TransportationService",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     transport_service_provider_party: TransportServiceProviderParty = field(
@@ -53225,7 +53014,6 @@ class TransportationSegmentType(BaseModel):
             "name": "TransportServiceProviderParty",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     referenced_consignment: ReferencedConsignment | None = field(
@@ -53301,15 +53089,15 @@ class TransportationSegment(TransportationSegmentType):
 
 
 class QualificationResolutionType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
     <ns1:ComponentType>ABIE</ns1:ComponentType>
     <ns1:DictionaryEntryName>Qualification Resolution.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe the acceptance or rejection of an economic operator in a
-    tendering process.</ns1:Definition> <ns1:ObjectClass>Qualification
-    Resolution</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    the acceptance or rejection of an economic operator in a tendering
+    process.</ns1:Definition> <ns1:ObjectClass>Qualification
+    Resolution</ns1:ObjectClass> </ns1:Component>.
 
     :ivar admission_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -53392,7 +53180,6 @@ class QualificationResolutionType(BaseModel):
             "name": "AdmissionCode",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     exclusion_reason: list[ExclusionReason] = field(
@@ -53416,7 +53203,6 @@ class QualificationResolutionType(BaseModel):
             "name": "ResolutionDate",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     resolution_time: ResolutionTime | None = field(
@@ -53438,15 +53224,14 @@ class QualificationResolutionType(BaseModel):
 
 
 class TenderPreparationType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Tender
-    Preparation.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Tender Preparation.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe directions for preparing a tender.</ns1:Definition>
-    <ns1:ObjectClass>Tender Preparation</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    directions for preparing a tender.</ns1:Definition>
+    <ns1:ObjectClass>Tender Preparation</ns1:ObjectClass> </ns1:Component>.
 
     :ivar tender_envelope_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -53535,7 +53320,6 @@ class TenderPreparationType(BaseModel):
             "name": "TenderEnvelopeID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     tender_envelope_type_code: TenderEnvelopeTypeCode | None = field(
@@ -53581,14 +53365,14 @@ class TenderPreparationType(BaseModel):
 
 
 class TenderedProjectType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Tendered
-    Project.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Tendered Project.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe a tendered project or project lot.</ns1:Definition>
-    <ns1:ObjectClass>Tendered Project</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe a
+    tendered project or project lot.</ns1:Definition>
+    <ns1:ObjectClass>Tendered Project</ns1:ObjectClass> </ns1:Component>.
 
     :ivar variant_id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -53825,15 +53609,15 @@ class TenderedProjectType(BaseModel):
 
 
 class TendererPartyQualificationType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Tenderer
-    Party Qualification.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Tenderer Party Qualification.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe the qualifications of a tenderer party.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    the qualifications of a tenderer party.</ns1:Definition>
     <ns1:ObjectClass>Tenderer Party Qualification</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar interested_procurement_project_lot: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -53896,7 +53680,6 @@ class TendererPartyQualificationType(BaseModel):
             "name": "MainQualifyingParty",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     additional_qualifying_party: list[AdditionalQualifyingParty] = field(
@@ -53955,15 +53738,14 @@ class TendererPartyQualification(TendererPartyQualificationType):
 
 
 class TenderResultType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Tender
-    Result.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Tender Result.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe the awarding of a tender in a tendering
-    process.</ns1:Definition> <ns1:ObjectClass>Tender
-    Result</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    the awarding of a tender in a tendering process.</ns1:Definition>
+    <ns1:ObjectClass>Tender Result</ns1:ObjectClass> </ns1:Component>.
 
     :ivar tender_result_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -54193,7 +53975,6 @@ class TenderResultType(BaseModel):
             "name": "AwardDate",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     award_time: AwardTime | None = field(
@@ -54297,14 +54078,14 @@ class TenderResultType(BaseModel):
 
 
 class TenderingTermsType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Tendering
-    Terms.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Tendering Terms.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to
-    describe tendering terms for a tendering process.</ns1:Definition>
-    <ns1:ObjectClass>Tendering Terms</ns1:ObjectClass> </ns1:Component>
-    "
+    Details</ns1:DictionaryEntryName> <ns1:Definition>A class to describe
+    tendering terms for a tendering process.</ns1:Definition>
+    <ns1:ObjectClass>Tendering Terms</ns1:ObjectClass> </ns1:Component>.
 
     :ivar awarding_method_type_code: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
@@ -55289,3 +55070,239 @@ class TenderingTerms(TenderingTermsType):
         )
 
     model_config = ConfigDict(defer_build=True)
+
+
+AwardingCriterionType.model_rebuild()
+AwardingCriterionResponseType.model_rebuild()
+ClassificationCategoryType.model_rebuild()
+ConsignmentType.model_rebuild()
+ContractType.model_rebuild()
+CreditNoteLineType.model_rebuild()
+DebitNoteLineType.model_rebuild()
+DeliveryType.model_rebuild()
+DespatchLineType.model_rebuild()
+DocumentReferenceType.model_rebuild()
+GoodsItemType.model_rebuild()
+InvoiceLineType.model_rebuild()
+LineItemType.model_rebuild()
+LocationType.model_rebuild()
+PackageType.model_rebuild()
+PartyType.model_rebuild()
+PriceListType.model_rebuild()
+ProcurementProjectLotType.model_rebuild()
+ReceiptLineType.model_rebuild()
+RequestForTenderLineType.model_rebuild()
+ShipmentType.model_rebuild()
+TenderLineType.model_rebuild()
+TransportEquipmentType.model_rebuild()
+ActivityFinalLocation.model_rebuild()
+ActivityOriginLocation.model_rebuild()
+ActualPackage.model_rebuild()
+AdditionalDocumentReference.model_rebuild()
+AdditionalInformationParty.model_rebuild()
+AgentParty.model_rebuild()
+AlternativeDeliveryLocation.model_rebuild()
+AlternativeLineItem.model_rebuild()
+AppealInformationParty.model_rebuild()
+AppealReceiverParty.model_rebuild()
+AtLocation.model_rebuild()
+AttachedTransportEquipment.model_rebuild()
+AwardingCriterion.model_rebuild()
+AwardingCriterionResponse.model_rebuild()
+BeneficiaryParty.model_rebuild()
+BillOfLadingHolderParty.model_rebuild()
+BillToParty.model_rebuild()
+BuyerProposedSubstituteLineItem.model_rebuild()
+CallForTendersDocumentReference.model_rebuild()
+CarrierParty.model_rebuild()
+CatalogueDocumentReference.model_rebuild()
+CategorizesClassificationCategory.model_rebuild()
+ChildConsignment.model_rebuild()
+ClassificationCategory.model_rebuild()
+ConsigneeParty.model_rebuild()
+Consignment.model_rebuild()
+ConsignorParty.model_rebuild()
+ConsolidatedShipment.model_rebuild()
+ContactParty.model_rebuild()
+ContainedGoodsItem.model_rebuild()
+ContainedInTransportEquipment.model_rebuild()
+ContainedPackage.model_rebuild()
+ContainingPackage.model_rebuild()
+ContainingTransportEquipment.model_rebuild()
+Contract.model_rebuild()
+ContractDocumentReference.model_rebuild()
+ContractResponsibleParty.model_rebuild()
+ContractualDelivery.model_rebuild()
+ContractualDocumentReference.model_rebuild()
+CreditNoteDocumentReference.model_rebuild()
+CreditNoteLine.model_rebuild()
+CustomsAgentParty.model_rebuild()
+DebitNoteDocumentReference.model_rebuild()
+DebitNoteLine.model_rebuild()
+Delivery.model_rebuild()
+DeliveryLocation.model_rebuild()
+DeliveryParty.model_rebuild()
+DespatchDocumentReference.model_rebuild()
+DespatchLine.model_rebuild()
+DespatchLocation.model_rebuild()
+DespatchParty.model_rebuild()
+DocumentProviderParty.model_rebuild()
+DocumentReference.model_rebuild()
+EmploymentLegislationDocumentReference.model_rebuild()
+EnvironmentalLegislationDocumentReference.model_rebuild()
+EvidenceDocumentReference.model_rebuild()
+EvidenceIssuingParty.model_rebuild()
+ExporterParty.model_rebuild()
+FinalDeliveryParty.model_rebuild()
+FinancingParty.model_rebuild()
+FirstArrivalPortLocation.model_rebuild()
+FiscalLegislationDocumentReference.model_rebuild()
+ForeignExchangeContract.model_rebuild()
+FreightChargeLocation.model_rebuild()
+FreightForwarderParty.model_rebuild()
+FromLocation.model_rebuild()
+GoodsItem.model_rebuild()
+GuaranteeDocumentReference.model_rebuild()
+GuarantorParty.model_rebuild()
+GuidanceDocumentReference.model_rebuild()
+HandlingUnitDespatchLine.model_rebuild()
+HazardousItemNotificationParty.model_rebuild()
+HeadOfficeParty.model_rebuild()
+IdentityDocumentReference.model_rebuild()
+ImporterParty.model_rebuild()
+InformationContentProviderParty.model_rebuild()
+InsuranceParty.model_rebuild()
+InterestedParty.model_rebuild()
+InterestedProcurementProjectLot.model_rebuild()
+InventoryLocation.model_rebuild()
+InventoryReportingParty.model_rebuild()
+InvoiceDocumentReference.model_rebuild()
+InvoiceLine.model_rebuild()
+IssuerParty.model_rebuild()
+ItemSpecificationDocumentReference.model_rebuild()
+LastExitPortLocation.model_rebuild()
+LegalDocumentReference.model_rebuild()
+LineItem.model_rebuild()
+LoadingLocation.model_rebuild()
+LoadingPortLocation.model_rebuild()
+LoadingProofParty.model_rebuild()
+Location.model_rebuild()
+LogisticsOperatorParty.model_rebuild()
+MandateDocumentReference.model_rebuild()
+ManufacturerParty.model_rebuild()
+MeasurementFromLocation.model_rebuild()
+MeasurementToLocation.model_rebuild()
+MediationParty.model_rebuild()
+MinutesDocumentReference.model_rebuild()
+MortgageHolderParty.model_rebuild()
+NotaryParty.model_rebuild()
+NoticeDocumentReference.model_rebuild()
+NotificationLocation.model_rebuild()
+NotifyParty.model_rebuild()
+OccurenceLocation.model_rebuild()
+OperatingParty.model_rebuild()
+OrderDocumentReference.model_rebuild()
+OriginalDespatchParty.model_rebuild()
+OriginalDocumentReference.model_rebuild()
+OriginatorDocumentReference.model_rebuild()
+OriginatorParty.model_rebuild()
+OwnerParty.model_rebuild()
+Package.model_rebuild()
+ParentDocumentReference.model_rebuild()
+ParticipatingLocationsLocation.model_rebuild()
+Party.model_rebuild()
+PayeeParty.model_rebuild()
+PayerParty.model_rebuild()
+PerformingCarrierParty.model_rebuild()
+PhysicalLocation.model_rebuild()
+PickupLocation.model_rebuild()
+PickupParty.model_rebuild()
+PreSelectedParty.model_rebuild()
+PreparationParty.model_rebuild()
+PreviousDocumentReference.model_rebuild()
+PreviousPriceList.model_rebuild()
+PriceList.model_rebuild()
+ProcurementLegislationDocumentReference.model_rebuild()
+ProcurementProjectLot.model_rebuild()
+ProviderParty.model_rebuild()
+QuotationDocumentReference.model_rebuild()
+RealizedLocation.model_rebuild()
+ReceiptDocumentReference.model_rebuild()
+ReceiptLine.model_rebuild()
+ReceivedHandlingUnitReceiptLine.model_rebuild()
+ReceiverParty.model_rebuild()
+RecipientParty.model_rebuild()
+ReferencedConsignment.model_rebuild()
+ReferencedContract.model_rebuild()
+ReferencedGoodsItem.model_rebuild()
+ReferencedPackage.model_rebuild()
+ReferencedShipment.model_rebuild()
+ReferencedTransportEquipment.model_rebuild()
+RegistryCertificateDocumentReference.model_rebuild()
+RegistryPortLocation.model_rebuild()
+ReminderDocumentReference.model_rebuild()
+ReplacedNoticeDocumentReference.model_rebuild()
+ReportedShipment.model_rebuild()
+RequestForQuotationDocumentReference.model_rebuild()
+RequestForTenderLine.model_rebuild()
+RequestedDocumentReference.model_rebuild()
+RequestedStatusLocation.model_rebuild()
+ResolutionDocumentReference.model_rebuild()
+ResponsibleTransportServiceProviderParty.model_rebuild()
+SelfBilledCreditNoteDocumentReference.model_rebuild()
+SelfBilledInvoiceDocumentReference.model_rebuild()
+SellerProposedSubstituteLineItem.model_rebuild()
+SellerSubstitutedLineItem.model_rebuild()
+SenderParty.model_rebuild()
+Shipment.model_rebuild()
+ShipmentDocumentReference.model_rebuild()
+SignatoryParty.model_rebuild()
+SourceIssuerParty.model_rebuild()
+StatementDocumentReference.model_rebuild()
+StatusLocation.model_rebuild()
+StorageLocation.model_rebuild()
+SubCreditNoteLine.model_rebuild()
+SubDebitNoteLine.model_rebuild()
+SubInvoiceLine.model_rebuild()
+SubLineItem.model_rebuild()
+SubRequestForTenderLine.model_rebuild()
+SubTenderLine.model_rebuild()
+SubcontractorParty.model_rebuild()
+SubordinateAwardingCriterion.model_rebuild()
+SubordinateAwardingCriterionResponse.model_rebuild()
+SubscriberParty.model_rebuild()
+SubsidiaryLocation.model_rebuild()
+SubstituteCarrierParty.model_rebuild()
+SupportedTransportEquipment.model_rebuild()
+SupportingDocumentReference.model_rebuild()
+TaxRepresentativeParty.model_rebuild()
+TechnicalDocumentReference.model_rebuild()
+TemplateDocumentReference.model_rebuild()
+TenderDocumentReference.model_rebuild()
+TenderEvaluationParty.model_rebuild()
+TenderLine.model_rebuild()
+TenderRecipientParty.model_rebuild()
+TendererParty.model_rebuild()
+TendererQualificationDocumentReference.model_rebuild()
+TerminalOperatorParty.model_rebuild()
+ToLocation.model_rebuild()
+TransportAdvisorParty.model_rebuild()
+TransportContract.model_rebuild()
+TransportEquipment.model_rebuild()
+TransportExecutionPlanDocumentReference.model_rebuild()
+TransportExecutionPlanRequestDocumentReference.model_rebuild()
+TransportProgressStatusRequestDocumentReference.model_rebuild()
+TransportServiceDescriptionDocumentReference.model_rebuild()
+TransportServiceDescriptionRequestDocumentReference.model_rebuild()
+TransportServiceProviderParty.model_rebuild()
+TransportUserParty.model_rebuild()
+TransportationStatusRequestDocumentReference.model_rebuild()
+TransshipPortLocation.model_rebuild()
+UnloadingLocation.model_rebuild()
+UnloadingPortLocation.model_rebuild()
+UnsupportedTransportEquipment.model_rebuild()
+UtilityCustomerParty.model_rebuild()
+UtilitySupplierParty.model_rebuild()
+WarrantyParty.model_rebuild()
+WitnessParty.model_rebuild()
+WorkOrderDocumentReference.model_rebuild()

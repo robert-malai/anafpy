@@ -1,9 +1,12 @@
-from enum import Enum
+from __future__ import annotations
+
+from enum import StrEnum
 from typing import Any
 
-from pydantic import BaseModel, ConfigDict
+from pydantic import ConfigDict
 from xsdata.models.datatype import XmlDateTime
 from xsdata_pydantic.fields import field
+from xsdata_pydantic.models import BaseModel
 
 from .ubl_xmldsig_core_schema_2_1 import (
     CanonicalizationMethod,
@@ -46,7 +49,6 @@ class CrlidentifierType(BaseModel):
             "name": "Issuer",
             "type": "Element",
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-            "required": True,
         }
     )
     issue_time: XmlDateTime = field(
@@ -54,7 +56,6 @@ class CrlidentifierType(BaseModel):
             "name": "IssueTime",
             "type": "Element",
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-            "required": True,
         }
     )
     number: int | None = field(
@@ -94,7 +95,6 @@ class EncapsulatedPkidataType(BaseModel):
     model_config = ConfigDict(defer_build=True)
     value: bytes = field(
         metadata={
-            "required": True,
             "format": "base64",
         }
     )
@@ -120,7 +120,6 @@ class IncludeType(BaseModel):
         metadata={
             "name": "URI",
             "type": "Attribute",
-            "required": True,
         }
     )
     referenced_data: bool | None = field(
@@ -144,7 +143,7 @@ class IntegerListType(BaseModel):
     )
 
 
-class QualifierType(Enum):
+class QualifierType(StrEnum):
     OIDAS_URI = "OIDAsURI"
     OIDAS_URN = "OIDAsURN"
 
@@ -155,7 +154,6 @@ class QualifyingPropertiesReferenceType(BaseModel):
         metadata={
             "name": "URI",
             "type": "Attribute",
-            "required": True,
         }
     )
     id: str | None = field(
@@ -197,12 +195,7 @@ class Spuri(BaseModel):
         namespace = "http://uri.etsi.org/01903/v1.3.2#"
 
     model_config = ConfigDict(defer_build=True)
-    value: str = field(
-        default="",
-        metadata={
-            "required": True,
-        },
-    )
+    value: str = field()
 
 
 class SignatureProductionPlaceType(BaseModel):
@@ -246,11 +239,7 @@ class SigningTime(BaseModel):
         namespace = "http://uri.etsi.org/01903/v1.3.2#"
 
     model_config = ConfigDict(defer_build=True)
-    value: XmlDateTime = field(
-        metadata={
-            "required": True,
-        }
-    )
+    value: XmlDateTime = field()
 
 
 class AnyType(AnyType):
@@ -349,7 +338,6 @@ class CounterSignatureType(BaseModel):
             "name": "Signature",
             "type": "Element",
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "required": True,
         }
     )
 
@@ -361,7 +349,6 @@ class DigestAlgAndValueType(BaseModel):
             "name": "DigestMethod",
             "type": "Element",
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "required": True,
         }
     )
     digest_value: DigestValue = field(
@@ -369,7 +356,6 @@ class DigestAlgAndValueType(BaseModel):
             "name": "DigestValue",
             "type": "Element",
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "required": True,
         }
     )
 
@@ -384,12 +370,7 @@ class EncapsulatedPkidata(EncapsulatedPkidataType):
 
 class IdentifierType(BaseModel):
     model_config = ConfigDict(defer_build=True)
-    value: str = field(
-        default="",
-        metadata={
-            "required": True,
-        },
-    )
+    value: str = field()
     qualifier: QualifierType | None = field(
         default=None,
         metadata={
@@ -413,7 +394,6 @@ class NoticeReferenceType(BaseModel):
             "name": "Organization",
             "type": "Element",
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-            "required": True,
         }
     )
     notice_numbers: IntegerListType = field(
@@ -421,7 +401,6 @@ class NoticeReferenceType(BaseModel):
             "name": "NoticeNumbers",
             "type": "Element",
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-            "required": True,
         }
     )
 
@@ -436,7 +415,6 @@ class OcspidentifierType(BaseModel):
             "name": "ResponderID",
             "type": "Element",
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-            "required": True,
         }
     )
     produced_at: XmlDateTime = field(
@@ -444,7 +422,6 @@ class OcspidentifierType(BaseModel):
             "name": "ProducedAt",
             "type": "Element",
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-            "required": True,
         }
     )
     uri: str | None = field(
@@ -512,7 +489,6 @@ class ReferenceInfoType(BaseModel):
             "name": "DigestMethod",
             "type": "Element",
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "required": True,
         }
     )
     digest_value: DigestValue = field(
@@ -520,7 +496,6 @@ class ReferenceInfoType(BaseModel):
             "name": "DigestValue",
             "type": "Element",
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "required": True,
         }
     )
     id: str | None = field(
@@ -596,7 +571,6 @@ class CrlrefType(BaseModel):
             "name": "DigestAlgAndValue",
             "type": "Element",
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-            "required": True,
         }
     )
     crlidentifier: CrlidentifierType | None = field(
@@ -619,7 +593,6 @@ class CertIdtype(BaseModel):
             "name": "CertDigest",
             "type": "Element",
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-            "required": True,
         }
     )
     issuer_serial: X509IssuerSerialType = field(
@@ -627,7 +600,6 @@ class CertIdtype(BaseModel):
             "name": "IssuerSerial",
             "type": "Element",
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-            "required": True,
         }
     )
     uri: str | None = field(
@@ -663,7 +635,6 @@ class OcsprefType(BaseModel):
             "name": "OCSPIdentifier",
             "type": "Element",
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-            "required": True,
         }
     )
     digest_alg_and_value: DigestAlgAndValueType | None = field(
@@ -683,7 +654,6 @@ class ObjectIdentifierType(BaseModel):
             "name": "Identifier",
             "type": "Element",
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-            "required": True,
         }
     )
     description: str | None = field(
@@ -842,7 +812,6 @@ class CommitmentTypeIndicationType(BaseModel):
             "name": "CommitmentTypeId",
             "type": "Element",
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-            "required": True,
         }
     )
     object_reference: list[str] = field(
@@ -909,7 +878,6 @@ class DataObjectFormatType(BaseModel):
         metadata={
             "name": "ObjectReference",
             "type": "Attribute",
-            "required": True,
         }
     )
 
@@ -1010,7 +978,6 @@ class SignaturePolicyIdType(BaseModel):
             "name": "SigPolicyId",
             "type": "Element",
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-            "required": True,
         }
     )
     transforms: Transforms | None = field(
@@ -1026,7 +993,6 @@ class SignaturePolicyIdType(BaseModel):
             "name": "SigPolicyHash",
             "type": "Element",
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-            "required": True,
         }
     )
     sig_policy_qualifiers: SigPolicyQualifiersListType | None = field(
@@ -1060,7 +1026,6 @@ class CompleteCertificateRefsType(BaseModel):
             "name": "CertRefs",
             "type": "Element",
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-            "required": True,
         }
     )
     id: str | None = field(
@@ -1117,7 +1082,7 @@ class DataObjectFormat(DataObjectFormatType):
 class OtherTimeStampType(GenericTimeStampType):
     model_config = ConfigDict(defer_build=True)
     include: Any = field(
-        exclude=True,
+        init=False,
         default=None,
         metadata={
             "type": "Ignore",
@@ -1167,7 +1132,7 @@ class XadEstimeStampType(GenericTimeStampType):
 
     model_config = ConfigDict(defer_build=True)
     reference_info: Any = field(
-        exclude=True,
+        init=False,
         default=None,
         metadata={
             "type": "Ignore",
@@ -1580,7 +1545,6 @@ class QualifyingPropertiesType(BaseModel):
         metadata={
             "name": "Target",
             "type": "Attribute",
-            "required": True,
         }
     )
     id: str | None = field(

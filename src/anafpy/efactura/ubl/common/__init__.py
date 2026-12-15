@@ -4,9 +4,7 @@ from .ccts_cct_schema_module_2_1 import (
 from .ccts_cct_schema_module_2_1 import (
     BinaryObjectType as CctsCctSchemaModuleBinaryObjectType,
 )
-from .ccts_cct_schema_module_2_1 import (
-    CodeType as CctsCctSchemaModuleCodeType,
-)
+from .ccts_cct_schema_module_2_1 import CodeType as CctsCctSchemaModuleCodeType
 from .ccts_cct_schema_module_2_1 import (
     DateTimeType as CctsCctSchemaModuleDateTimeType,
 )
@@ -25,9 +23,7 @@ from .ccts_cct_schema_module_2_1 import (
 from .ccts_cct_schema_module_2_1 import (
     QuantityType as CctsCctSchemaModuleQuantityType,
 )
-from .ccts_cct_schema_module_2_1 import (
-    TextType as CctsCctSchemaModuleTextType,
-)
+from .ccts_cct_schema_module_2_1 import TextType as CctsCctSchemaModuleTextType
 from .ubl_common_aggregate_components_2_1 import (
     AcceptanceTransportEvent,
     AccessoryRelatedItem,
@@ -927,15 +923,9 @@ from .ubl_common_aggregate_components_2_1 import (
 from .ubl_common_aggregate_components_2_1 import (
     ContractType as AggregateContractType,
 )
-from .ubl_common_aggregate_components_2_1 import (
-    Duty as AggregateDuty,
-)
-from .ubl_common_aggregate_components_2_1 import (
-    DutyType as AggregateDutyType,
-)
-from .ubl_common_aggregate_components_2_1 import (
-    Location as AggregateLocation,
-)
+from .ubl_common_aggregate_components_2_1 import Duty as AggregateDuty
+from .ubl_common_aggregate_components_2_1 import DutyType as AggregateDutyType
+from .ubl_common_aggregate_components_2_1 import Location as AggregateLocation
 from .ubl_common_aggregate_components_2_1 import (
     LocationType as AggregateLocationType,
 )
@@ -2689,33 +2679,21 @@ from .ubl_common_basic_components_2_1 import (
 from .ubl_common_basic_components_2_1 import (
     CertificateType as BasicCertificateType,
 )
-from .ubl_common_basic_components_2_1 import (
-    Condition as BasicCondition,
-)
+from .ubl_common_basic_components_2_1 import Condition as BasicCondition
 from .ubl_common_basic_components_2_1 import (
     ConditionType as BasicConditionType,
 )
 from .ubl_common_basic_components_2_1 import (
     ConsumptionType as BasicConsumptionType,
 )
-from .ubl_common_basic_components_2_1 import (
-    ContractType as BasicContractType,
-)
+from .ubl_common_basic_components_2_1 import ContractType as BasicContractType
 from .ubl_common_basic_components_2_1 import (
     DateType as BasicComponentsDateType,
 )
-from .ubl_common_basic_components_2_1 import (
-    Duty as BasicDuty,
-)
-from .ubl_common_basic_components_2_1 import (
-    DutyType as BasicDutyType,
-)
-from .ubl_common_basic_components_2_1 import (
-    Location as BasicLocation,
-)
-from .ubl_common_basic_components_2_1 import (
-    LocationType as BasicLocationType,
-)
+from .ubl_common_basic_components_2_1 import Duty as BasicDuty
+from .ubl_common_basic_components_2_1 import DutyType as BasicDutyType
+from .ubl_common_basic_components_2_1 import Location as BasicLocation
+from .ubl_common_basic_components_2_1 import LocationType as BasicLocationType
 from .ubl_common_basic_components_2_1 import (
     MeasureType as BasicComponentsMeasureType,
 )
@@ -2725,15 +2703,11 @@ from .ubl_common_basic_components_2_1 import (
 from .ubl_common_basic_components_2_1 import (
     NameType as BasicComponentsNameType,
 )
-from .ubl_common_basic_components_2_1 import (
-    PartyType as BasicPartyType,
-)
+from .ubl_common_basic_components_2_1 import PartyType as BasicPartyType
 from .ubl_common_basic_components_2_1 import (
     PercentType as BasicComponentsPercentType,
 )
-from .ubl_common_basic_components_2_1 import (
-    PriceType as BasicPriceType,
-)
+from .ubl_common_basic_components_2_1 import PriceType as BasicPriceType
 from .ubl_common_basic_components_2_1 import (
     QuantityType as BasicComponentsQuantityType,
 )
@@ -2937,9 +2911,7 @@ from .ubl_xad_esv132_2_1 import (
     XadEstimeStamp,
     XadEstimeStampType,
 )
-from .ubl_xad_esv132_2_1 import (
-    IdentifierType as XadEsv132IdentifierType,
-)
+from .ubl_xad_esv132_2_1 import IdentifierType as XadEsv132IdentifierType
 from .ubl_xad_esv141_2_1 import (
     ArchiveTimeStampV2,
     TimeStampValidationData,
@@ -3148,7 +3120,6 @@ __all__ = [
     "AnnualAverageAmount",
     "AnnualAverageAmountType",
     "AnticipatedMonetaryTotal",
-    "AnyType",
     "AnyType",
     "AppealInformationParty",
     "AppealReceiverParty",

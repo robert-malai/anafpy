@@ -122,10 +122,12 @@ def rename_enum_members(module: Path) -> None:
             raise RuntimeError(
                 f"Expected 1 annotation matching {spec.marker!r}, found {len(matching)}"
             )
-        block = re.search(rf"class {cls}\(Enum\):\n((?:    \w+ = .+\n)+)", src)
+        block = re.search(
+            rf"class {cls}\(((?:Int|Str)?Enum)\):\n((?:    \w+ = .+\n)+)", src
+        )
         if block is None:
             raise RuntimeError(f"{cls} member block not found in output")
-        members = re.findall(r"    \w+ = (.+)\n", block.group(1))
+        members = re.findall(r"    \w+ = (.+)\n", block.group(2))
         codes = [value.strip('"') for value in members]
         labels = _labels_from_doc(matching[0], spec.pairs, set(codes))
         names = {
@@ -143,7 +145,8 @@ def rename_enum_members(module: Path) -> None:
             comment = " / ".join(labels.get(code, [])) if spec.comment else ""
             comment = f"  # {comment}" if comment else ""
             lines.append(f"    {names.get(code, code)} = {value}{comment}\n")
-        src = src.replace(block.group(0), f"class {cls}(Enum):\n{''.join(lines)}")
+        base = block.group(1)  # IntEnum / StrEnum per the XSD base type
+        src = src.replace(block.group(0), f"class {cls}({base}):\n{''.join(lines)}")
     module.write_text(src, encoding="utf-8")
 
 

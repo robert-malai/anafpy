@@ -1,5 +1,8 @@
-from pydantic import BaseModel, ConfigDict
+from __future__ import annotations
+
+from pydantic import ConfigDict
 from xsdata_pydantic.fields import field
+from xsdata_pydantic.models import BaseModel
 
 from .ubl_xad_esv132_2_1 import (
     CertificateValues,

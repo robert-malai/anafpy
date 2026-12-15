@@ -1,5 +1,8 @@
-from pydantic import BaseModel, ConfigDict
+from __future__ import annotations
+
+from pydantic import ConfigDict
 from xsdata_pydantic.fields import field
+from xsdata_pydantic.models import BaseModel
 
 from ..common.ubl_common_aggregate_components_2_1 import (
     AccountingCustomerParty,
@@ -64,13 +67,14 @@ __NAMESPACE__ = "urn:oasis:names:specification:ubl:schema:xsd:Invoice-2"
 
 
 class InvoiceType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Invoice.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Invoice.
 
     Details</ns1:DictionaryEntryName> <ns1:Definition>A document used to
     request payment.</ns1:Definition>
-    <ns1:ObjectClass>Invoice</ns1:ObjectClass> </ns1:Component>
-    "
+    <ns1:ObjectClass>Invoice</ns1:ObjectClass> </ns1:Component>.
 
     :ivar ublextensions: A container for all extensions present in the
         document.
@@ -827,7 +831,6 @@ class InvoiceType(BaseModel):
             "name": "ID",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     copy_indicator: CopyIndicator | None = field(
@@ -851,7 +854,6 @@ class InvoiceType(BaseModel):
             "name": "IssueDate",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
-            "required": True,
         }
     )
     issue_time: IssueTime | None = field(
@@ -1059,7 +1061,6 @@ class InvoiceType(BaseModel):
             "name": "AccountingSupplierParty",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     accounting_customer_party: AccountingCustomerParty = field(
@@ -1067,7 +1068,6 @@ class InvoiceType(BaseModel):
             "name": "AccountingCustomerParty",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     payee_party: PayeeParty | None = field(
@@ -1203,7 +1203,6 @@ class InvoiceType(BaseModel):
             "name": "LegalMonetaryTotal",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
-            "required": True,
         }
     )
     invoice_line: list[InvoiceLine] = field(
@@ -1219,8 +1218,8 @@ class InvoiceType(BaseModel):
 
 class Invoice(InvoiceType):
     """
-    This element MUST be conveyed as the root element in any instance document
-    based on this Schema expression.
+    This element MUST be conveyed as the root element in any instance
+    document based on this Schema expression.
     """
 
     class Meta:

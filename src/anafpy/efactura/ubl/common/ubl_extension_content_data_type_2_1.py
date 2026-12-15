@@ -1,5 +1,8 @@
-from pydantic import BaseModel, ConfigDict
+from __future__ import annotations
+
+from pydantic import ConfigDict
 from xsdata_pydantic.fields import field
+from xsdata_pydantic.models import BaseModel
 
 __NAMESPACE__ = (
     "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2"
@@ -8,9 +11,6 @@ __NAMESPACE__ = (
 
 class ExtensionContentType(BaseModel):
     """
-
-    "
-
     :ivar other_element: Any element in any namespace other than the UBL
         extension namespace is allowed to be the apex element of an
         extension. Only those elements found in the UBL schemas and in

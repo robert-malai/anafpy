@@ -1,5 +1,8 @@
-from pydantic import BaseModel, ConfigDict
+from __future__ import annotations
+
+from pydantic import ConfigDict
 from xsdata_pydantic.fields import field
+from xsdata_pydantic.models import BaseModel
 
 from .ubl_common_basic_components_2_1 import (
     Id,
@@ -139,7 +142,6 @@ class ExtensionVersionId(ExtensionVersionIdtype):
 class UblextensionType(BaseModel):
     """
     A single extension for private use.
-    "
 
     :ivar id: An identifier for the Extension assigned by the creator of
         the extension.
@@ -241,7 +243,6 @@ class UblextensionType(BaseModel):
             "name": "ExtensionContent",
             "type": "Element",
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2",
-            "required": True,
         }
     )
 
@@ -263,7 +264,6 @@ class Ublextension(UblextensionType):
 class UblextensionsType(BaseModel):
     """
     A container for all extensions present in the document.
-    "
 
     :ivar ublextension: A single extension for private use.
     """

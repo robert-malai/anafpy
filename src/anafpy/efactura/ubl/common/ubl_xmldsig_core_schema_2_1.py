@@ -1,5 +1,8 @@
-from pydantic import BaseModel, ConfigDict
+from __future__ import annotations
+
+from pydantic import ConfigDict
 from xsdata_pydantic.fields import field
+from xsdata_pydantic.models import BaseModel
 
 __NAMESPACE__ = "http://www.w3.org/2000/09/xmldsig#"
 
@@ -10,7 +13,6 @@ class CanonicalizationMethodType(BaseModel):
         metadata={
             "name": "Algorithm",
             "type": "Attribute",
-            "required": True,
         }
     )
     content: list[object] = field(
@@ -60,7 +62,6 @@ class DsakeyValueType(BaseModel):
             "name": "Y",
             "type": "Element",
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "required": True,
             "format": "base64",
         }
     )
@@ -99,7 +100,6 @@ class DigestMethodType(BaseModel):
         metadata={
             "name": "Algorithm",
             "type": "Attribute",
-            "required": True,
         }
     )
     content: list[object] = field(
@@ -119,7 +119,6 @@ class DigestValue(BaseModel):
     model_config = ConfigDict(defer_build=True)
     value: bytes = field(
         metadata={
-            "required": True,
             "format": "base64",
         }
     )
@@ -130,12 +129,7 @@ class KeyName(BaseModel):
         namespace = "http://www.w3.org/2000/09/xmldsig#"
 
     model_config = ConfigDict(defer_build=True)
-    value: str = field(
-        default="",
-        metadata={
-            "required": True,
-        },
-    )
+    value: str = field()
 
 
 class MgmtData(BaseModel):
@@ -143,12 +137,7 @@ class MgmtData(BaseModel):
         namespace = "http://www.w3.org/2000/09/xmldsig#"
 
     model_config = ConfigDict(defer_build=True)
-    value: str = field(
-        default="",
-        metadata={
-            "required": True,
-        },
-    )
+    value: str = field()
 
 
 class ObjectType(BaseModel):
@@ -189,22 +178,21 @@ class PgpdataType(BaseModel):
         name = "PGPDataType"
 
     model_config = ConfigDict(defer_build=True)
-    pgpkey_id: bytes = field(
+    pgpkey_id: bytes | None = field(
+        default=None,
         metadata={
             "name": "PGPKeyID",
             "type": "Element",
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "required": True,
             "format": "base64",
-        }
+        },
     )
-    pgpkey_packet: list[bytes] = field(
-        default_factory=list,
+    pgpkey_packet: bytes | None = field(
+        default=None,
         metadata={
             "name": "PGPKeyPacket",
             "type": "Element",
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "max_occurs": 2,
             "format": "base64",
         },
     )
@@ -227,7 +215,6 @@ class RsakeyValueType(BaseModel):
             "name": "Modulus",
             "type": "Element",
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "required": True,
             "format": "base64",
         }
     )
@@ -236,7 +223,6 @@ class RsakeyValueType(BaseModel):
             "name": "Exponent",
             "type": "Element",
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "required": True,
             "format": "base64",
         }
     )
@@ -274,7 +260,6 @@ class SignatureMethodType(BaseModel):
         metadata={
             "name": "Algorithm",
             "type": "Attribute",
-            "required": True,
         }
     )
     content: list[object] = field(
@@ -300,7 +285,6 @@ class SignaturePropertyType(BaseModel):
         metadata={
             "name": "Target",
             "type": "Attribute",
-            "required": True,
         }
     )
     id: str | None = field(
@@ -324,7 +308,6 @@ class SignatureValueType(BaseModel):
     model_config = ConfigDict(defer_build=True)
     value: bytes = field(
         metadata={
-            "required": True,
             "format": "base64",
         }
     )
@@ -343,7 +326,6 @@ class TransformType(BaseModel):
         metadata={
             "name": "Algorithm",
             "type": "Attribute",
-            "required": True,
         }
     )
     content: list[object] = field(
@@ -370,7 +352,6 @@ class X509IssuerSerialType(BaseModel):
             "name": "X509IssuerName",
             "type": "Element",
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "required": True,
         }
     )
     x509_serial_number: int = field(
@@ -378,7 +359,6 @@ class X509IssuerSerialType(BaseModel):
             "name": "X509SerialNumber",
             "type": "Element",
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "required": True,
         }
     )
 
@@ -624,7 +604,6 @@ class ReferenceType(BaseModel):
             "name": "DigestMethod",
             "type": "Element",
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "required": True,
         }
     )
     digest_value: DigestValue = field(
@@ -632,7 +611,6 @@ class ReferenceType(BaseModel):
             "name": "DigestValue",
             "type": "Element",
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "required": True,
         }
     )
     id: str | None = field(
@@ -781,7 +759,6 @@ class SignedInfoType(BaseModel):
             "name": "CanonicalizationMethod",
             "type": "Element",
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "required": True,
         }
     )
     signature_method: SignatureMethod = field(
@@ -789,7 +766,6 @@ class SignedInfoType(BaseModel):
             "name": "SignatureMethod",
             "type": "Element",
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "required": True,
         }
     )
     reference: list[Reference] = field(
@@ -838,7 +814,6 @@ class SignatureType(BaseModel):
             "name": "SignedInfo",
             "type": "Element",
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "required": True,
         }
     )
     signature_value: SignatureValue = field(
@@ -846,7 +821,6 @@ class SignatureType(BaseModel):
             "name": "SignatureValue",
             "type": "Element",
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "required": True,
         }
     )
     key_info: KeyInfo | None = field(

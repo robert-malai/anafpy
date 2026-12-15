@@ -1,13 +1,16 @@
-from enum import Enum
+from __future__ import annotations
 
-from pydantic import BaseModel, ConfigDict
+from enum import IntEnum, StrEnum
+
+from pydantic import ConfigDict
 from xsdata.models.datatype import XmlDate, XmlDateTime
 from xsdata_pydantic.fields import field
+from xsdata_pydantic.models import BaseModel
 
 __NAMESPACE__ = "mfp:anaf:dgti:eTransport:declaratie:v2"
 
 
-class CodBirouVamalType(Enum):
+class CodBirouVamalType(IntEnum):
     BVI_ALBA_IULIA = 12801
     BVI_ARAD = 22801
     BVF_ARAD_AEROPORT = 22901
@@ -100,7 +103,7 @@ class CodBirouVamalType(Enum):
     BVF_ZONA_LIBERA_GIURGIU = 522901
 
 
-class CodJudetType(Enum):
+class CodJudetType(IntEnum):
     ALBA = 1
     ARAD = 2
     ARGES = 3
@@ -145,7 +148,7 @@ class CodJudetType(Enum):
     MUNICIPIUL_BUCURESTI = 40
 
 
-class CodPtfType(Enum):
+class CodPtfType(IntEnum):
     PETEA = 1
     BORS = 2
     VARSAND = 3
@@ -186,7 +189,7 @@ class CodPtfType(Enum):
     BORS_2_A3 = 38
 
 
-class CodScopOperatiuneType(Enum):
+class CodScopOperatiuneType(IntEnum):
     COMERCIALIZARE = 101
     PRODUCTIE = 201
     GRATUITATI = 301
@@ -205,7 +208,7 @@ class CodScopOperatiuneType(Enum):
     ACELASI_CU_OPERATIUNEA = 9999
 
 
-class CodTaraType(Enum):
+class CodTaraType(StrEnum):
     ANDORRA = "AD"
     EMIRATELE_ARABE_UNITE = "AE"
     AFGANISTAN = "AF"
@@ -462,7 +465,7 @@ class CodTaraType(Enum):
     ZIMBABWE = "ZW"
 
 
-class CodTipOperatiuneType(Enum):
+class CodTipOperatiuneType(IntEnum):
     AIC = 10  # AIC - Achiziţie intracomunitară
     LHI = 12  # LHI - Operațiuni în sistem lohn (UE) - intrare
     SCI = 14  # SCI - Stocuri la dispoziția clientului (Call-off stock) - intrare
@@ -488,13 +491,12 @@ class CorectieType(BaseModel):
     uit: str = field(
         metadata={
             "type": "Attribute",
-            "required": True,
             "pattern": r"[0-9ACDEFHJKLMNPQRTUVWXY]{14}[0-9]{2}",
         }
     )
 
 
-class DeclPostAvarieType(Enum):
+class DeclPostAvarieType(StrEnum):
     D = "D"
 
 
@@ -510,7 +512,6 @@ class ModifVehiculType(BaseModel):
     uit: str = field(
         metadata={
             "type": "Attribute",
-            "required": True,
             "pattern": r"[0-9ACDEFHJKLMNPQRTUVWXY]{14}[0-9]{2}",
         }
     )
@@ -518,7 +519,6 @@ class ModifVehiculType(BaseModel):
         metadata={
             "name": "nrVehicul",
             "type": "Attribute",
-            "required": True,
             "pattern": r"[0-9A-Z]{2,20}",
         }
     )
@@ -542,7 +542,6 @@ class ModifVehiculType(BaseModel):
         metadata={
             "name": "dataModificare",
             "type": "Attribute",
-            "required": True,
         }
     )
     observatii: str | None = field(
@@ -567,7 +566,6 @@ class NotificareAnterioaraType(BaseModel):
     uit: str = field(
         metadata={
             "type": "Attribute",
-            "required": True,
             "pattern": r"[0-9ACDEFHJKLMNPQRTUVWXY]{14}[0-9]{2}",
         }
     )
@@ -590,13 +588,13 @@ class NotificareAnterioaraType(BaseModel):
     )
 
 
-class TipConfirmareType(Enum):
+class TipConfirmareType(IntEnum):
     CONFIRMAT = 10
     CONFIRMAT_PARTIAL = 20
     INFIRMAT = 30
 
 
-class TipDocumentType(Enum):
+class TipDocumentType(IntEnum):
     CMR = 10
     FACTURA = 20
     AVIZ_DE_INSOTIRE_A_MARFII = 30
@@ -616,7 +614,6 @@ class BunuriTransportateType(BaseModel):
         metadata={
             "name": "codScopOperatiune",
             "type": "Attribute",
-            "required": True,
         }
     )
     cod_tarifar: str | None = field(
@@ -631,7 +628,6 @@ class BunuriTransportateType(BaseModel):
         metadata={
             "name": "denumireMarfa",
             "type": "Attribute",
-            "required": True,
             "min_length": 1,
             "max_length": 200,
         }
@@ -639,7 +635,6 @@ class BunuriTransportateType(BaseModel):
     cantitate: str = field(
         metadata={
             "type": "Attribute",
-            "required": True,
             "min_exclusive": "0",
             "pattern": r"[0-9]{0,12}(\.[0-9]{0,2})?",
         }
@@ -648,7 +643,6 @@ class BunuriTransportateType(BaseModel):
         metadata={
             "name": "codUnitateMasura",
             "type": "Attribute",
-            "required": True,
             "pattern": r"[0-9A-Z]{2,3}",
         }
     )
@@ -665,7 +659,6 @@ class BunuriTransportateType(BaseModel):
         metadata={
             "name": "greutateBruta",
             "type": "Attribute",
-            "required": True,
             "min_exclusive": "0",
             "pattern": r"[0-9]{0,12}(\.[0-9]{0,2})?",
         }
@@ -702,7 +695,6 @@ class ConfirmareType(BaseModel):
     uit: str = field(
         metadata={
             "type": "Attribute",
-            "required": True,
             "pattern": r"[0-9ACDEFHJKLMNPQRTUVWXY]{14}[0-9]{2}",
         }
     )
@@ -710,7 +702,6 @@ class ConfirmareType(BaseModel):
         metadata={
             "name": "tipConfirmare",
             "type": "Attribute",
-            "required": True,
         }
     )
     observatii: str | None = field(
@@ -736,7 +727,6 @@ class DateTransportType(BaseModel):
         metadata={
             "name": "nrVehicul",
             "type": "Attribute",
-            "required": True,
             "pattern": r"[0-9A-Z]{2,20}",
         }
     )
@@ -760,7 +750,6 @@ class DateTransportType(BaseModel):
         metadata={
             "name": "codTaraOrgTransport",
             "type": "Attribute",
-            "required": True,
         }
     )
     cod_org_transport: str | None = field(
@@ -776,7 +765,6 @@ class DateTransportType(BaseModel):
         metadata={
             "name": "denumireOrgTransport",
             "type": "Attribute",
-            "required": True,
             "min_length": 1,
             "max_length": 200,
         }
@@ -785,7 +773,6 @@ class DateTransportType(BaseModel):
         metadata={
             "name": "dataTransport",
             "type": "Attribute",
-            "required": True,
         }
     )
 
@@ -803,7 +790,6 @@ class DocumenteTransportType(BaseModel):
         metadata={
             "name": "tipDocument",
             "type": "Attribute",
-            "required": True,
         }
     )
     numar_document: str | None = field(
@@ -819,7 +805,6 @@ class DocumenteTransportType(BaseModel):
         metadata={
             "name": "dataDocument",
             "type": "Attribute",
-            "required": True,
         }
     )
     observatii: str | None = field(
@@ -845,14 +830,12 @@ class LocatieType(BaseModel):
         metadata={
             "name": "codJudet",
             "type": "Attribute",
-            "required": True,
         }
     )
     denumire_localitate: str = field(
         metadata={
             "name": "denumireLocalitate",
             "type": "Attribute",
-            "required": True,
             "min_length": 1,
             "max_length": 100,
         }
@@ -861,7 +844,6 @@ class LocatieType(BaseModel):
         metadata={
             "name": "denumireStrada",
             "type": "Attribute",
-            "required": True,
             "min_length": 1,
             "max_length": 100,
         }
@@ -939,7 +921,6 @@ class PartenerComercialType(BaseModel):
         metadata={
             "name": "codTara",
             "type": "Attribute",
-            "required": True,
         }
     )
     cod: str | None = field(
@@ -953,7 +934,6 @@ class PartenerComercialType(BaseModel):
     denumire: str = field(
         metadata={
             "type": "Attribute",
-            "required": True,
             "min_length": 1,
             "max_length": 200,
         }
@@ -1015,7 +995,6 @@ class NotificareType(BaseModel):
             "name": "partenerComercial",
             "type": "Element",
             "namespace": "mfp:anaf:dgti:eTransport:declaratie:v2",
-            "required": True,
         }
     )
     date_transport: DateTransportType = field(
@@ -1023,7 +1002,6 @@ class NotificareType(BaseModel):
             "name": "dateTransport",
             "type": "Element",
             "namespace": "mfp:anaf:dgti:eTransport:declaratie:v2",
-            "required": True,
         }
     )
     loc_start_traseu_rutier: LocTraseuRutierType = field(
@@ -1031,7 +1009,6 @@ class NotificareType(BaseModel):
             "name": "locStartTraseuRutier",
             "type": "Element",
             "namespace": "mfp:anaf:dgti:eTransport:declaratie:v2",
-            "required": True,
         }
     )
     loc_final_traseu_rutier: LocTraseuRutierType = field(
@@ -1039,7 +1016,6 @@ class NotificareType(BaseModel):
             "name": "locFinalTraseuRutier",
             "type": "Element",
             "namespace": "mfp:anaf:dgti:eTransport:declaratie:v2",
-            "required": True,
         }
     )
     documente_transport: list[DocumenteTransportType] = field(
@@ -1063,7 +1039,6 @@ class NotificareType(BaseModel):
         metadata={
             "name": "codTipOperatiune",
             "type": "Attribute",
-            "required": True,
         }
     )
 
@@ -1113,7 +1088,6 @@ class ETransportType(BaseModel):
         metadata={
             "name": "codDeclarant",
             "type": "Attribute",
-            "required": True,
             "pattern": r"((\d{13})|(\d{2,10}))",
         }
     )

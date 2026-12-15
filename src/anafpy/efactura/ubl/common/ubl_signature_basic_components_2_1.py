@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 from pydantic import ConfigDict
 
 from .ubl_unqualified_data_types_2_1 import IdentifierType

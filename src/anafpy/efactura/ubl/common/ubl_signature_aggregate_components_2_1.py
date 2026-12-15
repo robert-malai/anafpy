@@ -1,5 +1,8 @@
-from pydantic import BaseModel, ConfigDict
+from __future__ import annotations
+
+from pydantic import ConfigDict
 from xsdata_pydantic.fields import field
+from xsdata_pydantic.models import BaseModel
 
 from .ubl_common_basic_components_2_1 import Id
 from .ubl_signature_basic_components_2_1 import ReferencedSignatureId
@@ -11,16 +14,16 @@ __NAMESPACE__ = (
 
 
 class SignatureInformationType(BaseModel):
-    """<ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
-    <ns1:ComponentType>ABIE</ns1:ComponentType> <ns1:DictionaryEntryName>Signature
-    Information.
+    """
+    <ns1:Component xmlns:ns1="urn:un:unece:uncefact:documentation:2">
+    <ns1:ComponentType>ABIE</ns1:ComponentType>
+    <ns1:DictionaryEntryName>Signature Information.
 
-    Details</ns1:DictionaryEntryName> <ns1:Definition>This class
-    captures a single signature and optionally associates to a signature
-    in the document with the corresponding identifier.</ns1:Definition>
+    Details</ns1:DictionaryEntryName> <ns1:Definition>This class captures a
+    single signature and optionally associates to a signature in the
+    document with the corresponding identifier.</ns1:Definition>
     <ns1:ObjectClass>Signature Information</ns1:ObjectClass>
-    </ns1:Component>
-    "
+    </ns1:Component>.
 
     :ivar id: <ns1:Component
         xmlns:ns1="urn:un:unece:uncefact:documentation:2">
