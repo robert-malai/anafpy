@@ -15,7 +15,7 @@ from .exceptions import (
     AnafWafRejectionError,
 )
 
-__version__ = "0.13.9"
+__version__ = "0.14.0"
 
 __all__ = [
     "AnafAuthError",
