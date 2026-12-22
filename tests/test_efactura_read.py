@@ -389,8 +389,8 @@ def test_authoring_still_refuses_what_reading_accepts() -> None:
     assert contact is None
 
     with pytest.raises(ValueError, match="plausible email"):
-        type(view.seller)(
-            **view.seller.model_dump() | {"contact": {"email": "a@x.com; b@y.com"}}
+        type(view.seller).model_validate(
+            view.seller.model_dump() | {"contact": {"email": "a@x.com; b@y.com"}}
         )
     # An allowance stays a positive amount under a false charge indicator when
     # authoring — the totals it feeds are the ones free to go negative.
